@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 15,
+  "nextPlayerNumber": 16,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -210,6 +210,20 @@
       "referredBy": "",
       "createdAt": 1797094838768,
       "updatedAt": 1797094872257
+    },
+    "9cbfa049551abec16c71813c": {
+      "id": "9cbfa049551abec16c71813c",
+      "n": "Shobuj mia",
+      "pn": 15,
+      "u": "player15",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797094891137,
+      "updatedAt": 1797094891137
     }
   }
 }
