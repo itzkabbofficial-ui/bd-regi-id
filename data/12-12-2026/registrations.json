@@ -2,7 +2,7 @@
   "date": "12/12/2026",
   "dateKey": "12-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 16,
+  "totalRegistered": 17,
   "players": [
     {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -163,6 +163,16 @@
       "referredBy": "",
       "registeredAt": 1797094838768,
       "registeredAtDhaka": "12/12/2026 23:00:38"
+    },
+    {
+      "id": "9cbfa049551abec16c71813c",
+      "pn": 15,
+      "u": "player15",
+      "n": "Shobuj mia",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797094891137,
+      "registeredAtDhaka": "12/12/2026 23:01:31"
     }
   ]
 }
