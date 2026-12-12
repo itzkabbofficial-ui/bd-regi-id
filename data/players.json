@@ -203,27 +203,27 @@
       "pn": 14,
       "u": "player14",
       "best": 950,
-      "coins": 28,
+      "coins": 44,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797094838768,
-      "updatedAt": 1797094920504
+      "updatedAt": 1797094972059
     },
     "9cbfa049551abec16c71813c": {
       "id": "9cbfa049551abec16c71813c",
       "n": "Shobuj mia",
       "pn": 15,
       "u": "player15",
-      "best": 0,
-      "coins": 0,
+      "best": 160,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797094891137,
-      "updatedAt": 1797094891137
+      "updatedAt": 1797094963149
     }
   }
 }
