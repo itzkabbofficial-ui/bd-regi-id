@@ -1,0 +1,42 @@
+{
+  "date": "12/12/2026",
+  "dateKey": "12-12-2026",
+  "timezone": "Asia/Dhaka (UTC+6)",
+  "totalMessages": 2,
+  "messages": [
+    {
+      "id": 1,
+      "uid": "e2fd6d6397550fafaa1a012a",
+      "pn": 1,
+      "u": "player1",
+      "n": "Aminul Sordar",
+      "av": "",
+      "t": "Hi",
+      "ts": 1797089775,
+      "sentAtDhaka": "12/12/2026 21:36:15",
+      "sp": 0,
+      "replyTo": null,
+      "mentionUids": [],
+      "mentionNames": [],
+      "rx": {},
+      "ver": 1797089775684
+    },
+    {
+      "id": 2,
+      "uid": "11223344556677889900aabb",
+      "pn": 8,
+      "u": "player8",
+      "n": "TestDailyUser",
+      "av": "",
+      "t": "Daily folder test msg",
+      "ts": 1797091617,
+      "sentAtDhaka": "12/12/2026 22:06:57",
+      "sp": 0,
+      "replyTo": null,
+      "mentionUids": [],
+      "mentionNames": [],
+      "rx": {},
+      "ver": 1797091617572
+    }
+  ]
+}
