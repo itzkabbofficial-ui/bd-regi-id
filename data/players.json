@@ -301,13 +301,13 @@
       "pn": 21,
       "u": "player21",
       "best": 49905,
-      "coins": 365,
+      "coins": 385,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797098093728,
-      "updatedAt": 1797099419567
+      "updatedAt": 1797099491563
     },
     "25c0598ba7b5cceb37382f83": {
       "id": "25c0598ba7b5cceb37382f83",
@@ -329,13 +329,13 @@
       "pn": 23,
       "u": "player23",
       "best": 1080,
-      "coins": 63,
+      "coins": 72,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797098978682,
-      "updatedAt": 1797099439429
+      "updatedAt": 1797099472386
     }
   }
 }
