@@ -2,7 +2,7 @@
   "date": "12/12/2026",
   "dateKey": "12-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 17,
+  "totalRegistered": 18,
   "players": [
     {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -173,6 +173,16 @@
       "referredBy": "",
       "registeredAt": 1797094891137,
       "registeredAtDhaka": "12/12/2026 23:01:31"
+    },
+    {
+      "id": "f75426891ba257eba56abfe9",
+      "pn": 16,
+      "u": "player16",
+      "n": "Dj baharul",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797095179983,
+      "registeredAtDhaka": "12/12/2026 23:06:19"
     }
   ]
 }
