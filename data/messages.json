@@ -1,5 +1,5 @@
 {
-  "nextMsgId": 2,
+  "nextMsgId": 3,
   "messages": [
     {
       "id": 1,
@@ -16,6 +16,23 @@
       "mentionNames": [],
       "rx": {},
       "ver": 1797089775684
+    },
+    {
+      "id": 2,
+      "t": "Daily folder test msg",
+      "n": "TestDailyUser",
+      "pn": 8,
+      "u": "player8",
+      "av": "",
+      "ts": 1797091617,
+      "sentAtDhaka": "12/12/2026 22:06:57",
+      "uid": "11223344556677889900aabb",
+      "sp": 0,
+      "replyTo": null,
+      "mentionUids": [],
+      "mentionNames": [],
+      "rx": {},
+      "ver": 1797091617572
     }
   ]
 }
