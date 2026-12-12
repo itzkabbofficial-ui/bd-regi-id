@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 6,
+  "nextPlayerNumber": 7,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -70,6 +70,20 @@
       "referredBy": "",
       "createdAt": 1797091105593,
       "updatedAt": 1797091105592
+    },
+    "0f4a60a778530d18d2130309": {
+      "id": "0f4a60a778530d18d2130309",
+      "n": "Raju Ahamed",
+      "pn": 6,
+      "u": "player6",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797091181501,
+      "updatedAt": 1797091181501
     }
   }
 }
