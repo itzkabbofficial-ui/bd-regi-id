@@ -2,7 +2,7 @@
   "date": "12/12/2026",
   "dateKey": "12-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 20,
+  "totalRegistered": 21,
   "players": [
     {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -39,7 +39,7 @@
       "pn": 4,
       "u": "player4",
       "n": "abir",
-      "av": "",
+      "av": "https://i.ibb.co.com/s9h4wHsR/game-over-glitch-logo-png-seeklogo-544497.png",
       "referredBy": "",
       "registeredAt": 1797091000879,
       "registeredAtDhaka": "12/12/2026 21:56:40"
@@ -203,6 +203,16 @@
       "referredBy": "",
       "registeredAt": 1797097098624,
       "registeredAtDhaka": "12/12/2026 23:38:18"
+    },
+    {
+      "id": "fd91ceca8034bcfbcc2055d1",
+      "pn": 19,
+      "u": "player19",
+      "n": "Rapsan",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797097231950,
+      "registeredAtDhaka": "12/12/2026 23:40:31"
     }
   ]
 }
