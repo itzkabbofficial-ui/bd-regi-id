@@ -2,7 +2,7 @@
   "date": "12/12/2026",
   "dateKey": "12-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 14,
+  "totalRegistered": 15,
   "players": [
     {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -75,16 +75,6 @@
       "registeredAtDhaka": "12/12/2026 22:01:23"
     },
     {
-      "id": "fe7662a64584c781652420da",
-      "pn": 8,
-      "u": "player8",
-      "n": "Raju Ahamed",
-      "av": "",
-      "referredBy": "",
-      "registeredAt": 1797091368911,
-      "registeredAtDhaka": "12/12/2026 22:02:48"
-    },
-    {
       "id": "11223344556677889900aabb",
       "pn": 8,
       "u": "player8",
@@ -95,19 +85,19 @@
       "registeredAtDhaka": "12/12/2026 22:06:57"
     },
     {
-      "id": "aa11aad8b1ed1201298566fd",
-      "pn": 9,
-      "u": "player9",
-      "n": "Rohan",
+      "id": "fe7662a64584c781652420da",
+      "pn": 8,
+      "u": "player8",
+      "n": "Raju Ahamed",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797092087313,
-      "registeredAtDhaka": "12/12/2026 22:14:47"
+      "registeredAt": 1797091368911,
+      "registeredAtDhaka": "12/12/2026 22:02:48"
     },
     {
       "id": "120ef2d3f197141560d658cf",
-      "pn": 10,
-      "u": "player10",
+      "pn": 8,
+      "u": "player8",
       "n": "Shame",
       "av": "",
       "referredBy": "",
@@ -116,13 +106,23 @@
     },
     {
       "id": "e2fc2fa1b8f45a3914e0be5a",
-      "pn": 10,
-      "u": "player10",
+      "pn": 9,
+      "u": "player9",
       "n": "Anas",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797092421309,
-      "registeredAtDhaka": "12/12/2026 22:20:21"
+      "registeredAt": 1797092347494,
+      "registeredAtDhaka": "12/12/2026 22:19:07"
+    },
+    {
+      "id": "aa11aad8b1ed1201298566fd",
+      "pn": 10,
+      "u": "player10",
+      "n": "Rohan",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797092521811,
+      "registeredAtDhaka": "12/12/2026 22:22:01"
     },
     {
       "id": "d1ae8db906fc33e4adf01c71",
@@ -131,8 +131,8 @@
       "n": "ARAFAT",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797093343137,
-      "registeredAtDhaka": "12/12/2026 22:35:43"
+      "registeredAt": 1797093032513,
+      "registeredAtDhaka": "12/12/2026 22:30:32"
     },
     {
       "id": "e4f80d53e17efcdf4135d0e4",
@@ -143,6 +143,16 @@
       "referredBy": "",
       "registeredAt": 1797093407690,
       "registeredAtDhaka": "12/12/2026 22:36:47"
+    },
+    {
+      "id": "4fd1bac2b408198e7956f306",
+      "pn": 13,
+      "u": "player13",
+      "n": "রিক্সাওয়ালার",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797094182499,
+      "registeredAtDhaka": "12/12/2026 22:49:42"
     }
   ]
 }
