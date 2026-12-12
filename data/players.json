@@ -301,13 +301,13 @@
       "pn": 21,
       "u": "player21",
       "best": 49905,
-      "coins": 323,
+      "coins": 365,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797098093728,
-      "updatedAt": 1797099196771
+      "updatedAt": 1797099419567
     },
     "25c0598ba7b5cceb37382f83": {
       "id": "25c0598ba7b5cceb37382f83",
@@ -328,14 +328,14 @@
       "n": "Araf",
       "pn": 23,
       "u": "player23",
-      "best": 985,
-      "coins": 42,
+      "best": 1080,
+      "coins": 63,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797098978682,
-      "updatedAt": 1797099240753
+      "updatedAt": 1797099439429
     }
   }
 }
