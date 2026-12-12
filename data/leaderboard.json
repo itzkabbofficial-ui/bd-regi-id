@@ -72,6 +72,15 @@
       "id": "6a496cc43b",
       "pn": 10,
       "sp": 0
+    },
+    {
+      "n": "Rifat mia",
+      "s": 315,
+      "p": 7,
+      "a": "Shahbag",
+      "id": "b61c7d99be",
+      "pn": 14,
+      "sp": 0
     }
   ],
   "all": [
@@ -145,6 +154,15 @@
       "a": "Mirpur 10",
       "id": "6a496cc43b",
       "pn": 10,
+      "sp": 0
+    },
+    {
+      "n": "Rifat mia",
+      "s": 315,
+      "p": 7,
+      "a": "Shahbag",
+      "id": "b61c7d99be",
+      "pn": 14,
       "sp": 0
     }
   ]
