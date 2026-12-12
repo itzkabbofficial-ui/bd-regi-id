@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 14,
+  "nextPlayerNumber": 15,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -189,13 +189,27 @@
       "pn": 13,
       "u": "player13",
       "best": 2530,
-      "coins": 117,
+      "coins": 141,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797094182499,
-      "updatedAt": 1797094621695
+      "updatedAt": 1797094721046
+    },
+    "5a327a8661e2fb07d8bdbfc3": {
+      "id": "5a327a8661e2fb07d8bdbfc3",
+      "n": "Rifat mia",
+      "pn": 14,
+      "u": "player14",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797094838768,
+      "updatedAt": 1797094838768
     }
   }
 }
