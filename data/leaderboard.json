@@ -3,17 +3,17 @@
   "week": [
     {
       "n": "রানা",
-      "s": 9949,
-      "p": 44,
-      "a": "New Market",
+      "s": 7660,
+      "p": 39,
+      "a": "Nilkhet",
       "id": "6c0035d6b8",
       "pn": 5,
       "sp": 0
     },
     {
       "n": "SK Saiful YT",
-      "s": 7025,
-      "p": 27,
+      "s": 6709,
+      "p": 38,
       "a": "Nawabpur",
       "id": "ba10206842",
       "pn": 3,
@@ -21,20 +21,20 @@
     },
     {
       "n": "Nahid Ahamed",
-      "s": 4915,
-      "p": 11,
-      "a": "Banani Kakoli",
+      "s": 4550,
+      "p": 36,
+      "a": "Katabon",
       "id": "bce1121d75",
       "pn": 2,
       "sp": 0
     },
     {
-      "n": "ARAFAT",
-      "s": 2830,
-      "p": 34,
-      "a": "Katabon",
-      "id": "26c8ba0dd7",
-      "pn": 11,
+      "n": "Rohan",
+      "s": 2990,
+      "p": 23,
+      "a": "Mirpur 11",
+      "id": "6a496cc43b",
+      "pn": 9,
       "sp": 0
     },
     {
@@ -47,29 +47,38 @@
       "sp": 0
     },
     {
-      "n": "Rohan",
-      "s": 490,
-      "p": 21,
-      "a": "Mirpur 10",
-      "id": "6a496cc43b",
+      "n": "Anas",
+      "s": 1785,
+      "p": 11,
+      "a": "Shahbag",
+      "id": "464ac34af2",
       "pn": 10,
+      "sp": 0
+    },
+    {
+      "n": "ARAFAT",
+      "s": 1070,
+      "p": 13,
+      "a": "Shahbag",
+      "id": "26c8ba0dd7",
+      "pn": 11,
       "sp": 0
     }
   ],
   "all": [
     {
       "n": "রানা",
-      "s": 9949,
-      "p": 44,
-      "a": "New Market",
+      "s": 7660,
+      "p": 39,
+      "a": "Nilkhet",
       "id": "6c0035d6b8",
       "pn": 5,
       "sp": 0
     },
     {
       "n": "SK Saiful YT",
-      "s": 7025,
-      "p": 27,
+      "s": 6709,
+      "p": 38,
       "a": "Nawabpur",
       "id": "ba10206842",
       "pn": 3,
@@ -77,20 +86,20 @@
     },
     {
       "n": "Nahid Ahamed",
-      "s": 4915,
-      "p": 11,
-      "a": "Banani Kakoli",
+      "s": 4550,
+      "p": 36,
+      "a": "Katabon",
       "id": "bce1121d75",
       "pn": 2,
       "sp": 0
     },
     {
-      "n": "ARAFAT",
-      "s": 2830,
-      "p": 34,
-      "a": "Katabon",
-      "id": "26c8ba0dd7",
-      "pn": 11,
+      "n": "Rohan",
+      "s": 2990,
+      "p": 23,
+      "a": "Mirpur 11",
+      "id": "6a496cc43b",
+      "pn": 9,
       "sp": 0
     },
     {
@@ -103,12 +112,21 @@
       "sp": 0
     },
     {
-      "n": "Rohan",
-      "s": 490,
-      "p": 21,
-      "a": "Mirpur 10",
-      "id": "6a496cc43b",
+      "n": "Anas",
+      "s": 1785,
+      "p": 11,
+      "a": "Shahbag",
+      "id": "464ac34af2",
       "pn": 10,
+      "sp": 0
+    },
+    {
+      "n": "ARAFAT",
+      "s": 1070,
+      "p": 13,
+      "a": "Shahbag",
+      "id": "26c8ba0dd7",
+      "pn": 11,
       "sp": 0
     }
   ]
