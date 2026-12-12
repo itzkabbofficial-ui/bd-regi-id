@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 27,
+  "nextPlayerNumber": 28,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -378,6 +378,20 @@
       "referredBy": "",
       "createdAt": 1797103630585,
       "updatedAt": 1797103676617
+    },
+    "a25bc933aba15a9970c52f0b": {
+      "id": "a25bc933aba15a9970c52f0b",
+      "n": "শাহরিয়ার",
+      "pn": 27,
+      "u": "player27",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797107993612,
+      "updatedAt": 1797107993612
     }
   }
 }
