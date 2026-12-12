@@ -2,7 +2,7 @@
   "date": "12/12/2026",
   "dateKey": "12-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 22,
+  "totalRegistered": 23,
   "players": [
     {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -223,6 +223,16 @@
       "referredBy": "",
       "registeredAt": 1797097827724,
       "registeredAtDhaka": "12/12/2026 23:50:27"
+    },
+    {
+      "id": "14ccffb0f4dcc95085a50127",
+      "pn": 21,
+      "u": "player21",
+      "n": "টেসলা চোর",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797098093728,
+      "registeredAtDhaka": "12/12/2026 23:54:53"
     }
   ]
 }
