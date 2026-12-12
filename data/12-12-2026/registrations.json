@@ -2,7 +2,7 @@
   "date": "12/12/2026",
   "dateKey": "12-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 8,
+  "totalRegistered": 10,
   "players": [
     {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -83,6 +83,26 @@
       "referredBy": "",
       "registeredAt": 1797091617532,
       "registeredAtDhaka": "12/12/2026 22:06:57"
+    },
+    {
+      "id": "fe7662a64584c781652420da",
+      "pn": 8,
+      "u": "player8",
+      "n": "Raju Ahamed",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797091368911,
+      "registeredAtDhaka": "12/12/2026 22:02:48"
+    },
+    {
+      "id": "120ef2d3f197141560d658cf",
+      "pn": 8,
+      "u": "player8",
+      "n": "Shame",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797091644910,
+      "registeredAtDhaka": "12/12/2026 22:07:24"
     }
   ]
 }
