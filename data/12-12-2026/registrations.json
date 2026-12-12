@@ -2,7 +2,7 @@
   "date": "12/12/2026",
   "dateKey": "12-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 19,
+  "totalRegistered": 20,
   "players": [
     {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -193,6 +193,16 @@
       "referredBy": "",
       "registeredAt": 1797095273546,
       "registeredAtDhaka": "12/12/2026 23:07:53"
+    },
+    {
+      "id": "589ed52bb05fdb8a95e1da8f",
+      "pn": 18,
+      "u": "player18",
+      "n": "Md Abu Huraira",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797097098624,
+      "registeredAtDhaka": "12/12/2026 23:38:18"
     }
   ]
 }
