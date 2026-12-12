@@ -75,9 +75,9 @@
     },
     {
       "n": "Md Abu Huraira",
-      "s": 2060,
-      "p": 40,
-      "a": "Shewrapara",
+      "s": 650,
+      "p": 8,
+      "a": "Agargaon",
       "id": "282bfca124",
       "pn": 18,
       "sp": 0
@@ -98,6 +98,15 @@
       "a": "Mirpur 10",
       "id": "6a496cc43b",
       "pn": 10,
+      "sp": 0
+    },
+    {
+      "n": "Rapsan",
+      "s": 300,
+      "p": 7,
+      "a": "Shahbag",
+      "id": "4457aeab17",
+      "pn": 19,
       "sp": 0
     },
     {
@@ -185,9 +194,9 @@
     },
     {
       "n": "Md Abu Huraira",
-      "s": 2060,
-      "p": 40,
-      "a": "Shewrapara",
+      "s": 650,
+      "p": 8,
+      "a": "Agargaon",
       "id": "282bfca124",
       "pn": 18,
       "sp": 0
@@ -208,6 +217,15 @@
       "a": "Mirpur 10",
       "id": "6a496cc43b",
       "pn": 10,
+      "sp": 0
+    },
+    {
+      "n": "Rapsan",
+      "s": 300,
+      "p": 7,
+      "a": "Shahbag",
+      "id": "4457aeab17",
+      "pn": 19,
       "sp": 0
     },
     {
