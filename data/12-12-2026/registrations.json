@@ -2,7 +2,7 @@
   "date": "12/12/2026",
   "dateKey": "12-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 15,
+  "totalRegistered": 16,
   "players": [
     {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -153,6 +153,16 @@
       "referredBy": "",
       "registeredAt": 1797094182499,
       "registeredAtDhaka": "12/12/2026 22:49:42"
+    },
+    {
+      "id": "5a327a8661e2fb07d8bdbfc3",
+      "pn": 14,
+      "u": "player14",
+      "n": "Rifat mia",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797094838768,
+      "registeredAtDhaka": "12/12/2026 23:00:38"
     }
   ]
 }
