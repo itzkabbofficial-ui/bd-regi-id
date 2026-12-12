@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 25,
+  "nextPlayerNumber": 26,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -350,6 +350,20 @@
       "referredBy": "",
       "createdAt": 1797099735635,
       "updatedAt": 1797099987185
+    },
+    "22699f9c9f23133726f4384e": {
+      "id": "22699f9c9f23133726f4384e",
+      "n": "Adiba_Rose🤗",
+      "pn": 25,
+      "u": "player25",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797100000436,
+      "updatedAt": 1797100000436
     }
   }
 }
