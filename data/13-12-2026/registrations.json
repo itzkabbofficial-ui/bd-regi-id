@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 5,
+  "totalRegistered": 6,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -53,6 +53,16 @@
       "referredBy": "",
       "registeredAt": 1797103630585,
       "registeredAtDhaka": "13/12/2026 01:27:10"
+    },
+    {
+      "id": "a25bc933aba15a9970c52f0b",
+      "pn": 27,
+      "u": "player27",
+      "n": "শাহরিয়ার",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797107993612,
+      "registeredAtDhaka": "13/12/2026 02:39:53"
     }
   ]
 }
