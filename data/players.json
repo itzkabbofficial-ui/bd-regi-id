@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 10,
+  "nextPlayerNumber": 11,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -140,6 +140,20 @@
       "referredBy": "",
       "createdAt": 1797092087313,
       "updatedAt": 1797092290236
+    },
+    "e2fc2fa1b8f45a3914e0be5a": {
+      "id": "e2fc2fa1b8f45a3914e0be5a",
+      "n": "Anas",
+      "pn": 10,
+      "u": "player10",
+      "best": 1785,
+      "coins": 11,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797092421309,
+      "updatedAt": 1797092421309
     }
   }
 }
