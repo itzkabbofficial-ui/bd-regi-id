@@ -2,7 +2,7 @@
   "date": "12/12/2026",
   "dateKey": "12-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 12,
+  "totalRegistered": 13,
   "players": [
     {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -123,6 +123,16 @@
       "referredBy": "",
       "registeredAt": 1797092521811,
       "registeredAtDhaka": "12/12/2026 22:22:01"
+    },
+    {
+      "id": "d1ae8db906fc33e4adf01c71",
+      "pn": 11,
+      "u": "player11",
+      "n": "ARAFAT",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797093032513,
+      "registeredAtDhaka": "12/12/2026 22:30:32"
     }
   ]
 }
