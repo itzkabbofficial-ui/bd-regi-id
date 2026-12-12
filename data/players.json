@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 24,
+  "nextPlayerNumber": 25,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -336,6 +336,20 @@
       "referredBy": "",
       "createdAt": 1797098978682,
       "updatedAt": 1797099472386
+    },
+    "fb293b0833fd849bca9f7f60": {
+      "id": "fb293b0833fd849bca9f7f60",
+      "n": "F l e e",
+      "pn": 24,
+      "u": "player24",
+      "best": 3705,
+      "coins": 83,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797099735635,
+      "updatedAt": 1797099987185
     }
   }
 }
