@@ -230,28 +230,28 @@
       "n": "Dj baharul",
       "pn": 16,
       "u": "player16",
-      "best": 0,
-      "coins": 0,
+      "best": 295,
+      "coins": 7,
       "spent": 0,
       "av": "https://i.ibb.co/gbKGqXDy/image.jpg",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797095179983,
-      "updatedAt": 1797095237724
+      "updatedAt": 1797095390494
     },
     "1928398554572db51159ae3e": {
       "id": "1928398554572db51159ae3e",
       "n": "Zillur Rahman",
       "pn": 17,
       "u": "player17",
-      "best": 0,
-      "coins": 0,
+      "best": 200,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797095273546,
-      "updatedAt": 1797095273546
+      "updatedAt": 1797095405336
     }
   }
 }
