@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 3,
+  "nextPlayerNumber": 4,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -28,6 +28,20 @@
       "referredBy": "",
       "createdAt": 1797090913941,
       "updatedAt": 1797090913941
+    },
+    "6c80bbd8dedfd89bf67dd71e": {
+      "id": "6c80bbd8dedfd89bf67dd71e",
+      "n": "SK Saiful YT",
+      "pn": 3,
+      "u": "player3",
+      "best": 1080,
+      "coins": 14,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797090942917,
+      "updatedAt": 1797090942917
     }
   }
 }
