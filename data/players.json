@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 9,
+  "nextPlayerNumber": 11,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -27,7 +27,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797090913941,
-      "updatedAt": 1797091873191
+      "updatedAt": 1797091166041
     },
     "6c80bbd8dedfd89bf67dd71e": {
       "id": "6c80bbd8dedfd89bf67dd71e",
@@ -99,6 +99,20 @@
       "createdAt": 1797091283899,
       "updatedAt": 1797091283899
     },
+    "120ef2d3f197141560d658cf": {
+      "id": "120ef2d3f197141560d658cf",
+      "n": "Shame",
+      "pn": 10,
+      "u": "player10",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797091644910,
+      "updatedAt": 1797091644910
+    },
     "fe7662a64584c781652420da": {
       "id": "fe7662a64584c781652420da",
       "n": "Raju Ahamed",
@@ -112,20 +126,6 @@
       "referredBy": "",
       "createdAt": 1797091368911,
       "updatedAt": 1797091368911
-    },
-    "120ef2d3f197141560d658cf": {
-      "id": "120ef2d3f197141560d658cf",
-      "n": "Shame",
-      "pn": 8,
-      "u": "player8",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797091644910,
-      "updatedAt": 1797091644910
     }
   }
 }
