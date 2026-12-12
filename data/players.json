@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 22,
+  "nextPlayerNumber": 23,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -308,6 +308,20 @@
       "referredBy": "",
       "createdAt": 1797098093728,
       "updatedAt": 1797098577904
+    },
+    "25c0598ba7b5cceb37382f83": {
+      "id": "25c0598ba7b5cceb37382f83",
+      "n": "সিবলিং পং",
+      "pn": 22,
+      "u": "player22",
+      "best": 1020,
+      "coins": 14,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797098592458,
+      "updatedAt": 1797098592458
     }
   }
 }
