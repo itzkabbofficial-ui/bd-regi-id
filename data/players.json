@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 5,
+  "nextPlayerNumber": 6,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -56,6 +56,20 @@
       "referredBy": "",
       "createdAt": 1797091000879,
       "updatedAt": 1797091000879
+    },
+    "982388f1916ffc7c632c08b9": {
+      "id": "982388f1916ffc7c632c08b9",
+      "n": "রানা",
+      "pn": 5,
+      "u": "player5",
+      "best": 3330,
+      "coins": 37,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797091105593,
+      "updatedAt": 1797091105592
     }
   }
 }
