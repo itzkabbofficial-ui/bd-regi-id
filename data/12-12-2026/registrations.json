@@ -2,7 +2,7 @@
   "date": "12/12/2026",
   "dateKey": "12-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 18,
+  "totalRegistered": 19,
   "players": [
     {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -183,6 +183,16 @@
       "referredBy": "",
       "registeredAt": 1797095179983,
       "registeredAtDhaka": "12/12/2026 23:06:19"
+    },
+    {
+      "id": "1928398554572db51159ae3e",
+      "pn": 17,
+      "u": "player17",
+      "n": "Zillur Rahman",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797095273546,
+      "registeredAtDhaka": "12/12/2026 23:07:53"
     }
   ]
 }
