@@ -69,8 +69,15 @@
       "replyTo": null,
       "mentionUids": [],
       "mentionNames": [],
-      "rx": {},
-      "ver": 1797094908662
+      "rx": {
+        "😂": [
+          {
+            "uid": "9cbfa049551abec16c71813c",
+            "n": "Shobuj mia"
+          }
+        ]
+      },
+      "ver": 1797094912612
     }
   ]
 }
