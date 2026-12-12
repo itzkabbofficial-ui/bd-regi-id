@@ -202,28 +202,28 @@
       "n": "Rifat mia",
       "pn": 14,
       "u": "player14",
-      "best": 950,
-      "coins": 44,
+      "best": 2615,
+      "coins": 76,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797094838768,
-      "updatedAt": 1797094972059
+      "updatedAt": 1797095048308
     },
     "9cbfa049551abec16c71813c": {
       "id": "9cbfa049551abec16c71813c",
       "n": "Shobuj mia",
       "pn": 15,
       "u": "player15",
-      "best": 160,
-      "coins": 7,
+      "best": 330,
+      "coins": 15,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797094891137,
-      "updatedAt": 1797094963149
+      "updatedAt": 1797095065597
     }
   }
 }
