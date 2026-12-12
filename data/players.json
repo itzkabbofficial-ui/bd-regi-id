@@ -21,13 +21,13 @@
       "pn": 2,
       "u": "player2",
       "best": 4550,
-      "coins": 43,
+      "coins": 73,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797090913941,
-      "updatedAt": 1797091067257
+      "updatedAt": 1797091166041
     },
     "6c80bbd8dedfd89bf67dd71e": {
       "id": "6c80bbd8dedfd89bf67dd71e",
@@ -35,13 +35,13 @@
       "pn": 3,
       "u": "player3",
       "best": 1640,
-      "coins": 68,
+      "coins": 78,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797090942917,
-      "updatedAt": 1797091102212
+      "updatedAt": 1797091166768
     },
     "eacd227dd29e6719e45c9f58": {
       "id": "eacd227dd29e6719e45c9f58",
