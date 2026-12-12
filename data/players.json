@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 23,
+  "nextPlayerNumber": 24,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -301,13 +301,13 @@
       "pn": 21,
       "u": "player21",
       "best": 49905,
-      "coins": 234,
+      "coins": 254,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797098093728,
-      "updatedAt": 1797098863238
+      "updatedAt": 1797098942189
     },
     "25c0598ba7b5cceb37382f83": {
       "id": "25c0598ba7b5cceb37382f83",
@@ -322,6 +322,20 @@
       "referredBy": "",
       "createdAt": 1797098592458,
       "updatedAt": 1797098845598
+    },
+    "eef770c3d6497e97b5db5e0a": {
+      "id": "eef770c3d6497e97b5db5e0a",
+      "n": "Araf",
+      "pn": 23,
+      "u": "player23",
+      "best": 160,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797098978682,
+      "updatedAt": 1797098978682
     }
   }
 }
