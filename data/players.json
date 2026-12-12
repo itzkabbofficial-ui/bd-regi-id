@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 21,
+  "nextPlayerNumber": 22,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -286,14 +286,28 @@
       "n": "Ggggggggggg",
       "pn": 20,
       "u": "player20",
-      "best": 255,
-      "coins": 7,
+      "best": 440,
+      "coins": 20,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797097827724,
-      "updatedAt": 1797097827724
+      "updatedAt": 1797097887299
+    },
+    "14ccffb0f4dcc95085a50127": {
+      "id": "14ccffb0f4dcc95085a50127",
+      "n": "টেসলা চোর",
+      "pn": 21,
+      "u": "player21",
+      "best": 15686,
+      "coins": 28,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797098093728,
+      "updatedAt": 1797098093727
     }
   }
 }
