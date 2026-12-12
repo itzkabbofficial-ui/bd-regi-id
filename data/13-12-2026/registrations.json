@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 4,
+  "totalRegistered": 5,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -43,6 +43,16 @@
       "referredBy": "",
       "registeredAt": 1797100000436,
       "registeredAtDhaka": "13/12/2026 00:26:40"
+    },
+    {
+      "id": "1fe5c548e0255eadb7abcad7",
+      "pn": 26,
+      "u": "player26",
+      "n": "sk shaon",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797103630585,
+      "registeredAtDhaka": "13/12/2026 01:27:10"
     }
   ]
 }
