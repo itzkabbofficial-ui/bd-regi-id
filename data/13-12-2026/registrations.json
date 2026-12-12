@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 3,
+  "totalRegistered": 4,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -33,6 +33,16 @@
       "referredBy": "",
       "registeredAt": 1797099735635,
       "registeredAtDhaka": "13/12/2026 00:22:15"
+    },
+    {
+      "id": "22699f9c9f23133726f4384e",
+      "pn": 25,
+      "u": "player25",
+      "n": "Adiba_Rose🤗",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797100000436,
+      "registeredAtDhaka": "13/12/2026 00:26:40"
     }
   ]
 }
