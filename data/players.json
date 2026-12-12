@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 19,
+  "nextPlayerNumber": 20,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -266,6 +266,20 @@
       "referredBy": "",
       "createdAt": 1797097098624,
       "updatedAt": 1797097170094
+    },
+    "fd91ceca8034bcfbcc2055d1": {
+      "id": "fd91ceca8034bcfbcc2055d1",
+      "n": "Rapsan",
+      "pn": 19,
+      "u": "player19",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797097231950,
+      "updatedAt": 1797097231950
     }
   }
 }
