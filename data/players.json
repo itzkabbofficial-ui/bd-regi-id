@@ -1,0 +1,19 @@
+{
+  "nextPlayerNumber": 2,
+  "players": {
+    "e2fd6d6397550fafaa1a012a": {
+      "id": "e2fd6d6397550fafaa1a012a",
+      "n": "Aminul Sordar",
+      "pn": 1,
+      "u": "player1",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797089705098,
+      "updatedAt": 1797089705098
+    }
+  }
+}
