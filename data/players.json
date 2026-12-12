@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 3,
+  "nextPlayerNumber": 4,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -15,19 +15,33 @@
       "createdAt": 1797089705098,
       "updatedAt": 1797089705098
     },
-    "eadbbe223925407cb3bb4209": {
-      "id": "eadbbe223925407cb3bb4209",
-      "n": "Hossain Ahmed",
+    "2d02de81c6d71850162bd1bb": {
+      "id": "2d02de81c6d71850162bd1bb",
+      "n": "Nahid Ahamed",
       "pn": 2,
       "u": "player2",
-      "best": 0,
-      "coins": 0,
+      "best": 200,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797090965143,
-      "updatedAt": 1797090965143
+      "createdAt": 1797090913941,
+      "updatedAt": 1797090955136
+    },
+    "6c80bbd8dedfd89bf67dd71e": {
+      "id": "6c80bbd8dedfd89bf67dd71e",
+      "n": "SK Saiful YT",
+      "pn": 3,
+      "u": "player3",
+      "best": 1080,
+      "coins": 21,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797090942917,
+      "updatedAt": 1797090978108
     }
   }
 }
