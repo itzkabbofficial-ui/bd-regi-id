@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 19,
+  "nextPlayerNumber": 20,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -55,7 +55,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797091000879,
-      "updatedAt": 1797091000879
+      "updatedAt": 1797097393376
     },
     "982388f1916ffc7c632c08b9": {
       "id": "982388f1916ffc7c632c08b9",
@@ -258,14 +258,28 @@
       "n": "Md Abu Huraira",
       "pn": 18,
       "u": "player18",
-      "best": 3355,
-      "coins": 106,
+      "best": 650,
+      "coins": 8,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797097098624,
-      "updatedAt": 1797097353978
+      "updatedAt": 1797097170094
+    },
+    "fd91ceca8034bcfbcc2055d1": {
+      "id": "fd91ceca8034bcfbcc2055d1",
+      "n": "Rapsan",
+      "pn": 19,
+      "u": "player19",
+      "best": 300,
+      "coins": 14,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797097231950,
+      "updatedAt": 1797097320305
     }
   }
 }
