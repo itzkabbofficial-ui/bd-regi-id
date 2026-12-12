@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 9,
+  "nextPlayerNumber": 10,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -20,14 +20,14 @@
       "n": "Nahid Ahamed",
       "pn": 2,
       "u": "player2",
-      "best": 4915,
-      "coins": 193,
+      "best": 4550,
+      "coins": 145,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797090913941,
-      "updatedAt": 1797091969223
+      "updatedAt": 1797091611015
     },
     "6c80bbd8dedfd89bf67dd71e": {
       "id": "6c80bbd8dedfd89bf67dd71e",
@@ -63,13 +63,13 @@
       "pn": 5,
       "u": "player5",
       "best": 3330,
-      "coins": 74,
+      "coins": 80,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797091105593,
-      "updatedAt": 1797091980515
+      "updatedAt": 1797092127153
     },
     "0f4a60a778530d18d2130309": {
       "id": "0f4a60a778530d18d2130309",
@@ -126,6 +126,20 @@
       "referredBy": "",
       "createdAt": 1797091644910,
       "updatedAt": 1797091644910
+    },
+    "aa11aad8b1ed1201298566fd": {
+      "id": "aa11aad8b1ed1201298566fd",
+      "n": "Rohan",
+      "pn": 9,
+      "u": "player9",
+      "best": 355,
+      "coins": 27,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797092087313,
+      "updatedAt": 1797092166291
     }
   }
 }
