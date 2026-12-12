@@ -20,14 +20,14 @@
       "n": "Nahid Ahamed",
       "pn": 2,
       "u": "player2",
-      "best": 4550,
-      "coins": 145,
+      "best": 4915,
+      "coins": 193,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797090913941,
-      "updatedAt": 1797091611015
+      "updatedAt": 1797091969223
     },
     "6c80bbd8dedfd89bf67dd71e": {
       "id": "6c80bbd8dedfd89bf67dd71e",
@@ -62,14 +62,14 @@
       "n": "রানা",
       "pn": 5,
       "u": "player5",
-      "best": 7660,
-      "coins": 119,
+      "best": 3520,
+      "coins": 112,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797091105593,
-      "updatedAt": 1797092261750
+      "updatedAt": 1797091994613
     },
     "0f4a60a778530d18d2130309": {
       "id": "0f4a60a778530d18d2130309",
@@ -127,19 +127,19 @@
       "createdAt": 1797091644910,
       "updatedAt": 1797091644910
     },
-    "aa11aad8b1ed1201298566fd": {
-      "id": "aa11aad8b1ed1201298566fd",
-      "n": "Rohan",
+    "e2fc2fa1b8f45a3914e0be5a": {
+      "id": "e2fc2fa1b8f45a3914e0be5a",
+      "n": "Anas",
       "pn": 9,
       "u": "player9",
-      "best": 2005,
-      "coins": 67,
+      "best": 0,
+      "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797092087313,
-      "updatedAt": 1797092290236
+      "createdAt": 1797092347494,
+      "updatedAt": 1797092347494
     }
   }
 }
