@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 26,
+  "nextPlayerNumber": 27,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -55,7 +55,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797091000879,
-      "updatedAt": 1797097398126
+      "updatedAt": 1797091000879
     },
     "982388f1916ffc7c632c08b9": {
       "id": "982388f1916ffc7c632c08b9",
@@ -364,6 +364,20 @@
       "referredBy": "",
       "createdAt": 1797100000436,
       "updatedAt": 1797100068859
+    },
+    "1fe5c548e0255eadb7abcad7": {
+      "id": "1fe5c548e0255eadb7abcad7",
+      "n": "sk shaon",
+      "pn": 26,
+      "u": "player26",
+      "best": 280,
+      "coins": 8,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797103630585,
+      "updatedAt": 1797103676617
     }
   }
 }
