@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 27,
+  "totalRegistered": 28,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -273,6 +273,16 @@
       "referredBy": "",
       "registeredAt": 1797143932860,
       "registeredAtDhaka": "13/12/2026 12:38:52"
+    },
+    {
+      "id": "cd0c59d0ae3f0515be7b5a9a",
+      "pn": 47,
+      "u": "player47",
+      "n": "চুদলিংপং",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797143945201,
+      "registeredAtDhaka": "13/12/2026 12:39:05"
     }
   ]
 }
