@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 60,
+  "nextPlayerNumber": 61,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -812,6 +812,20 @@
       "referredBy": "",
       "createdAt": 1797169340572,
       "updatedAt": 1797169340572
+    },
+    "a6d800820325adb0869fb0f1": {
+      "id": "a6d800820325adb0869fb0f1",
+      "n": "Nafis",
+      "pn": 60,
+      "u": "player60",
+      "best": 1475,
+      "coins": 27,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797169343669,
+      "updatedAt": 1797169343669
     }
   }
 }
