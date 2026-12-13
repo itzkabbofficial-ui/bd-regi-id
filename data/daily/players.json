@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 46,
+  "nextPlayerNumber": 47,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -594,14 +594,14 @@
       "n": "Rohan is the",
       "pn": 44,
       "u": "player44",
-      "best": 950,
-      "coins": 77,
+      "best": 10190,
+      "coins": 116,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797160177306,
-      "updatedAt": 1797160537112
+      "updatedAt": 1797160788747
     },
     "666170af225964e1130d677c": {
       "id": "666170af225964e1130d677c",
@@ -609,13 +609,27 @@
       "pn": 45,
       "u": "player45",
       "best": 6375,
-      "coins": 43,
+      "coins": 63,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797160492318,
-      "updatedAt": 1797160492317
+      "updatedAt": 1797160557087
+    },
+    "86abb2de9e85d5fe0d05bf25": {
+      "id": "86abb2de9e85d5fe0d05bf25",
+      "n": "eyas",
+      "pn": 46,
+      "u": "player46",
+      "best": 220,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797160928414,
+      "updatedAt": 1797160971136
     }
   }
 }
