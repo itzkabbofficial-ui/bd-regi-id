@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 79,
+  "totalRegistered": 80,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -713,6 +713,16 @@
       "referredBy": "",
       "registeredAt": 1797154408963,
       "registeredAtDhaka": "13/12/2026 15:33:28"
+    },
+    {
+      "id": "b442f11d2cc08be87c293bb9",
+      "pn": 66,
+      "u": "player66",
+      "n": "Tasin",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797173055900,
+      "registeredAtDhaka": "13/12/2026 20:44:15"
     },
     {
       "id": "940f78201c9e8b975c663e0b",
