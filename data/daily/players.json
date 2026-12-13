@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 50,
+  "nextPlayerNumber": 51,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -664,14 +664,28 @@
       "n": "Fahhhhhhhh",
       "pn": 49,
       "u": "player49",
-      "best": 7411,
-      "coins": 83,
+      "best": 10888,
+      "coins": 129,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797164415746,
-      "updatedAt": 1797164799394
+      "updatedAt": 1797164867982
+    },
+    "0bd1d1d772ff24e0d0ba3045": {
+      "id": "0bd1d1d772ff24e0d0ba3045",
+      "n": "Tasin",
+      "pn": 50,
+      "u": "player50",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797164987178,
+      "updatedAt": 1797164987178
     }
   }
 }
