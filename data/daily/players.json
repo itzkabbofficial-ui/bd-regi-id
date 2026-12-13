@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 84,
+  "nextPlayerNumber": 85,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -1127,13 +1127,13 @@
       "pn": 82,
       "u": "player82",
       "best": 6338,
-      "coins": 40,
+      "coins": 47,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797178946141,
-      "updatedAt": 1797178946141
+      "updatedAt": 1797178975765
     },
     "2e1674735f86838e9bcafcfc": {
       "id": "2e1674735f86838e9bcafcfc",
@@ -1148,6 +1148,20 @@
       "referredBy": "",
       "createdAt": 1797178970058,
       "updatedAt": 1797178970057
+    },
+    "4f768aa905731c086ad59b27": {
+      "id": "4f768aa905731c086ad59b27",
+      "n": "omar",
+      "pn": 84,
+      "u": "player84",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797178972593,
+      "updatedAt": 1797178972593
     }
   }
 }
