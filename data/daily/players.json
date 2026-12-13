@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 66,
+  "nextPlayerNumber": 67,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -896,6 +896,20 @@
       "referredBy": "",
       "createdAt": 1797154264713,
       "updatedAt": 1797154354112
+    },
+    "a2bdc2eb3df9c5429a765267": {
+      "id": "a2bdc2eb3df9c5429a765267",
+      "n": "ললয়ঙভ্যুফ",
+      "pn": 66,
+      "u": "player66",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797154408963,
+      "updatedAt": 1797154408963
     }
   }
 }
