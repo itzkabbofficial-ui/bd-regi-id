@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 61,
+  "totalRegistered": 59,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -265,14 +265,14 @@
       "registeredAtDhaka": "13/12/2026 12:30:03"
     },
     {
-      "id": "b1d6d7bd6d44679adbb49ffb",
+      "id": "3f027d3c4d71e15f3271df20",
       "pn": 44,
       "u": "player44",
-      "n": "Rohan is the",
+      "n": "Jahid",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797160177306,
-      "registeredAtDhaka": "13/12/2026 17:09:37"
+      "registeredAt": 1797161309206,
+      "registeredAtDhaka": "13/12/2026 17:28:29"
     },
     {
       "id": "26ded6f1c180712245f4dfe5",
@@ -285,16 +285,6 @@
       "registeredAtDhaka": "13/12/2026 12:32:52"
     },
     {
-      "id": "666170af225964e1130d677c",
-      "pn": 45,
-      "u": "player45",
-      "n": "Turjo",
-      "av": "",
-      "referredBy": "",
-      "registeredAt": 1797160492318,
-      "registeredAtDhaka": "13/12/2026 17:14:52"
-    },
-    {
       "id": "f9971c53ff36f100f1f6cdb1",
       "pn": 46,
       "u": "player46",
@@ -303,16 +293,6 @@
       "referredBy": "",
       "registeredAt": 1797143932860,
       "registeredAtDhaka": "13/12/2026 12:38:52"
-    },
-    {
-      "id": "86abb2de9e85d5fe0d05bf25",
-      "pn": 46,
-      "u": "player46",
-      "n": "eyas",
-      "av": "",
-      "referredBy": "",
-      "registeredAt": 1797160928414,
-      "registeredAtDhaka": "13/12/2026 17:22:08"
     },
     {
       "id": "cd0c59d0ae3f0515be7b5a9a",
