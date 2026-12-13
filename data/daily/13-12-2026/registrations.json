@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 57,
+  "totalRegistered": 58,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -233,6 +233,16 @@
       "referredBy": "",
       "registeredAt": 1797142777064,
       "registeredAtDhaka": "13/12/2026 12:19:37"
+    },
+    {
+      "id": "0ff68e990f49d4096b7219ec",
+      "pn": 43,
+      "u": "player43",
+      "n": "নাভিল যাক",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797159493933,
+      "registeredAtDhaka": "13/12/2026 16:58:13"
     },
     {
       "id": "d3ef3707a0e833087ac844a1",
