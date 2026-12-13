@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 38,
+  "nextPlayerNumber": 39,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -20,14 +20,14 @@
       "n": "Nahid Ahamed",
       "pn": 2,
       "u": "player2",
-      "best": 7269,
-      "coins": 200,
+      "best": 4915,
+      "coins": 213,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797090913941,
-      "updatedAt": 1797137103594
+      "updatedAt": 1797137261307
     },
     "6c80bbd8dedfd89bf67dd71e": {
       "id": "6c80bbd8dedfd89bf67dd71e",
@@ -505,33 +505,47 @@
       "createdAt": 1797134476523,
       "updatedAt": 1797134476521
     },
-    "490c7708c1ba54887a8a39ce": {
-      "id": "490c7708c1ba54887a8a39ce",
-      "n": "Rajrajrajrajaj",
+    "b2b964d1d15ad9312abee2c9": {
+      "id": "b2b964d1d15ad9312abee2c9",
+      "n": "Ikbal hasan",
       "pn": 36,
       "u": "player36",
-      "best": 0,
-      "coins": 0,
+      "best": 1785,
+      "coins": 13,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797137116506,
-      "updatedAt": 1797137116506
+      "createdAt": 1797135988929,
+      "updatedAt": 1797135988928
     },
-    "2266243e9407f69787c749ee": {
-      "id": "2266243e9407f69787c749ee",
-      "n": "Shehzad",
+    "61bf763d7ba2b09fba9aafff": {
+      "id": "61bf763d7ba2b09fba9aafff",
+      "n": "Police",
       "pn": 37,
       "u": "player37",
+      "best": 8103,
+      "coins": 54,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797136343910,
+      "updatedAt": 1797136343909
+    },
+    "115212d4586ebc2b8ede6de4": {
+      "id": "115212d4586ebc2b8ede6de4",
+      "n": "raju ahamed",
+      "pn": 38,
+      "u": "player38",
       "best": 0,
       "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797137205954,
-      "updatedAt": 1797137205954
+      "createdAt": 1797137240682,
+      "updatedAt": 1797137240682
     }
   }
 }
