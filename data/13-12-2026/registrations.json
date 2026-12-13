@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 12,
+  "totalRegistered": 15,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -123,6 +123,36 @@
       "referredBy": "",
       "registeredAt": 1797133092738,
       "registeredAtDhaka": "13/12/2026 09:38:12"
+    },
+    {
+      "id": "cecd1c11621fcae41da4914d",
+      "pn": 34,
+      "u": "player34",
+      "n": "BTS",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797133188699,
+      "registeredAtDhaka": "13/12/2026 09:39:48"
+    },
+    {
+      "id": "a0d40ffbbee3bbea9e1cb60c",
+      "pn": 35,
+      "u": "player35",
+      "n": "আর",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797134476523,
+      "registeredAtDhaka": "13/12/2026 10:01:16"
+    },
+    {
+      "id": "b2b964d1d15ad9312abee2c9",
+      "pn": 36,
+      "u": "player36",
+      "n": "Ikbal hasan",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797135988929,
+      "registeredAtDhaka": "13/12/2026 10:26:28"
     }
   ]
 }
