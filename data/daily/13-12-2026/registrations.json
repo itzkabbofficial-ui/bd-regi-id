@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 68,
+  "totalRegistered": 69,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -493,6 +493,16 @@
       "referredBy": "",
       "registeredAt": 1797150089873,
       "registeredAtDhaka": "13/12/2026 14:21:29"
+    },
+    {
+      "id": "f36f6b2e4db9cf8feb0bd5a2",
+      "pn": 55,
+      "u": "player55",
+      "n": "Zayan",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797167356506,
+      "registeredAtDhaka": "13/12/2026 19:09:16"
     },
     {
       "id": "22fe092ac219fbba6fbb2292",
