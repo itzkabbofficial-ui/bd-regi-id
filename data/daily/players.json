@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 76,
+  "nextPlayerNumber": 77,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -1036,6 +1036,20 @@
       "referredBy": "",
       "createdAt": 1797174171771,
       "updatedAt": 1797174171770
+    },
+    "c2527a9dacdf1f359c53178a": {
+      "id": "c2527a9dacdf1f359c53178a",
+      "n": "TAFSIRBRO1234567",
+      "pn": 76,
+      "u": "player76",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797174180378,
+      "updatedAt": 1797174180378
     }
   }
 }
