@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 15,
+  "totalRegistered": 16,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -153,6 +153,16 @@
       "referredBy": "",
       "registeredAt": 1797135988929,
       "registeredAtDhaka": "13/12/2026 10:26:28"
+    },
+    {
+      "id": "490c7708c1ba54887a8a39ce",
+      "pn": 36,
+      "u": "player36",
+      "n": "Rajrajrajrajaj",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797137116506,
+      "registeredAtDhaka": "13/12/2026 10:45:16"
     }
   ]
 }
