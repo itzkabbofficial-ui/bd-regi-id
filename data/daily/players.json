@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 67,
+  "nextPlayerNumber": 68,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -910,6 +910,20 @@
       "referredBy": "",
       "createdAt": 1797154789099,
       "updatedAt": 1797154822113
+    },
+    "940f78201c9e8b975c663e0b": {
+      "id": "940f78201c9e8b975c663e0b",
+      "n": "Gamingazan",
+      "pn": 67,
+      "u": "player67",
+      "best": 3155,
+      "coins": 24,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797155412155,
+      "updatedAt": 1797155412155
     }
   }
 }
