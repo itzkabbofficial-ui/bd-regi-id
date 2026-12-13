@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 49,
+  "totalRegistered": 51,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -475,24 +475,44 @@
       "registeredAtDhaka": "13/12/2026 15:31:04"
     },
     {
-      "id": "22fc885ebb796f6d89ea6eec",
+      "id": "a2bdc2eb3df9c5429a765267",
       "pn": 66,
       "u": "player66",
-      "n": "TAHMID Officer",
+      "n": "ললয়ঙভ্যুফ",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797154789099,
-      "registeredAtDhaka": "13/12/2026 15:39:49"
+      "registeredAt": 1797154408963,
+      "registeredAtDhaka": "13/12/2026 15:33:28"
+    },
+    {
+      "id": "8887ebb0065b45b64cf9a04c",
+      "pn": 67,
+      "u": "player67",
+      "n": "Nafiz",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797154711767,
+      "registeredAtDhaka": "13/12/2026 15:38:31"
     },
     {
       "id": "940f78201c9e8b975c663e0b",
-      "pn": 67,
-      "u": "player67",
+      "pn": 68,
+      "u": "player68",
       "n": "Gamingazan",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797155412155,
-      "registeredAtDhaka": "13/12/2026 15:50:12"
+      "registeredAt": 1797155664976,
+      "registeredAtDhaka": "13/12/2026 15:54:24"
+    },
+    {
+      "id": "241d15df945af1f1ca0d85c8",
+      "pn": 69,
+      "u": "player69",
+      "n": "Rakib",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797155750101,
+      "registeredAtDhaka": "13/12/2026 15:55:50"
     }
   ]
 }
