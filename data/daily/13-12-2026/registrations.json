@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 78,
+  "totalRegistered": 79,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -693,6 +693,16 @@
       "referredBy": "",
       "registeredAt": 1797154264713,
       "registeredAtDhaka": "13/12/2026 15:31:04"
+    },
+    {
+      "id": "808fa15e2d1c6c39f5f3fd93",
+      "pn": 65,
+      "u": "player65",
+      "n": "ফোতা জাহাঙ্গীর",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797170978035,
+      "registeredAtDhaka": "13/12/2026 20:09:38"
     },
     {
       "id": "a2bdc2eb3df9c5429a765267",
