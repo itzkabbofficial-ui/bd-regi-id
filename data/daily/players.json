@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 57,
+  "nextPlayerNumber": 58,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -770,6 +770,20 @@
       "referredBy": "",
       "createdAt": 1797168657350,
       "updatedAt": 1797168898064
+    },
+    "354e87bfdfcfc9ce20936e3a": {
+      "id": "354e87bfdfcfc9ce20936e3a",
+      "n": "AHASAN",
+      "pn": 57,
+      "u": "player57",
+      "best": 5459,
+      "coins": 36,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797168952834,
+      "updatedAt": 1797168952834
     }
   }
 }
