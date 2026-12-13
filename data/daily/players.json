@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 76,
+  "nextPlayerNumber": 77,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -1036,6 +1036,20 @@
       "referredBy": "",
       "createdAt": 1797173834972,
       "updatedAt": 1797173834971
+    },
+    "3abeb33b9d8565fb22d5e950": {
+      "id": "3abeb33b9d8565fb22d5e950",
+      "n": "Sazib",
+      "pn": 76,
+      "u": "player76",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797174079826,
+      "updatedAt": 1797174079826
     }
   }
 }
