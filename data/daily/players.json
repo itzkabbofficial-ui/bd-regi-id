@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 81,
+  "nextPlayerNumber": 82,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -55,7 +55,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797091000879,
-      "updatedAt": 1797091000879
+      "updatedAt": 1797177606175
     },
     "982388f1916ffc7c632c08b9": {
       "id": "982388f1916ffc7c632c08b9",
@@ -1056,14 +1056,14 @@
       "n": "রিয়ান শেখ",
       "pn": 77,
       "u": "player77",
-      "best": 425,
-      "coins": 14,
+      "best": 3410,
+      "coins": 50,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797175076705,
-      "updatedAt": 1797177733421
+      "updatedAt": 1797177866121
     },
     "77278699a9f6ac3a9389512b": {
       "id": "77278699a9f6ac3a9389512b",
@@ -1093,19 +1093,33 @@
       "createdAt": 1797176330772,
       "updatedAt": 1797176519581
     },
-    "5d315ba994b782bc5f77d23c": {
-      "id": "5d315ba994b782bc5f77d23c",
-      "n": "Alamin",
+    "2e1674735f86838e9bcafcfc": {
+      "id": "2e1674735f86838e9bcafcfc",
+      "n": "ELITEPOWER",
       "pn": 80,
       "u": "player80",
+      "best": 1965,
+      "coins": 31,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797178363812,
+      "updatedAt": 1797178432748
+    },
+    "d122d3801b686454ecf1c9ce": {
+      "id": "d122d3801b686454ecf1c9ce",
+      "n": "Saifan 3725890#?",
+      "pn": 81,
+      "u": "player81",
       "best": 0,
       "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797178486053,
-      "updatedAt": 1797178486053
+      "createdAt": 1797178559019,
+      "updatedAt": 1797178559019
     }
   }
 }
