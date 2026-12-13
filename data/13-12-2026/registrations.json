@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 8,
+  "totalRegistered": 9,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -83,6 +83,16 @@
       "referredBy": "",
       "registeredAt": 1797126427795,
       "registeredAtDhaka": "13/12/2026 07:47:07"
+    },
+    {
+      "id": "70a9bb7ef7b4f15f7b522ba2",
+      "pn": 30,
+      "u": "player30",
+      "n": "পুলিশ ম্যান",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797128596218,
+      "registeredAtDhaka": "13/12/2026 08:23:16"
     }
   ]
 }
