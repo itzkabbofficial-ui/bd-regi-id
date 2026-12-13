@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 35,
+  "nextPlayerNumber": 36,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -468,14 +468,14 @@
       "n": "Najbul",
       "pn": 33,
       "u": "player33",
-      "best": 10283,
-      "coins": 101,
+      "best": 12121,
+      "coins": 143,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797132354304,
-      "updatedAt": 1797132564454
+      "updatedAt": 1797132748588
     },
     "76d184a4be566d816ebbb636": {
       "id": "76d184a4be566d816ebbb636",
@@ -490,6 +490,20 @@
       "referredBy": "",
       "createdAt": 1797132358239,
       "updatedAt": 1797132526261
+    },
+    "1b7c05ea6f523dbc5c56ff59": {
+      "id": "1b7c05ea6f523dbc5c56ff59",
+      "n": "KIBRIYA",
+      "pn": 35,
+      "u": "player35",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797133060641,
+      "updatedAt": 1797133060641
     }
   }
 }
