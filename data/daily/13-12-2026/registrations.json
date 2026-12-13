@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 66,
+  "totalRegistered": 65,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -421,8 +421,8 @@
       "n": "RiFat",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797165315410,
-      "registeredAtDhaka": "13/12/2026 18:35:15"
+      "registeredAt": 1797165181710,
+      "registeredAtDhaka": "13/12/2026 18:33:01"
     },
     {
       "id": "823e5a1070d92ccce22c3247",
@@ -433,16 +433,6 @@
       "referredBy": "",
       "registeredAt": 1797147728796,
       "registeredAtDhaka": "13/12/2026 13:42:08"
-    },
-    {
-      "id": "c89a4dc6b276b86fccb3ce15",
-      "pn": 52,
-      "u": "player52",
-      "n": "Zoro",
-      "av": "",
-      "referredBy": "",
-      "registeredAt": 1797165330790,
-      "registeredAtDhaka": "13/12/2026 18:35:30"
     },
     {
       "id": "3f362e47d239b7750e4b4519",
