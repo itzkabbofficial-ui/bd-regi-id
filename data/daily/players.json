@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 45,
+  "nextPlayerNumber": 46,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -602,6 +602,20 @@
       "referredBy": "",
       "createdAt": 1797160177306,
       "updatedAt": 1797160461947
+    },
+    "666170af225964e1130d677c": {
+      "id": "666170af225964e1130d677c",
+      "n": "Turjo",
+      "pn": 45,
+      "u": "player45",
+      "best": 6375,
+      "coins": 43,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797160492318,
+      "updatedAt": 1797160492317
     }
   }
 }
