@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 80,
+  "totalRegistered": 81,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -723,6 +723,16 @@
       "referredBy": "",
       "registeredAt": 1797173055900,
       "registeredAtDhaka": "13/12/2026 20:44:15"
+    },
+    {
+      "id": "7e7da3773ed3eed54c676dbc",
+      "pn": 67,
+      "u": "player67",
+      "n": "Ronaldo",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797173229803,
+      "registeredAtDhaka": "13/12/2026 20:47:09"
     },
     {
       "id": "940f78201c9e8b975c663e0b",
