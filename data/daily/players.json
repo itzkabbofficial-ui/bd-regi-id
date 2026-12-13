@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 68,
+  "nextPlayerNumber": 69,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -917,13 +917,27 @@
       "pn": 67,
       "u": "player67",
       "best": 6732,
-      "coins": 122,
+      "coins": 140,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797171413234,
-      "updatedAt": 1797171823829
+      "updatedAt": 1797171875554
+    },
+    "0d7de0b9a6ab160d666d1e49": {
+      "id": "0d7de0b9a6ab160d666d1e49",
+      "n": "লিয়াম হোসাইন",
+      "pn": 68,
+      "u": "player68",
+      "best": 19510,
+      "coins": 85,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797171905189,
+      "updatedAt": 1797171905189
     }
   }
 }
