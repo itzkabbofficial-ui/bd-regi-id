@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 71,
+  "totalRegistered": 72,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -535,14 +535,14 @@
       "registeredAtDhaka": "13/12/2026 14:34:43"
     },
     {
-      "id": "a6d800820325adb0869fb0f1",
+      "id": "354e87bfdfcfc9ce20936e3a",
       "pn": 57,
       "u": "player57",
-      "n": "Nafis",
+      "n": "AHASAN",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797169245097,
-      "registeredAtDhaka": "13/12/2026 19:40:45"
+      "registeredAt": 1797168952834,
+      "registeredAtDhaka": "13/12/2026 19:35:52"
     },
     {
       "id": "1235c001689fe1b038886d82",
@@ -553,6 +553,16 @@
       "referredBy": "",
       "registeredAt": 1797151552389,
       "registeredAtDhaka": "13/12/2026 14:45:52"
+    },
+    {
+      "id": "6363b83560b29b88c0ce4a1d",
+      "pn": 58,
+      "u": "player58",
+      "n": "Safu",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797169278419,
+      "registeredAtDhaka": "13/12/2026 19:41:18"
     },
     {
       "id": "4f03b8c0f707dea32e540912",
