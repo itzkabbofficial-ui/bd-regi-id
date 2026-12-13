@@ -1,5 +1,5 @@
 {
-  "nextMsgId": 15,
+  "nextMsgId": 13,
   "messages": [
     {
       "id": 1,
@@ -210,44 +210,6 @@
       "mentionNames": [],
       "rx": {},
       "ver": 1797139821921
-    },
-    {
-      "id": 13,
-      "t": "@নাভিল যাক 💩",
-      "n": "Rmchxjfkf",
-      "pn": 45,
-      "u": "player45",
-      "av": "",
-      "ts": 1797162283,
-      "sentAtDhaka": "13/12/2026 17:44:43",
-      "uid": "38a5efe35ca3ebac9e33b202",
-      "sp": 0,
-      "replyTo": null,
-      "mentionUids": [
-        "0ff68e990f49d4096b7219ec"
-      ],
-      "mentionNames": [
-        "নাভিল যাক"
-      ],
-      "rx": {},
-      "ver": 1797162283251
-    },
-    {
-      "id": 14,
-      "t": "Assalamu",
-      "n": "আরিয়ান",
-      "pn": 60,
-      "u": "player60",
-      "av": "https://i.ibb.co/gbKGqXDy/image.jpg",
-      "ts": 1797173231,
-      "sentAtDhaka": "13/12/2026 20:47:11",
-      "uid": "a1d21fba2632c80adf690e25",
-      "sp": 0,
-      "replyTo": null,
-      "mentionUids": [],
-      "mentionNames": [],
-      "rx": {},
-      "ver": 1797173231488
     }
   ]
 }
