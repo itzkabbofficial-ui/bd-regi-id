@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 79,
+  "totalRegistered": 80,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -713,6 +713,16 @@
       "referredBy": "",
       "registeredAt": 1797154408963,
       "registeredAtDhaka": "13/12/2026 15:33:28"
+    },
+    {
+      "id": "69b3d21c8e45abb57898f0ca",
+      "pn": 66,
+      "u": "player66",
+      "n": "Saiful islam",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797170980938,
+      "registeredAtDhaka": "13/12/2026 20:09:40"
     },
     {
       "id": "940f78201c9e8b975c663e0b",
