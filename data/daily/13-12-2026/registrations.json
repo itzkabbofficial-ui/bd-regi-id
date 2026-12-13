@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 40,
+  "totalRegistered": 41,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -403,6 +403,16 @@
       "referredBy": "",
       "registeredAt": 1797151552389,
       "registeredAtDhaka": "13/12/2026 14:45:52"
+    },
+    {
+      "id": "4f03b8c0f707dea32e540912",
+      "pn": 59,
+      "u": "player59",
+      "n": "Tanjila Tanna",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797151853264,
+      "registeredAtDhaka": "13/12/2026 14:50:53"
     }
   ]
 }
