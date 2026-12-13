@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 25,
+  "totalRegistered": 26,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -253,6 +253,16 @@
       "referredBy": "",
       "registeredAt": 1797144536821,
       "registeredAtDhaka": "13/12/2026 12:48:56"
+    },
+    {
+      "id": "f9971c53ff36f100f1f6cdb1",
+      "pn": 46,
+      "u": "player46",
+      "n": "বাইক লাভার",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797144543874,
+      "registeredAtDhaka": "13/12/2026 12:49:03"
     }
   ]
 }
