@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 47,
+  "nextPlayerNumber": 48,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -594,42 +594,56 @@
       "n": "Jahid",
       "pn": 44,
       "u": "player44",
-      "best": 3915,
-      "coins": 36,
+      "best": 0,
+      "coins": 20,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797161309206,
-      "updatedAt": 1797161396127
+      "updatedAt": 1797161384990
     },
     "38a5efe35ca3ebac9e33b202": {
       "id": "38a5efe35ca3ebac9e33b202",
       "n": "Rmchxjfkf",
       "pn": 45,
       "u": "player45",
-      "best": 3155,
-      "coins": 19,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797162277616,
-      "updatedAt": 1797162509093
-    },
-    "55e82e450d8f30be1bea159f": {
-      "id": "55e82e450d8f30be1bea159f",
-      "n": "Mims fun",
-      "pn": 46,
-      "u": "player46",
       "best": 0,
       "coins": 0,
       "spent": 0,
+      "av": "https://i.ibb.co.com/s9h4wHsR/game-over-glitch-logo-png-seeklogo-544497.png",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797162180720,
+      "updatedAt": 1797162253980
+    },
+    "04ba9ced95bb8dcca21e8768": {
+      "id": "04ba9ced95bb8dcca21e8768",
+      "n": "Adnan...vai",
+      "pn": 46,
+      "u": "player46",
+      "best": 4405,
+      "coins": 67,
+      "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797162286396,
-      "updatedAt": 1797162286396
+      "createdAt": 1797162202501,
+      "updatedAt": 1797162369970
+    },
+    "c427809108cd260cb1b31325": {
+      "id": "c427809108cd260cb1b31325",
+      "n": "RS Rifat",
+      "pn": 47,
+      "u": "player47",
+      "best": 1310,
+      "coins": 29,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797162929283,
+      "updatedAt": 1797162929282
     }
   }
 }
