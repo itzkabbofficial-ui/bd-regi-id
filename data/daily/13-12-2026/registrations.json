@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 81,
+  "totalRegistered": 86,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -535,14 +535,14 @@
       "registeredAtDhaka": "13/12/2026 14:34:43"
     },
     {
-      "id": "a6d800820325adb0869fb0f1",
+      "id": "354e87bfdfcfc9ce20936e3a",
       "pn": 57,
       "u": "player57",
-      "n": "Nafis",
+      "n": "AHASAN",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797169245097,
-      "registeredAtDhaka": "13/12/2026 19:40:45"
+      "registeredAt": 1797168952834,
+      "registeredAtDhaka": "13/12/2026 19:35:52"
     },
     {
       "id": "1235c001689fe1b038886d82",
@@ -555,14 +555,14 @@
       "registeredAtDhaka": "13/12/2026 14:45:52"
     },
     {
-      "id": "5e7bcc08d8dd52ce56a20695",
+      "id": "6363b83560b29b88c0ce4a1d",
       "pn": 58,
       "u": "player58",
-      "n": "minhaj hossin",
+      "n": "Safu",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797170158608,
-      "registeredAtDhaka": "13/12/2026 19:55:58"
+      "registeredAt": 1797169278419,
+      "registeredAtDhaka": "13/12/2026 19:41:18"
     },
     {
       "id": "4f03b8c0f707dea32e540912",
@@ -575,14 +575,14 @@
       "registeredAtDhaka": "13/12/2026 14:50:53"
     },
     {
-      "id": "7de6b69ba1ab2a6b6b401fe5",
+      "id": "6b78eb1da3c8509b07e6608b",
       "pn": 59,
       "u": "player59",
-      "n": "Muhammad",
+      "n": "Cdi",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797170537609,
-      "registeredAtDhaka": "13/12/2026 20:02:17"
+      "registeredAt": 1797169340572,
+      "registeredAtDhaka": "13/12/2026 19:42:20"
     },
     {
       "id": "fac2521c4f46daade94cca2c",
@@ -595,14 +595,14 @@
       "registeredAtDhaka": "13/12/2026 14:58:24"
     },
     {
-      "id": "a1d21fba2632c80adf690e25",
+      "id": "a6d800820325adb0869fb0f1",
       "pn": 60,
       "u": "player60",
-      "n": "আরিয়ান",
-      "av": "https://i.ibb.co/gbKGqXDy/image.jpg",
+      "n": "Nafis",
+      "av": "",
       "referredBy": "",
-      "registeredAt": 1797170803265,
-      "registeredAtDhaka": "13/12/2026 20:06:43"
+      "registeredAt": 1797169343669,
+      "registeredAtDhaka": "13/12/2026 19:42:23"
     },
     {
       "id": "b297aacfbbc0aac413575903",
@@ -615,14 +615,14 @@
       "registeredAtDhaka": "13/12/2026 15:08:31"
     },
     {
-      "id": "808fa15e2d1c6c39f5f3fd93",
+      "id": "f0adfb61d26b39522dc55a20",
       "pn": 61,
       "u": "player61",
-      "n": "ফোতা জাহাঙ্গীর",
+      "n": "Ding dong",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797170890916,
-      "registeredAtDhaka": "13/12/2026 20:08:10"
+      "registeredAt": 1797169588106,
+      "registeredAtDhaka": "13/12/2026 19:46:28"
     },
     {
       "id": "74b53239b311e34b83e0f8e8",
@@ -635,14 +635,14 @@
       "registeredAtDhaka": "13/12/2026 15:10:12"
     },
     {
-      "id": "0d7de0b9a6ab160d666d1e49",
+      "id": "1691ece5041256f33dd1209e",
       "pn": 62,
       "u": "player62",
-      "n": "লিয়াম হোসাইন",
+      "n": "Rafi sheikh",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797171472525,
-      "registeredAtDhaka": "13/12/2026 20:17:52"
+      "registeredAt": 1797169876336,
+      "registeredAtDhaka": "13/12/2026 19:51:16"
     },
     {
       "id": "bab25765b17ee2945ab0c88c",
@@ -655,14 +655,14 @@
       "registeredAtDhaka": "13/12/2026 15:25:57"
     },
     {
-      "id": "48f52aec3e841440b16b2d49",
+      "id": "f1386f55689d2d8914b9e612",
       "pn": 63,
       "u": "player63",
-      "n": "Saikat",
+      "n": "Aniruddha",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797172310637,
-      "registeredAtDhaka": "13/12/2026 20:31:50"
+      "registeredAt": 1797170091157,
+      "registeredAtDhaka": "13/12/2026 19:54:51"
     },
     {
       "id": "0e77c8455cac35b3e39b12f2",
@@ -675,14 +675,14 @@
       "registeredAtDhaka": "13/12/2026 15:27:14"
     },
     {
-      "id": "7e38c6df09ca12ccc1d4ec6e",
+      "id": "93596918301ad609b02f64c8",
       "pn": 64,
       "u": "player64",
-      "n": "Afjal",
+      "n": "Tamim",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797172371624,
-      "registeredAtDhaka": "13/12/2026 20:32:51"
+      "registeredAt": 1797170915926,
+      "registeredAtDhaka": "13/12/2026 20:08:35"
     },
     {
       "id": "cfc411566e6cf963c29ad71d",
@@ -695,14 +695,14 @@
       "registeredAtDhaka": "13/12/2026 15:31:04"
     },
     {
-      "id": "31840084d7f29fee8c754ba4",
+      "id": "808fa15e2d1c6c39f5f3fd93",
       "pn": 65,
       "u": "player65",
-      "n": "Poran",
+      "n": "ফোতা জাহাঙ্গীর",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797172973884,
-      "registeredAtDhaka": "13/12/2026 20:42:53"
+      "registeredAt": 1797170978035,
+      "registeredAtDhaka": "13/12/2026 20:09:38"
     },
     {
       "id": "a2bdc2eb3df9c5429a765267",
@@ -715,24 +715,24 @@
       "registeredAtDhaka": "13/12/2026 15:33:28"
     },
     {
-      "id": "b442f11d2cc08be87c293bb9",
+      "id": "69b3d21c8e45abb57898f0ca",
       "pn": 66,
       "u": "player66",
-      "n": "Tasin",
+      "n": "Saiful islam",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797173055900,
-      "registeredAtDhaka": "13/12/2026 20:44:15"
+      "registeredAt": 1797170980938,
+      "registeredAtDhaka": "13/12/2026 20:09:40"
     },
     {
-      "id": "7e7da3773ed3eed54c676dbc",
+      "id": "a1d21fba2632c80adf690e25",
       "pn": 67,
       "u": "player67",
-      "n": "Ronaldo",
+      "n": "আরিয়ান",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797173229803,
-      "registeredAtDhaka": "13/12/2026 20:47:09"
+      "registeredAt": 1797171413234,
+      "registeredAtDhaka": "13/12/2026 20:16:53"
     },
     {
       "id": "940f78201c9e8b975c663e0b",
@@ -745,6 +745,16 @@
       "registeredAtDhaka": "13/12/2026 15:54:24"
     },
     {
+      "id": "0d7de0b9a6ab160d666d1e49",
+      "pn": 68,
+      "u": "player68",
+      "n": "লিয়াম হোসাইন",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797171905189,
+      "registeredAtDhaka": "13/12/2026 20:25:05"
+    },
+    {
       "id": "241d15df945af1f1ca0d85c8",
       "pn": 69,
       "u": "player69",
@@ -753,6 +763,16 @@
       "referredBy": "",
       "registeredAt": 1797155750101,
       "registeredAtDhaka": "13/12/2026 15:55:50"
+    },
+    {
+      "id": "48f52aec3e841440b16b2d49",
+      "pn": 69,
+      "u": "player69",
+      "n": "Saikat",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797172440363,
+      "registeredAtDhaka": "13/12/2026 20:34:00"
     },
     {
       "id": "7728e9c57f53180e9d80019e",
@@ -765,6 +785,16 @@
       "registeredAtDhaka": "13/12/2026 16:01:23"
     },
     {
+      "id": "7e38c6df09ca12ccc1d4ec6e",
+      "pn": 70,
+      "u": "player70",
+      "n": "Afjal",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797172442146,
+      "registeredAtDhaka": "13/12/2026 20:34:02"
+    },
+    {
       "id": "ec6fd438f10917f0c5eb31b6",
       "pn": 71,
       "u": "player71",
@@ -775,6 +805,16 @@
       "registeredAtDhaka": "13/12/2026 16:02:09"
     },
     {
+      "id": "b442f11d2cc08be87c293bb9",
+      "pn": 71,
+      "u": "player71",
+      "n": "Tasin",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797172575562,
+      "registeredAtDhaka": "13/12/2026 20:36:15"
+    },
+    {
       "id": "9906219f74ed73c5f9598779",
       "pn": 72,
       "u": "player72",
@@ -783,6 +823,16 @@
       "referredBy": "",
       "registeredAt": 1797156901261,
       "registeredAtDhaka": "13/12/2026 16:15:01"
+    },
+    {
+      "id": "7e7da3773ed3eed54c676dbc",
+      "pn": 72,
+      "u": "player72",
+      "n": "Ronaldo",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797173278866,
+      "registeredAtDhaka": "13/12/2026 20:47:58"
     },
     {
       "id": "1bbd9f6c45ada4d6bdc991ee",
