@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 70,
+  "nextPlayerNumber": 71,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -952,6 +952,20 @@
       "referredBy": "",
       "createdAt": 1797155750101,
       "updatedAt": 1797156004059
+    },
+    "7728e9c57f53180e9d80019e": {
+      "id": "7728e9c57f53180e9d80019e",
+      "n": "bokachoda",
+      "pn": 70,
+      "u": "player70",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797156083531,
+      "updatedAt": 1797156083531
     }
   }
 }
