@@ -156,34 +156,23 @@
     },
     {
       "id": 18,
-      "uid": "d16b0c783d34e7498d567076",
-      "pn": 399,
-      "u": "player399",
-      "n": "☞DJ★B4H4RUL",
-      "av": "https://i.ibb.co/gbKGqXDy/image.jpg",
-      "t": "@Tanjila Tanna",
-      "ts": 1797181283,
-      "sentAtDhaka": "13/12/2026 23:01:23",
+      "uid": "2bcfdd8968a8b6a3e35bf668",
+      "pn": 361,
+      "u": "player361",
+      "n": "Apon",
+      "av": "",
+      "t": "Kire",
+      "ts": 1797182102,
+      "sentAtDhaka": "13/12/2026 23:15:02",
       "sp": 0,
       "replyTo": null,
-      "mentionUids": [
-        "4f03b8c0f707dea32e540912"
-      ],
-      "mentionNames": [
-        "Tanjila Tanna"
-      ],
-      "rx": {
-        "🔥": [
-          {
-            "uid": "d16b0c783d34e7498d567076",
-            "n": "☞DJ★B4H4RUL"
-          }
-        ]
-      },
+      "mentionUids": [],
+      "mentionNames": [],
+      "rx": {},
       "ed": 0,
       "editedAt": 0,
       "deleted": 0,
-      "ver": 1797181288537
+      "ver": 1797182102875
     }
   ]
 }
