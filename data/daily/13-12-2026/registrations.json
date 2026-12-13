@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 38,
+  "totalRegistered": 39,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -383,6 +383,16 @@
       "referredBy": "",
       "registeredAt": 1797150208606,
       "registeredAtDhaka": "13/12/2026 14:23:28"
+    },
+    {
+      "id": "11b316b45faf11a696285f40",
+      "pn": 57,
+      "u": "player57",
+      "n": "Alvi",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797150883022,
+      "registeredAtDhaka": "13/12/2026 14:34:43"
     }
   ]
 }
