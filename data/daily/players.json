@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 75,
+  "nextPlayerNumber": 73,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -301,13 +301,13 @@
       "pn": 21,
       "u": "player21",
       "best": 49905,
-      "coins": 466,
+      "coins": 385,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797098093728,
-      "updatedAt": 1797154694868
+      "updatedAt": 1797099491563
     },
     "25c0598ba7b5cceb37382f83": {
       "id": "25c0598ba7b5cceb37382f83",
@@ -321,7 +321,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797098592458,
-      "updatedAt": 1797154304821
+      "updatedAt": 1797098990099
     },
     "eef770c3d6497e97b5db5e0a": {
       "id": "eef770c3d6497e97b5db5e0a",
@@ -888,140 +888,112 @@
       "n": "Abdullah",
       "pn": 65,
       "u": "player65",
-      "best": 350,
-      "coins": 7,
+      "best": 0,
+      "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797154264713,
-      "updatedAt": 1797154354112
+      "updatedAt": 1797154264713
     },
-    "a2bdc2eb3df9c5429a765267": {
-      "id": "a2bdc2eb3df9c5429a765267",
-      "n": "ললয়ঙভ্যুফ",
+    "22fc885ebb796f6d89ea6eec": {
+      "id": "22fc885ebb796f6d89ea6eec",
+      "n": "TAHMID Officer",
       "pn": 66,
       "u": "player66",
-      "best": 0,
-      "coins": 0,
+      "best": 190,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797154408963,
-      "updatedAt": 1797154408963
-    },
-    "8887ebb0065b45b64cf9a04c": {
-      "id": "8887ebb0065b45b64cf9a04c",
-      "n": "Nafiz",
-      "pn": 67,
-      "u": "player67",
-      "best": 1500,
-      "coins": 33,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797154711767,
-      "updatedAt": 1797154711766
+      "createdAt": 1797154789099,
+      "updatedAt": 1797154822113
     },
     "940f78201c9e8b975c663e0b": {
       "id": "940f78201c9e8b975c663e0b",
       "n": "Gamingazan",
+      "pn": 67,
+      "u": "player67",
+      "best": 3155,
+      "coins": 58,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797155412155,
+      "updatedAt": 1797155531800
+    },
+    "861cd1208a9757b479ae83c4": {
+      "id": "861cd1208a9757b479ae83c4",
+      "n": "Bzbnxnznzbxbxbbx",
       "pn": 68,
       "u": "player68",
-      "best": 9163,
-      "coins": 42,
+      "best": 6430,
+      "coins": 127,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797155664976,
-      "updatedAt": 1797155664976
+      "createdAt": 1797156654595,
+      "updatedAt": 1797156972225
     },
-    "241d15df945af1f1ca0d85c8": {
-      "id": "241d15df945af1f1ca0d85c8",
-      "n": "Rakib",
+    "f852519c2ef167209ab0e932": {
+      "id": "f852519c2ef167209ab0e932",
+      "n": "ফগথদডমিযগদেড",
       "pn": 69,
       "u": "player69",
-      "best": 17154,
-      "coins": 158,
+      "best": 3040,
+      "coins": 28,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797155750101,
-      "updatedAt": 1797156243671
+      "createdAt": 1797156711560,
+      "updatedAt": 1797156789681
     },
-    "7728e9c57f53180e9d80019e": {
-      "id": "7728e9c57f53180e9d80019e",
-      "n": "bokachoda",
+    "1d778d818514696e5e0ae3f8": {
+      "id": "1d778d818514696e5e0ae3f8",
+      "n": "Murtaza Jahangir",
       "pn": 70,
       "u": "player70",
-      "best": 0,
-      "coins": 0,
+      "best": 3280,
+      "coins": 44,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797156083531,
-      "updatedAt": 1797156083531
-    },
-    "ec6fd438f10917f0c5eb31b6": {
-      "id": "ec6fd438f10917f0c5eb31b6",
-      "n": "ABDULLA",
-      "pn": 71,
-      "u": "player71",
-      "best": 6433,
-      "coins": 75,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797156129908,
-      "updatedAt": 1797156379561
-    },
-    "9906219f74ed73c5f9598779": {
-      "id": "9906219f74ed73c5f9598779",
-      "n": "Sahadat",
-      "pn": 72,
-      "u": "player72",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797156901261,
-      "updatedAt": 1797156901261
+      "createdAt": 1797156835233,
+      "updatedAt": 1797156910503
     },
     "1bbd9f6c45ada4d6bdc991ee": {
       "id": "1bbd9f6c45ada4d6bdc991ee",
       "n": "Kfhxhdyfhbo givi",
-      "pn": 73,
-      "u": "player73",
-      "best": 2920,
-      "coins": 49,
+      "pn": 71,
+      "u": "player71",
+      "best": 440,
+      "coins": 13,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797157185707,
-      "updatedAt": 1797157253335
+      "createdAt": 1797156909059,
+      "updatedAt": 1797156909059
     },
     "6026b2c6e65b63b5105065a9": {
       "id": "6026b2c6e65b63b5105065a9",
       "n": "সোহান ভাই",
-      "pn": 74,
-      "u": "player74",
-      "best": 1415,
-      "coins": 18,
+      "pn": 72,
+      "u": "player72",
+      "best": 160,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797157229229,
-      "updatedAt": 1797157229229
+      "createdAt": 1797157023562,
+      "updatedAt": 1797157101475
     }
   }
 }
