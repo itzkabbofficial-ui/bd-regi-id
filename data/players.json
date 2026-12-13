@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 39,
+  "nextPlayerNumber": 40,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -27,7 +27,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797090913941,
-      "updatedAt": 1797137578640
+      "updatedAt": 1797091611015
     },
     "6c80bbd8dedfd89bf67dd71e": {
       "id": "6c80bbd8dedfd89bf67dd71e",
@@ -69,7 +69,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797091105593,
-      "updatedAt": 1797138152744
+      "updatedAt": 1797091184156
     },
     "0f4a60a778530d18d2130309": {
       "id": "0f4a60a778530d18d2130309",
@@ -546,6 +546,20 @@
       "referredBy": "",
       "createdAt": 1797137906267,
       "updatedAt": 1797137906267
+    },
+    "9a2dbb6b5066acbedf77c4c5": {
+      "id": "9a2dbb6b5066acbedf77c4c5",
+      "n": "Sara",
+      "pn": 39,
+      "u": "player39",
+      "best": 5405,
+      "coins": 37,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797139176069,
+      "updatedAt": 1797139176068
     }
   }
 }
