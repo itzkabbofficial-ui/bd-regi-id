@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 59,
+  "nextPlayerNumber": 60,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -798,6 +798,20 @@
       "referredBy": "",
       "createdAt": 1797151552389,
       "updatedAt": 1797151684856
+    },
+    "4f03b8c0f707dea32e540912": {
+      "id": "4f03b8c0f707dea32e540912",
+      "n": "Tanjila Tanna",
+      "pn": 59,
+      "u": "player59",
+      "best": 895,
+      "coins": 16,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797151853264,
+      "updatedAt": 1797151853263
     }
   }
 }
