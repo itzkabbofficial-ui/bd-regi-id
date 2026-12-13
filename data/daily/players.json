@@ -1,6 +1,6 @@
 {
-  "nextPlayerNumber": 84,
-  "totalPlayers": 82,
+  "nextPlayerNumber": 85,
+  "totalPlayers": 83,
   "timezone": "Asia/Dhaka (UTC+6)",
   "dates": {
     "12-12-2026": {
@@ -341,7 +341,7 @@
     },
     "13-12-2026": {
       "date": "13/12/2026",
-      "totalRegistered": 60,
+      "totalRegistered": 61,
       "players": {
         "25c0598ba7b5cceb37382f83": {
           "id": "25c0598ba7b5cceb37382f83",
@@ -1242,6 +1242,21 @@
           "createdAt": 1797179172691,
           "updatedAt": 1797179172691,
           "registeredAtDhaka": "13/12/2026 22:26:12"
+        },
+        "d122d3801b686454ecf1c9ce": {
+          "id": "d122d3801b686454ecf1c9ce",
+          "n": "Saifan 3725890#?",
+          "pn": 84,
+          "u": "player84",
+          "best": 430,
+          "coins": 10,
+          "spent": 0,
+          "av": "",
+          "sp": 0,
+          "referredBy": "",
+          "createdAt": 1797179419283,
+          "updatedAt": 1797179419282,
+          "registeredAtDhaka": "13/12/2026 22:30:19"
         }
       }
     }
