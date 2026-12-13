@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 12,
+  "totalRegistered": 13,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -123,6 +123,16 @@
       "referredBy": "",
       "registeredAt": 1797132354304,
       "registeredAtDhaka": "13/12/2026 09:25:54"
+    },
+    {
+      "id": "76d184a4be566d816ebbb636",
+      "pn": 34,
+      "u": "player34",
+      "n": "ৱাহাত আহমদ",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797132358239,
+      "registeredAtDhaka": "13/12/2026 09:25:58"
     }
   ]
 }
