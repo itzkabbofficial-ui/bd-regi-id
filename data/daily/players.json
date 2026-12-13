@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 57,
+  "nextPlayerNumber": 58,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -770,6 +770,20 @@
       "referredBy": "",
       "createdAt": 1797167915539,
       "updatedAt": 1797167915539
+    },
+    "086ede541d53f1f04edb0867": {
+      "id": "086ede541d53f1f04edb0867",
+      "n": "Rafi",
+      "pn": 57,
+      "u": "player57",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797168535830,
+      "updatedAt": 1797168535830
     }
   }
 }
