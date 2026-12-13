@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 37,
+  "nextPlayerNumber": 38,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -518,6 +518,20 @@
       "referredBy": "",
       "createdAt": 1797137116506,
       "updatedAt": 1797137116506
+    },
+    "2266243e9407f69787c749ee": {
+      "id": "2266243e9407f69787c749ee",
+      "n": "Shehzad",
+      "pn": 37,
+      "u": "player37",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797137205954,
+      "updatedAt": 1797137205954
     }
   }
 }
