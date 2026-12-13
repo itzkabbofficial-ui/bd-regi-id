@@ -1098,14 +1098,14 @@
       "n": "ELITEPOWER",
       "pn": 80,
       "u": "player80",
-      "best": 0,
-      "coins": 0,
+      "best": 150,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797178363812,
-      "updatedAt": 1797178363812
+      "updatedAt": 1797178400793
     }
   }
 }
