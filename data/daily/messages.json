@@ -1,0 +1,21 @@
+{
+  "nextMsgId": 2,
+  "messages": [
+    {
+      "id": 1,
+      "t": "Hi",
+      "n": "Aminul Sordar",
+      "pn": 1,
+      "u": "player1",
+      "av": "",
+      "ts": 1797089775,
+      "uid": "e2fd6d6397550fafaa1a012a",
+      "sp": 0,
+      "replyTo": null,
+      "mentionUids": [],
+      "mentionNames": [],
+      "rx": {},
+      "ver": 1797089775684
+    }
+  ]
+}
