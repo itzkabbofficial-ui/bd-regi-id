@@ -29,15 +29,6 @@
       "sp": 0
     },
     {
-      "n": "Rakib",
-      "s": 17154,
-      "p": 45,
-      "a": "Banani Kakoli",
-      "id": "2e494bad2d",
-      "pn": 69,
-      "sp": 0
-    },
-    {
       "n": "F l e e",
       "s": 16710,
       "p": 31,
@@ -119,15 +110,6 @@
       "sp": 0
     },
     {
-      "n": "Gamingazan",
-      "s": 9163,
-      "p": 42,
-      "a": "New Market",
-      "id": "95dba7bc90",
-      "pn": 68,
-      "sp": 0
-    },
-    {
       "n": "Police",
       "s": 8103,
       "p": 54,
@@ -170,15 +152,6 @@
       "a": "Katabon",
       "id": "bc0e769bac",
       "pn": 44,
-      "sp": 0
-    },
-    {
-      "n": "ABDULLA",
-      "s": 6433,
-      "p": 55,
-      "a": "Jajira End",
-      "id": "14478dcb8c",
-      "pn": 71,
       "sp": 0
     },
     {
@@ -272,6 +245,15 @@
       "sp": 0
     },
     {
+      "n": "Gamingazan",
+      "s": 3155,
+      "p": 24,
+      "a": "Katabon",
+      "id": "95dba7bc90",
+      "pn": 67,
+      "sp": 0
+    },
+    {
       "n": "Shuvo Sarkar",
       "s": 3140,
       "p": 23,
@@ -344,6 +326,15 @@
       "sp": 0
     },
     {
+      "n": "Bzbnxnznzbxbxbbx",
+      "s": 1875,
+      "p": 30,
+      "a": "Katabon",
+      "id": "97f9c08a2d",
+      "pn": 68,
+      "sp": 0
+    },
+    {
       "n": "Shehzad",
       "s": 1835,
       "p": 31,
@@ -359,15 +350,6 @@
       "a": "Shahbag",
       "id": "cfb4d9f972",
       "pn": 36,
-      "sp": 0
-    },
-    {
-      "n": "Nafiz",
-      "s": 1500,
-      "p": 33,
-      "a": "Padma Bridge",
-      "id": "314a281742",
-      "pn": 67,
       "sp": 0
     },
     {
@@ -497,15 +479,6 @@
       "sp": 0
     },
     {
-      "n": "Abdullah",
-      "s": 350,
-      "p": 7,
-      "a": "Shahbag",
-      "id": "42e749cf4a",
-      "pn": 65,
-      "sp": 0
-    },
-    {
       "n": "Adiba_Rose🤗",
       "s": 325,
       "p": 12,
@@ -521,6 +494,15 @@
       "a": "Kuril Flyover",
       "id": "421a08db0f",
       "pn": 16,
+      "sp": 0
+    },
+    {
+      "n": "TAHMID Officer",
+      "s": 190,
+      "p": 7,
+      "a": "Shahbag",
+      "id": "29a7f0459a",
+      "pn": 66,
       "sp": 0
     }
   ],
@@ -553,15 +535,6 @@
       "sp": 0
     },
     {
-      "n": "Rakib",
-      "s": 17154,
-      "p": 45,
-      "a": "Banani Kakoli",
-      "id": "2e494bad2d",
-      "pn": 69,
-      "sp": 0
-    },
-    {
       "n": "F l e e",
       "s": 16710,
       "p": 31,
@@ -643,15 +616,6 @@
       "sp": 0
     },
     {
-      "n": "Gamingazan",
-      "s": 9163,
-      "p": 42,
-      "a": "New Market",
-      "id": "95dba7bc90",
-      "pn": 68,
-      "sp": 0
-    },
-    {
       "n": "Police",
       "s": 8103,
       "p": 54,
@@ -694,15 +658,6 @@
       "a": "Katabon",
       "id": "bc0e769bac",
       "pn": 44,
-      "sp": 0
-    },
-    {
-      "n": "ABDULLA",
-      "s": 6433,
-      "p": 55,
-      "a": "Jajira End",
-      "id": "14478dcb8c",
-      "pn": 71,
       "sp": 0
     },
     {
@@ -796,6 +751,15 @@
       "sp": 0
     },
     {
+      "n": "Gamingazan",
+      "s": 3155,
+      "p": 24,
+      "a": "Katabon",
+      "id": "95dba7bc90",
+      "pn": 67,
+      "sp": 0
+    },
+    {
       "n": "Shuvo Sarkar",
       "s": 3140,
       "p": 23,
@@ -868,6 +832,15 @@
       "sp": 0
     },
     {
+      "n": "Bzbnxnznzbxbxbbx",
+      "s": 1875,
+      "p": 30,
+      "a": "Katabon",
+      "id": "97f9c08a2d",
+      "pn": 68,
+      "sp": 0
+    },
+    {
       "n": "Shehzad",
       "s": 1835,
       "p": 31,
@@ -883,15 +856,6 @@
       "a": "Shahbag",
       "id": "cfb4d9f972",
       "pn": 36,
-      "sp": 0
-    },
-    {
-      "n": "Nafiz",
-      "s": 1500,
-      "p": 33,
-      "a": "Padma Bridge",
-      "id": "314a281742",
-      "pn": 67,
       "sp": 0
     },
     {
@@ -1021,15 +985,6 @@
       "sp": 0
     },
     {
-      "n": "Abdullah",
-      "s": 350,
-      "p": 7,
-      "a": "Shahbag",
-      "id": "42e749cf4a",
-      "pn": 65,
-      "sp": 0
-    },
-    {
       "n": "Adiba_Rose🤗",
       "s": 325,
       "p": 12,
@@ -1045,6 +1000,15 @@
       "a": "Kuril Flyover",
       "id": "421a08db0f",
       "pn": 16,
+      "sp": 0
+    },
+    {
+      "n": "TAHMID Officer",
+      "s": 190,
+      "p": 7,
+      "a": "Shahbag",
+      "id": "29a7f0459a",
+      "pn": 66,
       "sp": 0
     }
   ]
