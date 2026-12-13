@@ -377,7 +377,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797103630585,
-      "updatedAt": 1797103676617
+      "updatedAt": 1797168707170
     },
     "a25bc933aba15a9970c52f0b": {
       "id": "a25bc933aba15a9970c52f0b",
@@ -539,13 +539,13 @@
       "pn": 38,
       "u": "player38",
       "best": 0,
-      "coins": 20,
+      "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797137906267,
-      "updatedAt": 1797169153331
+      "updatedAt": 1797137906267
     },
     "9a2dbb6b5066acbedf77c4c5": {
       "id": "9a2dbb6b5066acbedf77c4c5",
@@ -762,28 +762,28 @@
       "n": "Rafi",
       "pn": 56,
       "u": "player56",
-      "best": 2260,
-      "coins": 74,
+      "best": 1255,
+      "coins": 40,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797168657350,
-      "updatedAt": 1797168898064
+      "updatedAt": 1797168733994
     },
-    "354e87bfdfcfc9ce20936e3a": {
-      "id": "354e87bfdfcfc9ce20936e3a",
-      "n": "AHASAN",
+    "a6d800820325adb0869fb0f1": {
+      "id": "a6d800820325adb0869fb0f1",
+      "n": "Nafis",
       "pn": 57,
       "u": "player57",
-      "best": 5459,
-      "coins": 56,
+      "best": 0,
+      "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797168952834,
-      "updatedAt": 1797169033565
+      "createdAt": 1797169245097,
+      "updatedAt": 1797169245097
     }
   }
 }
