@@ -832,14 +832,14 @@
       "n": "Ding dong",
       "pn": 61,
       "u": "player61",
-      "best": 0,
-      "coins": 0,
+      "best": 675,
+      "coins": 11,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797169588106,
-      "updatedAt": 1797169588106
+      "updatedAt": 1797169648131
     }
   }
 }
