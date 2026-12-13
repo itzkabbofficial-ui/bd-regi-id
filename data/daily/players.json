@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 82,
+  "nextPlayerNumber": 83,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -1120,6 +1120,20 @@
       "referredBy": "",
       "createdAt": 1797178704228,
       "updatedAt": 1797178904102
+    },
+    "d122d3801b686454ecf1c9ce": {
+      "id": "d122d3801b686454ecf1c9ce",
+      "n": "Saifan 3725890#?",
+      "pn": 82,
+      "u": "player82",
+      "best": 6338,
+      "coins": 40,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797178946141,
+      "updatedAt": 1797178946141
     }
   }
 }
