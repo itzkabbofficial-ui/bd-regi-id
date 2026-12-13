@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 81,
+  "nextPlayerNumber": 80,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -48,14 +48,14 @@
       "n": "abir",
       "pn": 4,
       "u": "player4",
-      "best": 2725,
-      "coins": 28,
+      "best": 24199,
+      "coins": 54,
       "spent": 0,
       "av": "https://i.ibb.co.com/s9h4wHsR/game-over-glitch-logo-png-seeklogo-544497.png",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797091000879,
-      "updatedAt": 1797091000879
+      "updatedAt": 1797177606175
     },
     "982388f1916ffc7c632c08b9": {
       "id": "982388f1916ffc7c632c08b9",
@@ -1092,20 +1092,6 @@
       "referredBy": "",
       "createdAt": 1797176330772,
       "updatedAt": 1797176519581
-    },
-    "881cbce71f410effbaf59050": {
-      "id": "881cbce71f410effbaf59050",
-      "n": "aaa",
-      "pn": 80,
-      "u": "player80",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797177086234,
-      "updatedAt": 1797177086234
     }
   }
 }
