@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 48,
+  "nextPlayerNumber": 49,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -644,6 +644,20 @@
       "referredBy": "",
       "createdAt": 1797143945201,
       "updatedAt": 1797143945201
+    },
+    "17f29882b06648bfe0b8387d": {
+      "id": "17f29882b06648bfe0b8387d",
+      "n": "MD. Abrar Faiyaz",
+      "pn": 48,
+      "u": "player48",
+      "best": 10162,
+      "coins": 27,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797143957436,
+      "updatedAt": 1797143957435
     }
   }
 }
