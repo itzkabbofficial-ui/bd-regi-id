@@ -82,17 +82,17 @@
     "14c4134d89b7ab49173f7250": {
       "id": "14c4134d89b7ab49173f7250",
       "n": "arafat",
-      "pn": 559,
-      "u": "player559",
-      "best": 175,
-      "coins": 7,
+      "pn": 597,
+      "u": "player597",
+      "best": 1425,
+      "coins": 19,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797189196457,
-      "updatedAt": 1797189223794,
-      "registeredAtDhaka": "14/12/2026 01:13:16"
+      "createdAt": 1797189404842,
+      "updatedAt": 1797189404841,
+      "registeredAtDhaka": "14/12/2026 01:16:44"
     }
   }
 }
