@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 61,
+  "nextPlayerNumber": 62,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -826,6 +826,20 @@
       "referredBy": "",
       "createdAt": 1797169343669,
       "updatedAt": 1797169343669
+    },
+    "f0adfb61d26b39522dc55a20": {
+      "id": "f0adfb61d26b39522dc55a20",
+      "n": "Ding dong",
+      "pn": 61,
+      "u": "player61",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797169588106,
+      "updatedAt": 1797169588106
     }
   }
 }
