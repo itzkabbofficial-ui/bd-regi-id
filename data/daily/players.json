@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 69,
+  "nextPlayerNumber": 71,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -938,6 +938,34 @@
       "referredBy": "",
       "createdAt": 1797171905189,
       "updatedAt": 1797172379512
+    },
+    "48f52aec3e841440b16b2d49": {
+      "id": "48f52aec3e841440b16b2d49",
+      "n": "Saikat",
+      "pn": 69,
+      "u": "player69",
+      "best": 270,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797172440363,
+      "updatedAt": 1797172440363
+    },
+    "7e38c6df09ca12ccc1d4ec6e": {
+      "id": "7e38c6df09ca12ccc1d4ec6e",
+      "n": "Afjal",
+      "pn": 70,
+      "u": "player70",
+      "best": 2630,
+      "coins": 25,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797172442146,
+      "updatedAt": 1797172442146
     }
   }
 }
