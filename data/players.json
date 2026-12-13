@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 36,
+  "nextPlayerNumber": 35,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -384,14 +384,14 @@
       "n": "শাহরিয়ার",
       "pn": 27,
       "u": "player27",
-      "best": 14615,
-      "coins": 125,
+      "best": 4423,
+      "coins": 55,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797107993612,
-      "updatedAt": 1797132191328
+      "updatedAt": 1797131868334
     },
     "95afd6240b34690e09c52981": {
       "id": "95afd6240b34690e09c52981",
@@ -440,14 +440,14 @@
       "n": "Russell",
       "pn": 31,
       "u": "player31",
-      "best": 7106,
-      "coins": 241,
+      "best": 8326,
+      "coins": 188,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797131006858,
-      "updatedAt": 1797132284295
+      "updatedAt": 1797131889812
     },
     "64a926cdc33c629a140238c4": {
       "id": "64a926cdc33c629a140238c4",
@@ -463,47 +463,33 @@
       "createdAt": 1797131037896,
       "updatedAt": 1797131037896
     },
-    "8c61e2257e945ce5a3a1806a": {
-      "id": "8c61e2257e945ce5a3a1806a",
-      "n": "Najbul",
-      "pn": 33,
-      "u": "player33",
-      "best": 12121,
-      "coins": 143,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797132354304,
-      "updatedAt": 1797132748588
-    },
-    "76d184a4be566d816ebbb636": {
-      "id": "76d184a4be566d816ebbb636",
-      "n": "ৱাহাত আহমদ",
-      "pn": 34,
-      "u": "player34",
-      "best": 9470,
-      "coins": 118,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797132358239,
-      "updatedAt": 1797132526261
-    },
     "1b7c05ea6f523dbc5c56ff59": {
       "id": "1b7c05ea6f523dbc5c56ff59",
       "n": "KIBRIYA",
-      "pn": 35,
-      "u": "player35",
+      "pn": 33,
+      "u": "player33",
+      "best": 2795,
+      "coins": 41,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797133092738,
+      "updatedAt": 1797133185763
+    },
+    "cecd1c11621fcae41da4914d": {
+      "id": "cecd1c11621fcae41da4914d",
+      "n": "BTS",
+      "pn": 34,
+      "u": "player34",
       "best": 0,
       "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797133060641,
-      "updatedAt": 1797133060641
+      "createdAt": 1797133188699,
+      "updatedAt": 1797133188699
     }
   }
 }
