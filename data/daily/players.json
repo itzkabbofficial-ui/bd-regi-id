@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 85,
+  "nextPlayerNumber": 84,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -1113,55 +1113,41 @@
       "pn": 81,
       "u": "player81",
       "best": 610,
-      "coins": 14,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797178704228,
-      "updatedAt": 1797178904102
+      "updatedAt": 1797178704227
     },
-    "d122d3801b686454ecf1c9ce": {
-      "id": "d122d3801b686454ecf1c9ce",
-      "n": "Saifan 3725890#?",
+    "347f3740c2fa24245c4641ee": {
+      "id": "347f3740c2fa24245c4641ee",
+      "n": "muhib",
       "pn": 82,
       "u": "player82",
-      "best": 6338,
-      "coins": 70,
+      "best": 0,
+      "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797178946141,
-      "updatedAt": 1797179057409
+      "createdAt": 1797178857761,
+      "updatedAt": 1797178857761
     },
-    "2e1674735f86838e9bcafcfc": {
-      "id": "2e1674735f86838e9bcafcfc",
-      "n": "ELITEPOWER",
+    "90455530aca63869cf80e8da": {
+      "id": "90455530aca63869cf80e8da",
+      "n": "Sarfaraz",
       "pn": 83,
       "u": "player83",
-      "best": 47047,
-      "coins": 62,
+      "best": 0,
+      "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797178970058,
-      "updatedAt": 1797178970057
-    },
-    "4f768aa905731c086ad59b27": {
-      "id": "4f768aa905731c086ad59b27",
-      "n": "omar",
-      "pn": 84,
-      "u": "player84",
-      "best": 5891,
-      "coins": 61,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797178972593,
-      "updatedAt": 1797179102290
+      "createdAt": 1797179172691,
+      "updatedAt": 1797179172691
     }
   }
 }
