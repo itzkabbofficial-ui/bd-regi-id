@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 49,
+  "totalRegistered": 48,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -475,24 +475,14 @@
       "registeredAtDhaka": "13/12/2026 15:31:04"
     },
     {
-      "id": "a2bdc2eb3df9c5429a765267",
+      "id": "22fc885ebb796f6d89ea6eec",
       "pn": 66,
       "u": "player66",
-      "n": "ললয়ঙভ্যুফ",
+      "n": "TAHMID Officer",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797154408963,
-      "registeredAtDhaka": "13/12/2026 15:33:28"
-    },
-    {
-      "id": "8887ebb0065b45b64cf9a04c",
-      "pn": 67,
-      "u": "player67",
-      "n": "Nafiz",
-      "av": "",
-      "referredBy": "",
-      "registeredAt": 1797154711767,
-      "registeredAtDhaka": "13/12/2026 15:38:31"
+      "registeredAt": 1797154789099,
+      "registeredAtDhaka": "13/12/2026 15:39:49"
     }
   ]
 }
