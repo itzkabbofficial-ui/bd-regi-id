@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 30,
+  "nextPlayerNumber": 31,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -420,6 +420,20 @@
       "referredBy": "",
       "createdAt": 1797126427795,
       "updatedAt": 1797126551463
+    },
+    "70a9bb7ef7b4f15f7b522ba2": {
+      "id": "70a9bb7ef7b4f15f7b522ba2",
+      "n": "পুলিশ ম্যান",
+      "pn": 30,
+      "u": "player30",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797128596218,
+      "updatedAt": 1797128596218
     }
   }
 }
