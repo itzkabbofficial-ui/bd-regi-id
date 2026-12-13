@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 78,
+  "totalRegistered": 79,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -693,6 +693,16 @@
       "referredBy": "",
       "registeredAt": 1797154264713,
       "registeredAtDhaka": "13/12/2026 15:31:04"
+    },
+    {
+      "id": "31840084d7f29fee8c754ba4",
+      "pn": 65,
+      "u": "player65",
+      "n": "Poran",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797172973884,
+      "registeredAtDhaka": "13/12/2026 20:42:53"
     },
     {
       "id": "a2bdc2eb3df9c5429a765267",
