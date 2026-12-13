@@ -1,0 +1,28 @@
+{
+  "date": "14/12/2026",
+  "dateKey": "14-12-2026",
+  "timezone": "Asia/Dhaka (UTC+6)",
+  "totalMessages": 1,
+  "messages": [
+    {
+      "id": 20,
+      "uid": "834f37c3c3f9a36795e80e30",
+      "pn": 368,
+      "u": "player368",
+      "n": "Labib",
+      "av": "",
+      "t": "Poki mara dai",
+      "ts": 1797186782,
+      "sentAtDhaka": "14/12/2026 00:33:02",
+      "sp": 0,
+      "replyTo": null,
+      "mentionUids": [],
+      "mentionNames": [],
+      "rx": {},
+      "ed": 0,
+      "editedAt": 0,
+      "deleted": 0,
+      "ver": 1797186782391
+    }
+  ]
+}
