@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 35,
+  "nextPlayerNumber": 36,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -490,6 +490,20 @@
       "referredBy": "",
       "createdAt": 1797133188699,
       "updatedAt": 1797133188699
+    },
+    "a0d40ffbbee3bbea9e1cb60c": {
+      "id": "a0d40ffbbee3bbea9e1cb60c",
+      "n": "আর",
+      "pn": 35,
+      "u": "player35",
+      "best": 1020,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797134476523,
+      "updatedAt": 1797134476521
     }
   }
 }
