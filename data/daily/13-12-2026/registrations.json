@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 37,
+  "totalRegistered": 38,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -373,6 +373,16 @@
       "referredBy": "",
       "registeredAt": 1797150089873,
       "registeredAtDhaka": "13/12/2026 14:21:29"
+    },
+    {
+      "id": "22fe092ac219fbba6fbb2292",
+      "pn": 56,
+      "u": "player56",
+      "n": "সোনাই",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797150208606,
+      "registeredAtDhaka": "13/12/2026 14:23:28"
     }
   ]
 }
