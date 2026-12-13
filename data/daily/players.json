@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 56,
+  "nextPlayerNumber": 57,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -748,14 +748,28 @@
       "n": "Ashraful",
       "pn": 55,
       "u": "player55",
-      "best": 0,
-      "coins": 0,
+      "best": 1140,
+      "coins": 20,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797150089873,
-      "updatedAt": 1797150089873
+      "updatedAt": 1797150149968
+    },
+    "22fe092ac219fbba6fbb2292": {
+      "id": "22fe092ac219fbba6fbb2292",
+      "n": "সোনাই",
+      "pn": 56,
+      "u": "player56",
+      "best": 555,
+      "coins": 18,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797150208606,
+      "updatedAt": 1797150208605
     }
   }
 }
