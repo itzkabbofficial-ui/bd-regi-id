@@ -582,12 +582,12 @@
       "u": "player43",
       "best": 5063,
       "coins": 36,
-      "spent": 0,
+      "spent": 35,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797159493933,
-      "updatedAt": 1797159493931
+      "updatedAt": 1797159519619
     }
   }
 }
