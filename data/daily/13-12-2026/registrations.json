@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 41,
+  "totalRegistered": 42,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -413,6 +413,16 @@
       "referredBy": "",
       "registeredAt": 1797151853264,
       "registeredAtDhaka": "13/12/2026 14:50:53"
+    },
+    {
+      "id": "fac2521c4f46daade94cca2c",
+      "pn": 60,
+      "u": "player60",
+      "n": "MAHABUB ISLAM",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797152304729,
+      "registeredAtDhaka": "13/12/2026 14:58:24"
     }
   ]
 }
