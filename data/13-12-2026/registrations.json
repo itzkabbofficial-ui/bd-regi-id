@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 6,
+  "totalRegistered": 8,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -63,6 +63,26 @@
       "referredBy": "",
       "registeredAt": 1797107993612,
       "registeredAtDhaka": "13/12/2026 02:39:53"
+    },
+    {
+      "id": "95afd6240b34690e09c52981",
+      "pn": 28,
+      "u": "player28",
+      "n": "chudlingpong",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797121429402,
+      "registeredAtDhaka": "13/12/2026 06:23:49"
+    },
+    {
+      "id": "6c4357f9f24ada18c76adbb3",
+      "pn": 29,
+      "u": "player29",
+      "n": "Anikgaming",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797126427795,
+      "registeredAtDhaka": "13/12/2026 07:47:07"
     }
   ]
 }
