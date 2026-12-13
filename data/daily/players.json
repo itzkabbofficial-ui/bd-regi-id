@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 63,
+  "nextPlayerNumber": 64,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -854,6 +854,20 @@
       "referredBy": "",
       "createdAt": 1797153012354,
       "updatedAt": 1797153012354
+    },
+    "bab25765b17ee2945ab0c88c": {
+      "id": "bab25765b17ee2945ab0c88c",
+      "n": "আলিফ",
+      "pn": 63,
+      "u": "player63",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797153957964,
+      "updatedAt": 1797153957964
     }
   }
 }
