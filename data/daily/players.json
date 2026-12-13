@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 67,
+  "nextPlayerNumber": 68,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -910,6 +910,20 @@
       "referredBy": "",
       "createdAt": 1797173055900,
       "updatedAt": 1797173055900
+    },
+    "7e7da3773ed3eed54c676dbc": {
+      "id": "7e7da3773ed3eed54c676dbc",
+      "n": "Ronaldo",
+      "pn": 67,
+      "u": "player67",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797173229803,
+      "updatedAt": 1797173229803
     }
   }
 }
