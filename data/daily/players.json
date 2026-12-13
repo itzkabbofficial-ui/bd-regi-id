@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 77,
+  "nextPlayerNumber": 78,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -1050,6 +1050,20 @@
       "referredBy": "",
       "createdAt": 1797174180378,
       "updatedAt": 1797174180378
+    },
+    "0b13de02663561bbdec51517": {
+      "id": "0b13de02663561bbdec51517",
+      "n": "রিয়ান শেখ",
+      "pn": 77,
+      "u": "player77",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797175076705,
+      "updatedAt": 1797175076705
     }
   }
 }
