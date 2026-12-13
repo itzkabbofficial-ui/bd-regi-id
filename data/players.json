@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 33,
+  "nextPlayerNumber": 35,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -462,6 +462,34 @@
       "referredBy": "",
       "createdAt": 1797131037896,
       "updatedAt": 1797131037896
+    },
+    "8c61e2257e945ce5a3a1806a": {
+      "id": "8c61e2257e945ce5a3a1806a",
+      "n": "Najbul",
+      "pn": 33,
+      "u": "player33",
+      "best": 485,
+      "coins": 13,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797132354304,
+      "updatedAt": 1797132354304
+    },
+    "76d184a4be566d816ebbb636": {
+      "id": "76d184a4be566d816ebbb636",
+      "n": "ৱাহাত আহমদ",
+      "pn": 34,
+      "u": "player34",
+      "best": 7225,
+      "coins": 67,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797132358239,
+      "updatedAt": 1797132358239
     }
   }
 }
