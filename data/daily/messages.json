@@ -234,26 +234,20 @@
     },
     {
       "id": 14,
-      "t": "😭🙏🤝🤝😭",
+      "t": "Assalamu",
       "n": "আরিয়ান",
-      "pn": 67,
-      "u": "player67",
-      "av": "",
-      "ts": 1797173255,
-      "sentAtDhaka": "13/12/2026 20:47:35",
+      "pn": 60,
+      "u": "player60",
+      "av": "https://i.ibb.co/gbKGqXDy/image.jpg",
+      "ts": 1797173231,
+      "sentAtDhaka": "13/12/2026 20:47:11",
       "uid": "a1d21fba2632c80adf690e25",
       "sp": 0,
-      "replyTo": {
-        "id": "14",
-        "uid": "a1d21fba2632c80adf690e25",
-        "playerNumber": 60,
-        "name": "আরিয়ান",
-        "text": "Assalamu"
-      },
+      "replyTo": null,
       "mentionUids": [],
       "mentionNames": [],
       "rx": {},
-      "ver": 1797173255845
+      "ver": 1797173231488
     }
   ]
 }
