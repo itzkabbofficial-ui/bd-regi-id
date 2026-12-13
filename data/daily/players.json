@@ -875,13 +875,13 @@
       "pn": 64,
       "u": "player64",
       "best": 1260,
-      "coins": 17,
+      "coins": 24,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797172371624,
-      "updatedAt": 1797172371624
+      "updatedAt": 1797172471585
     }
   }
 }
