@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 44,
+  "nextPlayerNumber": 43,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -574,20 +574,6 @@
       "referredBy": "",
       "createdAt": 1797139433956,
       "updatedAt": 1797139525488
-    },
-    "0ff68e990f49d4096b7219ec": {
-      "id": "0ff68e990f49d4096b7219ec",
-      "n": "নাভিল যাক",
-      "pn": 43,
-      "u": "player43",
-      "best": 5063,
-      "coins": 71,
-      "spent": 35,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797159493933,
-      "updatedAt": 1797159610221
     }
   }
 }
