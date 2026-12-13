@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 65,
+  "nextPlayerNumber": 67,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -882,6 +882,34 @@
       "referredBy": "",
       "createdAt": 1797170915926,
       "updatedAt": 1797170968496
+    },
+    "808fa15e2d1c6c39f5f3fd93": {
+      "id": "808fa15e2d1c6c39f5f3fd93",
+      "n": "ফোতা জাহাঙ্গীর",
+      "pn": 65,
+      "u": "player65",
+      "best": 1950,
+      "coins": 26,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797170978035,
+      "updatedAt": 1797170978034
+    },
+    "69b3d21c8e45abb57898f0ca": {
+      "id": "69b3d21c8e45abb57898f0ca",
+      "n": "Saiful islam",
+      "pn": 66,
+      "u": "player66",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797170980938,
+      "updatedAt": 1797170980938
     }
   }
 }
