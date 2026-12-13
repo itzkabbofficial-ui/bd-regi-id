@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 31,
+  "nextPlayerNumber": 32,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -434,6 +434,20 @@
       "referredBy": "",
       "createdAt": 1797128596218,
       "updatedAt": 1797128596218
+    },
+    "8c74440541cce8f26d69ab49": {
+      "id": "8c74440541cce8f26d69ab49",
+      "n": "Russell",
+      "pn": 31,
+      "u": "player31",
+      "best": 355,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797131006858,
+      "updatedAt": 1797131006847
     }
   }
 }
