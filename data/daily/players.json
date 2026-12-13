@@ -692,14 +692,14 @@
       "n": "Tm.Arafat",
       "pn": 51,
       "u": "player51",
-      "best": 0,
-      "coins": 0,
+      "best": 2880,
+      "coins": 29,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797147445753,
-      "updatedAt": 1797147445753
+      "updatedAt": 1797147630560
     }
   }
 }
