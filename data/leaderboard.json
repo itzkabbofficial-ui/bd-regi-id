@@ -209,15 +209,6 @@
       "sp": 0
     },
     {
-      "n": "KAKA",
-      "s": 9478,
-      "p": 56,
-      "a": "Science Lab",
-      "id": "8ef213ab50",
-      "pn": 360,
-      "sp": 0
-    },
-    {
       "n": "Gamingazan",
       "s": 9163,
       "p": 42,
@@ -587,15 +578,6 @@
       "sp": 0
     },
     {
-      "n": "lamim",
-      "s": 2175,
-      "p": 18,
-      "a": "Katabon",
-      "id": "ee6c3d63ad",
-      "pn": 361,
-      "sp": 0
-    },
-    {
       "n": "Ding dong",
       "s": 2065,
       "p": 17,
@@ -620,15 +602,6 @@
       "a": "Katabon",
       "id": "953145e0cb",
       "pn": 65,
-      "sp": 0
-    },
-    {
-      "n": "Tanjila Tanna",
-      "s": 1930,
-      "p": 14,
-      "a": "Motijheel",
-      "id": "65c6fa78e4",
-      "pn": 343,
       "sp": 0
     },
     {
@@ -692,6 +665,15 @@
       "a": "Uttara South",
       "id": "ce7ac28348",
       "pn": 23,
+      "sp": 0
+    },
+    {
+      "n": "Tanjila Tanna",
+      "s": 920,
+      "p": 14,
+      "a": "Motijheel",
+      "id": "65c6fa78e4",
+      "pn": 343,
       "sp": 0
     },
     {
