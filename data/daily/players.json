@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 58,
+  "nextPlayerNumber": 56,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -651,13 +651,13 @@
       "pn": 48,
       "u": "player48",
       "best": 10005,
-      "coins": 112,
+      "coins": 128,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797163743448,
-      "updatedAt": 1797163924907
+      "updatedAt": 1797165344334
     },
     "7b03c77325c68df0afc1e8b3": {
       "id": "7b03c77325c68df0afc1e8b3",
@@ -692,46 +692,46 @@
       "n": "RiFat",
       "pn": 51,
       "u": "player51",
-      "best": 6590,
-      "coins": 145,
+      "best": 110,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797165181710,
-      "updatedAt": 1797166285960
+      "createdAt": 1797165315410,
+      "updatedAt": 1797165315410
     },
     "c89a4dc6b276b86fccb3ce15": {
       "id": "c89a4dc6b276b86fccb3ce15",
       "n": "Zoro",
       "pn": 52,
       "u": "player52",
-      "best": 4695,
-      "coins": 60,
+      "best": 0,
+      "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797165483326,
-      "updatedAt": 1797165886648
+      "createdAt": 1797165330790,
+      "updatedAt": 1797165330790
     },
     "bbb401528558fb7e62ccf4ad": {
       "id": "bbb401528558fb7e62ccf4ad",
       "n": "CHUDLINGPONGGG",
       "pn": 53,
       "u": "player53",
-      "best": 1760,
-      "coins": 75,
+      "best": 2610,
+      "coins": 44,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797166144828,
-      "updatedAt": 1797167550707
+      "createdAt": 1797166455593,
+      "updatedAt": 1797167512326
     },
-    "4dbefebe5397d5805efa057a": {
-      "id": "4dbefebe5397d5805efa057a",
-      "n": "Tanjim",
+    "f8dfb7c599233b9df3cbc65a": {
+      "id": "f8dfb7c599233b9df3cbc65a",
+      "n": "Nice",
       "pn": 54,
       "u": "player54",
       "best": 0,
@@ -740,50 +740,22 @@
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797166276051,
-      "updatedAt": 1797166276051
+      "createdAt": 1797167462300,
+      "updatedAt": 1797167462300
     },
-    "f36f6b2e4db9cf8feb0bd5a2": {
-      "id": "f36f6b2e4db9cf8feb0bd5a2",
-      "n": "Zayan",
+    "c727368b273d11dcc86cc1bb": {
+      "id": "c727368b273d11dcc86cc1bb",
+      "n": "Maria",
       "pn": 55,
       "u": "player55",
-      "best": 460,
-      "coins": 7,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797167356506,
-      "updatedAt": 1797167356505
-    },
-    "a1e09238d471875d9554ee5d": {
-      "id": "a1e09238d471875d9554ee5d",
-      "n": "Ghseuz",
-      "pn": 56,
-      "u": "player56",
       "best": 0,
       "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797167915539,
-      "updatedAt": 1797167915539
-    },
-    "086ede541d53f1f04edb0867": {
-      "id": "086ede541d53f1f04edb0867",
-      "n": "Rafi",
-      "pn": 57,
-      "u": "player57",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797168535830,
-      "updatedAt": 1797168535830
+      "createdAt": 1797168587173,
+      "updatedAt": 1797168587173
     }
   }
 }
