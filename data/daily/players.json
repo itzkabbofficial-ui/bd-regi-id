@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 44,
+  "nextPlayerNumber": 45,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -588,6 +588,20 @@
       "referredBy": "",
       "createdAt": 1797140576606,
       "updatedAt": 1797140576606
+    },
+    "d3ef3707a0e833087ac844a1": {
+      "id": "d3ef3707a0e833087ac844a1",
+      "n": "Hasan",
+      "pn": 44,
+      "u": "player44",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797140577457,
+      "updatedAt": 1797140577457
     }
   }
 }
