@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 50,
+  "nextPlayerNumber": 51,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -665,13 +665,27 @@
       "pn": 49,
       "u": "player49",
       "best": 2090,
-      "coins": 36,
+      "coins": 63,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797146153199,
-      "updatedAt": 1797146317498
+      "updatedAt": 1797146600246
+    },
+    "1a9122b419a30a6c0645932b": {
+      "id": "1a9122b419a30a6c0645932b",
+      "n": "paranto",
+      "pn": 50,
+      "u": "player50",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797147077082,
+      "updatedAt": 1797147077082
     }
   }
 }
