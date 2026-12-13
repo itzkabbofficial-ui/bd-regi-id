@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 17,
+  "totalRegistered": 18,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -155,24 +155,34 @@
       "registeredAtDhaka": "13/12/2026 10:26:28"
     },
     {
-      "id": "490c7708c1ba54887a8a39ce",
-      "pn": 36,
-      "u": "player36",
-      "n": "Rajrajrajrajaj",
+      "id": "61bf763d7ba2b09fba9aafff",
+      "pn": 37,
+      "u": "player37",
+      "n": "Police",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797137116506,
-      "registeredAtDhaka": "13/12/2026 10:45:16"
+      "registeredAt": 1797136343910,
+      "registeredAtDhaka": "13/12/2026 10:32:23"
+    },
+    {
+      "id": "115212d4586ebc2b8ede6de4",
+      "pn": 38,
+      "u": "player38",
+      "n": "raju ahamed",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797137240682,
+      "registeredAtDhaka": "13/12/2026 10:47:20"
     },
     {
       "id": "2266243e9407f69787c749ee",
-      "pn": 37,
-      "u": "player37",
+      "pn": 39,
+      "u": "player39",
       "n": "Shehzad",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797137205954,
-      "registeredAtDhaka": "13/12/2026 10:46:45"
+      "registeredAt": 1797137742330,
+      "registeredAtDhaka": "13/12/2026 10:55:42"
     }
   ]
 }
