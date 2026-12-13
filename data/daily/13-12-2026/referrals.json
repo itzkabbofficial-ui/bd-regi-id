@@ -1,0 +1,17 @@
+{
+  "date": "13/12/2026",
+  "dateKey": "13-12-2026",
+  "timezone": "Asia/Dhaka (UTC+6)",
+  "totalReferrals": 1,
+  "referrals": [
+    {
+      "referrerPid": "115212d4586ebc2b8ede6de4",
+      "referrerPn": 38,
+      "referredPid": "490c7708c1ba54887a8a39ce",
+      "referredName": "Rajrajrajrajaj",
+      "referredNumber": 40,
+      "rewardCoins": 50,
+      "createdAt": 1797137752227
+    }
+  ]
+}
