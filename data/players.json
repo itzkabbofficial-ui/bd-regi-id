@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 28,
+  "nextPlayerNumber": 29,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -392,6 +392,20 @@
       "referredBy": "",
       "createdAt": 1797107993612,
       "updatedAt": 1797108105222
+    },
+    "95afd6240b34690e09c52981": {
+      "id": "95afd6240b34690e09c52981",
+      "n": "chudlingpong",
+      "pn": 28,
+      "u": "player28",
+      "best": 37936,
+      "coins": 92,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797121429402,
+      "updatedAt": 1797121429400
     }
   }
 }
