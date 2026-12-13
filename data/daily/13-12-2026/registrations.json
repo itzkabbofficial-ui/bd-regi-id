@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 69,
+  "totalRegistered": 70,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -513,6 +513,16 @@
       "referredBy": "",
       "registeredAt": 1797150208606,
       "registeredAtDhaka": "13/12/2026 14:23:28"
+    },
+    {
+      "id": "086ede541d53f1f04edb0867",
+      "pn": 56,
+      "u": "player56",
+      "n": "Rafi",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797168657350,
+      "registeredAtDhaka": "13/12/2026 19:30:57"
     },
     {
       "id": "11b316b45faf11a696285f40",
