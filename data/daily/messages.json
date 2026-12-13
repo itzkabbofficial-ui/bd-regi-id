@@ -259,8 +259,15 @@
       "replyTo": null,
       "mentionUids": [],
       "mentionNames": [],
-      "rx": {},
-      "ver": 1797162219958
+      "rx": {
+        "🔥": [
+          {
+            "uid": "38a5efe35ca3ebac9e33b202",
+            "n": "Rmchxjfkf"
+          }
+        ]
+      },
+      "ver": 1797162222826
     }
   ]
 }
