@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 69,
+  "nextPlayerNumber": 70,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -938,6 +938,20 @@
       "referredBy": "",
       "createdAt": 1797156654595,
       "updatedAt": 1797156654594
+    },
+    "f852519c2ef167209ab0e932": {
+      "id": "f852519c2ef167209ab0e932",
+      "n": "ফগথদডমিযগদেড",
+      "pn": 69,
+      "u": "player69",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797156711560,
+      "updatedAt": 1797156711560
     }
   }
 }
