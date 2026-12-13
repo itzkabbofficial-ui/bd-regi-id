@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 43,
+  "nextPlayerNumber": 44,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -574,6 +574,20 @@
       "referredBy": "",
       "createdAt": 1797139433956,
       "updatedAt": 1797139525488
+    },
+    "347cf6f8e9632531873035e7": {
+      "id": "347cf6f8e9632531873035e7",
+      "n": "Ghcjfcc",
+      "pn": 43,
+      "u": "player43",
+      "best": 870,
+      "coins": 14,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797142777064,
+      "updatedAt": 1797142777063
     }
   }
 }
