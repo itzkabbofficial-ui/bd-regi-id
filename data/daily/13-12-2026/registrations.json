@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 68,
+  "totalRegistered": 70,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -421,8 +421,8 @@
       "n": "RiFat",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797165315410,
-      "registeredAtDhaka": "13/12/2026 18:35:15"
+      "registeredAt": 1797165181710,
+      "registeredAtDhaka": "13/12/2026 18:33:01"
     },
     {
       "id": "823e5a1070d92ccce22c3247",
@@ -441,8 +441,8 @@
       "n": "Zoro",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797165330790,
-      "registeredAtDhaka": "13/12/2026 18:35:30"
+      "registeredAt": 1797165483326,
+      "registeredAtDhaka": "13/12/2026 18:38:03"
     },
     {
       "id": "3f362e47d239b7750e4b4519",
@@ -461,8 +461,8 @@
       "n": "CHUDLINGPONGGG",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797166455593,
-      "registeredAtDhaka": "13/12/2026 18:54:15"
+      "registeredAt": 1797166144828,
+      "registeredAtDhaka": "13/12/2026 18:49:04"
     },
     {
       "id": "34692fb07cce6da800c11768",
@@ -475,14 +475,14 @@
       "registeredAtDhaka": "13/12/2026 14:05:06"
     },
     {
-      "id": "f8dfb7c599233b9df3cbc65a",
+      "id": "4dbefebe5397d5805efa057a",
       "pn": 54,
       "u": "player54",
-      "n": "Nice",
+      "n": "Tanjim",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797167462300,
-      "registeredAtDhaka": "13/12/2026 19:11:02"
+      "registeredAt": 1797166276051,
+      "registeredAtDhaka": "13/12/2026 18:51:16"
     },
     {
       "id": "bd55471f1380a2d99635d9e2",
@@ -495,6 +495,16 @@
       "registeredAtDhaka": "13/12/2026 14:21:29"
     },
     {
+      "id": "f36f6b2e4db9cf8feb0bd5a2",
+      "pn": 55,
+      "u": "player55",
+      "n": "Zayan",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797167356506,
+      "registeredAtDhaka": "13/12/2026 19:09:16"
+    },
+    {
       "id": "22fe092ac219fbba6fbb2292",
       "pn": 56,
       "u": "player56",
@@ -503,6 +513,16 @@
       "referredBy": "",
       "registeredAt": 1797150208606,
       "registeredAtDhaka": "13/12/2026 14:23:28"
+    },
+    {
+      "id": "a1e09238d471875d9554ee5d",
+      "pn": 56,
+      "u": "player56",
+      "n": "Ghseuz",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797167915539,
+      "registeredAtDhaka": "13/12/2026 19:18:35"
     },
     {
       "id": "11b316b45faf11a696285f40",
