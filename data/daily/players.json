@@ -973,13 +973,13 @@
       "pn": 71,
       "u": "player71",
       "best": 0,
-      "coins": 0,
+      "coins": 20,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797156129908,
-      "updatedAt": 1797156129908
+      "updatedAt": 1797156363009
     }
   }
 }
