@@ -82,8 +82,8 @@
     "14c4134d89b7ab49173f7250": {
       "id": "14c4134d89b7ab49173f7250",
       "n": "arafat",
-      "pn": 635,
-      "u": "player635",
+      "pn": 597,
+      "u": "player597",
       "best": 1425,
       "coins": 19,
       "spent": 0,
@@ -97,16 +97,16 @@
     "91d936e3fba1cdde919f77de": {
       "id": "91d936e3fba1cdde919f77de",
       "n": "MR DRACULA N",
-      "pn": 636,
-      "u": "player636",
-      "best": 0,
-      "coins": 20,
+      "pn": 598,
+      "u": "player598",
+      "best": 655,
+      "coins": 51,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797190375861,
-      "updatedAt": 1797190601511,
+      "updatedAt": 1797190831677,
       "registeredAtDhaka": "14/12/2026 01:32:55"
     }
   }
