@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 26,
+  "totalRegistered": 30,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -225,6 +225,16 @@
       "registeredAtDhaka": "13/12/2026 12:07:34"
     },
     {
+      "id": "347cf6f8e9632531873035e7",
+      "pn": 43,
+      "u": "player43",
+      "n": "Ghcjfcc",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797142777064,
+      "registeredAtDhaka": "13/12/2026 12:19:37"
+    },
+    {
       "id": "d3ef3707a0e833087ac844a1",
       "pn": 44,
       "u": "player44",
@@ -241,18 +251,18 @@
       "n": "Sam",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797143683780,
-      "registeredAtDhaka": "13/12/2026 12:34:43"
+      "registeredAt": 1797143403678,
+      "registeredAtDhaka": "13/12/2026 12:30:03"
     },
     {
-      "id": "4f03b8c0f707dea32e540912",
+      "id": "26ded6f1c180712245f4dfe5",
       "pn": 45,
       "u": "player45",
-      "n": "Tanjila Tanna",
+      "n": "sabbir",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797144536821,
-      "registeredAtDhaka": "13/12/2026 12:48:56"
+      "registeredAt": 1797143572363,
+      "registeredAtDhaka": "13/12/2026 12:32:52"
     },
     {
       "id": "f9971c53ff36f100f1f6cdb1",
@@ -261,8 +271,38 @@
       "n": "বাইক লাভার",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797144543874,
-      "registeredAtDhaka": "13/12/2026 12:49:03"
+      "registeredAt": 1797143932860,
+      "registeredAtDhaka": "13/12/2026 12:38:52"
+    },
+    {
+      "id": "cd0c59d0ae3f0515be7b5a9a",
+      "pn": 47,
+      "u": "player47",
+      "n": "চুদলিংপং",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797143945201,
+      "registeredAtDhaka": "13/12/2026 12:39:05"
+    },
+    {
+      "id": "17f29882b06648bfe0b8387d",
+      "pn": 48,
+      "u": "player48",
+      "n": "MD. Abrar Faiyaz",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797143957436,
+      "registeredAtDhaka": "13/12/2026 12:39:17"
+    },
+    {
+      "id": "62db2528281af511194f7d3c",
+      "pn": 49,
+      "u": "player49",
+      "n": "Shuvo Sarkar",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797144701224,
+      "registeredAtDhaka": "13/12/2026 12:51:41"
     }
   ]
 }
