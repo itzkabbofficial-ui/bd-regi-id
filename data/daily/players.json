@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 46,
+  "nextPlayerNumber": 47,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -616,6 +616,20 @@
       "referredBy": "",
       "createdAt": 1797162277616,
       "updatedAt": 1797162277616
+    },
+    "55e82e450d8f30be1bea159f": {
+      "id": "55e82e450d8f30be1bea159f",
+      "n": "Mims fun",
+      "pn": 46,
+      "u": "player46",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797162286396,
+      "updatedAt": 1797162286396
     }
   }
 }
