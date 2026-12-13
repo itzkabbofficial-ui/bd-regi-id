@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 71,
+  "nextPlayerNumber": 72,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -958,14 +958,28 @@
       "n": "Murtaza Jahangir",
       "pn": 70,
       "u": "player70",
-      "best": 200,
-      "coins": 27,
+      "best": 3280,
+      "coins": 44,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797156835233,
-      "updatedAt": 1797156906579
+      "updatedAt": 1797156910503
+    },
+    "1bbd9f6c45ada4d6bdc991ee": {
+      "id": "1bbd9f6c45ada4d6bdc991ee",
+      "n": "Kfhxhdyfhbo givi",
+      "pn": 71,
+      "u": "player71",
+      "best": 440,
+      "coins": 13,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797156909059,
+      "updatedAt": 1797156909059
     }
   }
 }
