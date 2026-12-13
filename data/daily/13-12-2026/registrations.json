@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 98,
+  "totalRegistered": 99,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -935,6 +935,16 @@
       "registeredAtDhaka": "13/12/2026 21:38:50"
     },
     {
+      "id": "2e1674735f86838e9bcafcfc",
+      "pn": 80,
+      "u": "player80",
+      "n": "ELITEPOWER",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797178363812,
+      "registeredAtDhaka": "13/12/2026 22:12:43"
+    },
+    {
       "id": "5d315ba994b782bc5f77d23c",
       "pn": 80,
       "u": "player80",
@@ -943,6 +953,16 @@
       "referredBy": "",
       "registeredAt": 1797178486053,
       "registeredAtDhaka": "13/12/2026 22:14:46"
+    },
+    {
+      "id": "d122d3801b686454ecf1c9ce",
+      "pn": 81,
+      "u": "player81",
+      "n": "Saifan 3725890#?",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797178559019,
+      "registeredAtDhaka": "13/12/2026 22:15:59"
     },
     {
       "id": "31840084d7f29fee8c754ba4",
@@ -955,34 +975,24 @@
       "registeredAtDhaka": "13/12/2026 22:18:24"
     },
     {
-      "id": "d122d3801b686454ecf1c9ce",
+      "id": "347f3740c2fa24245c4641ee",
       "pn": 82,
       "u": "player82",
-      "n": "Saifan 3725890#?",
+      "n": "muhib",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797178946141,
-      "registeredAtDhaka": "13/12/2026 22:22:26"
+      "registeredAt": 1797178857761,
+      "registeredAtDhaka": "13/12/2026 22:20:57"
     },
     {
-      "id": "2e1674735f86838e9bcafcfc",
+      "id": "90455530aca63869cf80e8da",
       "pn": 83,
       "u": "player83",
-      "n": "ELITEPOWER",
+      "n": "Sarfaraz",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797178970058,
-      "registeredAtDhaka": "13/12/2026 22:22:50"
-    },
-    {
-      "id": "4f768aa905731c086ad59b27",
-      "pn": 84,
-      "u": "player84",
-      "n": "omar",
-      "av": "",
-      "referredBy": "",
-      "registeredAt": 1797178972593,
-      "registeredAtDhaka": "13/12/2026 22:22:52"
+      "registeredAt": 1797179172691,
+      "registeredAtDhaka": "13/12/2026 22:26:12"
     }
   ]
 }
