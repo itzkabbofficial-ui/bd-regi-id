@@ -763,13 +763,13 @@
       "pn": 56,
       "u": "player56",
       "best": 1255,
-      "coins": 20,
+      "coins": 40,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797168657350,
-      "updatedAt": 1797168657350
+      "updatedAt": 1797168733994
     }
   }
 }
