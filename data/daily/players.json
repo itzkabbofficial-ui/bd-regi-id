@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 64,
+  "nextPlayerNumber": 65,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -868,6 +868,20 @@
       "referredBy": "",
       "createdAt": 1797153894385,
       "updatedAt": 1797153894385
+    },
+    "03b2907328d74c7bac22246e": {
+      "id": "03b2907328d74c7bac22246e",
+      "n": "Rajjo",
+      "pn": 64,
+      "u": "player64",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797153897758,
+      "updatedAt": 1797153897758
     }
   }
 }
