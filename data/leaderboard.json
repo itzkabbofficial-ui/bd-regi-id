@@ -110,15 +110,6 @@
       "sp": 0
     },
     {
-      "n": "Rohan is the",
-      "s": 10190,
-      "p": 39,
-      "a": "Science Lab",
-      "id": "8565490de3",
-      "pn": 44,
-      "sp": 0
-    },
-    {
       "n": "MD. Abrar Faiyaz",
       "s": 10162,
       "p": 27,
@@ -164,15 +155,6 @@
       "sp": 0
     },
     {
-      "n": "Anikgaming",
-      "s": 7493,
-      "p": 60,
-      "a": "Bhanga Circle",
-      "id": "154f3bb4d0",
-      "pn": 29,
-      "sp": 0
-    },
-    {
       "n": "Nahid Ahamed",
       "s": 7269,
       "p": 7,
@@ -206,15 +188,6 @@
       "a": "Jajira End",
       "id": "14478dcb8c",
       "pn": 71,
-      "sp": 0
-    },
-    {
-      "n": "Turjo",
-      "s": 6375,
-      "p": 43,
-      "a": "Mirpur 11",
-      "id": "8ded80ca81",
-      "pn": 45,
       "sp": 0
     },
     {
@@ -278,6 +251,15 @@
       "a": "Gulshan 2",
       "id": "06589c215d",
       "pn": 51,
+      "sp": 0
+    },
+    {
+      "n": "Jahid",
+      "s": 3915,
+      "p": 16,
+      "a": "Katabon",
+      "id": "28edca785a",
+      "pn": 44,
       "sp": 0
     },
     {
@@ -377,6 +359,15 @@
       "a": "Katabon",
       "id": "8f7a9a97fa",
       "pn": 13,
+      "sp": 0
+    },
+    {
+      "n": "Anikgaming",
+      "s": 2175,
+      "p": 26,
+      "a": "Shahbag",
+      "id": "154f3bb4d0",
+      "pn": 29,
       "sp": 0
     },
     {
@@ -575,15 +566,6 @@
       "a": "Kuril Flyover",
       "id": "421a08db0f",
       "pn": 16,
-      "sp": 0
-    },
-    {
-      "n": "eyas",
-      "s": 220,
-      "p": 7,
-      "a": "Shahbag",
-      "id": "03ba5888f5",
-      "pn": 46,
       "sp": 0
     }
   ],
@@ -697,15 +679,6 @@
       "sp": 0
     },
     {
-      "n": "Rohan is the",
-      "s": 10190,
-      "p": 39,
-      "a": "Science Lab",
-      "id": "8565490de3",
-      "pn": 44,
-      "sp": 0
-    },
-    {
       "n": "MD. Abrar Faiyaz",
       "s": 10162,
       "p": 27,
@@ -751,15 +724,6 @@
       "sp": 0
     },
     {
-      "n": "Anikgaming",
-      "s": 7493,
-      "p": 60,
-      "a": "Bhanga Circle",
-      "id": "154f3bb4d0",
-      "pn": 29,
-      "sp": 0
-    },
-    {
       "n": "Nahid Ahamed",
       "s": 7269,
       "p": 7,
@@ -793,15 +757,6 @@
       "a": "Jajira End",
       "id": "14478dcb8c",
       "pn": 71,
-      "sp": 0
-    },
-    {
-      "n": "Turjo",
-      "s": 6375,
-      "p": 43,
-      "a": "Mirpur 11",
-      "id": "8ded80ca81",
-      "pn": 45,
       "sp": 0
     },
     {
@@ -865,6 +820,15 @@
       "a": "Gulshan 2",
       "id": "06589c215d",
       "pn": 51,
+      "sp": 0
+    },
+    {
+      "n": "Jahid",
+      "s": 3915,
+      "p": 16,
+      "a": "Katabon",
+      "id": "28edca785a",
+      "pn": 44,
       "sp": 0
     },
     {
@@ -964,6 +928,15 @@
       "a": "Katabon",
       "id": "8f7a9a97fa",
       "pn": 13,
+      "sp": 0
+    },
+    {
+      "n": "Anikgaming",
+      "s": 2175,
+      "p": 26,
+      "a": "Shahbag",
+      "id": "154f3bb4d0",
+      "pn": 29,
       "sp": 0
     },
     {
@@ -1162,15 +1135,6 @@
       "a": "Kuril Flyover",
       "id": "421a08db0f",
       "pn": 16,
-      "sp": 0
-    },
-    {
-      "n": "eyas",
-      "s": 220,
-      "p": 7,
-      "a": "Shahbag",
-      "id": "03ba5888f5",
-      "pn": 46,
       "sp": 0
     }
   ]
