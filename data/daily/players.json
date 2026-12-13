@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 45,
+  "nextPlayerNumber": 43,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -574,34 +574,6 @@
       "referredBy": "",
       "createdAt": 1797139433956,
       "updatedAt": 1797139525488
-    },
-    "349f81315bb1fd0dbc55b63c": {
-      "id": "349f81315bb1fd0dbc55b63c",
-      "n": "Uujk",
-      "pn": 43,
-      "u": "player43",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797140576606,
-      "updatedAt": 1797140576606
-    },
-    "d3ef3707a0e833087ac844a1": {
-      "id": "d3ef3707a0e833087ac844a1",
-      "n": "Hasan",
-      "pn": 44,
-      "u": "player44",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797140577457,
-      "updatedAt": 1797140577457
     }
   }
 }
