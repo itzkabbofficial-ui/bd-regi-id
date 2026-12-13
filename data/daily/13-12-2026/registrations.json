@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 51,
+  "totalRegistered": 52,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -513,6 +513,16 @@
       "referredBy": "",
       "registeredAt": 1797155750101,
       "registeredAtDhaka": "13/12/2026 15:55:50"
+    },
+    {
+      "id": "7728e9c57f53180e9d80019e",
+      "pn": 70,
+      "u": "player70",
+      "n": "bokachoda",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797156083531,
+      "registeredAtDhaka": "13/12/2026 16:01:23"
     }
   ]
 }
