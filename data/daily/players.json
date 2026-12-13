@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 58,
+  "nextPlayerNumber": 59,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -784,6 +784,20 @@
       "referredBy": "",
       "createdAt": 1797150883022,
       "updatedAt": 1797150968175
+    },
+    "1235c001689fe1b038886d82": {
+      "id": "1235c001689fe1b038886d82",
+      "n": "Aisha",
+      "pn": 58,
+      "u": "player58",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797151552389,
+      "updatedAt": 1797151552389
     }
   }
 }
