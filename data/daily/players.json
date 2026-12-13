@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 52,
+  "nextPlayerNumber": 53,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -693,13 +693,27 @@
       "pn": 51,
       "u": "player51",
       "best": 2880,
-      "coins": 29,
+      "coins": 36,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797147445753,
-      "updatedAt": 1797147630560
+      "updatedAt": 1797147710058
+    },
+    "823e5a1070d92ccce22c3247": {
+      "id": "823e5a1070d92ccce22c3247",
+      "n": "Fahad",
+      "pn": 52,
+      "u": "player52",
+      "best": 10945,
+      "coins": 55,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797147728796,
+      "updatedAt": 1797147728796
     }
   }
 }
