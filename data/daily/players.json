@@ -63,13 +63,13 @@
       "pn": 5,
       "u": "player5",
       "best": 9949,
-      "coins": 211,
+      "coins": 284,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797091105593,
-      "updatedAt": 1797091184156
+      "updatedAt": 1797151239678
     },
     "0f4a60a778530d18d2130309": {
       "id": "0f4a60a778530d18d2130309",
@@ -776,14 +776,14 @@
       "n": "Alvi",
       "pn": 57,
       "u": "player57",
-      "best": 0,
-      "coins": 0,
+      "best": 775,
+      "coins": 21,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797150883022,
-      "updatedAt": 1797150883022
+      "updatedAt": 1797150968175
     }
   }
 }
