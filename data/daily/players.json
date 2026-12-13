@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 47,
+  "nextPlayerNumber": 48,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -630,6 +630,20 @@
       "referredBy": "",
       "createdAt": 1797143932860,
       "updatedAt": 1797143932860
+    },
+    "cd0c59d0ae3f0515be7b5a9a": {
+      "id": "cd0c59d0ae3f0515be7b5a9a",
+      "n": "চুদলিংপং",
+      "pn": 47,
+      "u": "player47",
+      "best": 4400,
+      "coins": 31,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797143945201,
+      "updatedAt": 1797143945201
     }
   }
 }
