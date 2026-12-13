@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 45,
+  "nextPlayerNumber": 49,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -175,13 +175,13 @@
       "pn": 12,
       "u": "player12",
       "best": 4551,
-      "coins": 85,
+      "coins": 58,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797093407690,
-      "updatedAt": 1797143273563
+      "updatedAt": 1797093589696
     },
     "4fd1bac2b408198e7956f306": {
       "id": "4fd1bac2b408198e7956f306",
@@ -575,33 +575,89 @@
       "createdAt": 1797139433956,
       "updatedAt": 1797139525488
     },
-    "ee7ee0e2b82f2843093d2258": {
-      "id": "ee7ee0e2b82f2843093d2258",
-      "n": "Omsr",
+    "347cf6f8e9632531873035e7": {
+      "id": "347cf6f8e9632531873035e7",
+      "n": "Ghcjfcc",
       "pn": 43,
       "u": "player43",
-      "best": 0,
-      "coins": 0,
+      "best": 870,
+      "coins": 14,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797142054754,
-      "updatedAt": 1797142054754
+      "createdAt": 1797142777064,
+      "updatedAt": 1797142777063
     },
     "fdf06c5fc1da6908cc4b1c94": {
       "id": "fdf06c5fc1da6908cc4b1c94",
       "n": "Sam",
       "pn": 44,
       "u": "player44",
-      "best": 3020,
-      "coins": 58,
+      "best": 6673,
+      "coins": 86,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797143683780,
-      "updatedAt": 1797143931787
+      "createdAt": 1797143403678,
+      "updatedAt": 1797143919673
+    },
+    "26ded6f1c180712245f4dfe5": {
+      "id": "26ded6f1c180712245f4dfe5",
+      "n": "sabbir",
+      "pn": 45,
+      "u": "player45",
+      "best": 24105,
+      "coins": 46,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797143572363,
+      "updatedAt": 1797143572363
+    },
+    "f9971c53ff36f100f1f6cdb1": {
+      "id": "f9971c53ff36f100f1f6cdb1",
+      "n": "বাইক লাভার",
+      "pn": 46,
+      "u": "player46",
+      "best": 550,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797143932860,
+      "updatedAt": 1797144027088
+    },
+    "cd0c59d0ae3f0515be7b5a9a": {
+      "id": "cd0c59d0ae3f0515be7b5a9a",
+      "n": "চুদলিংপং",
+      "pn": 47,
+      "u": "player47",
+      "best": 4400,
+      "coins": 31,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797143945201,
+      "updatedAt": 1797143945201
+    },
+    "17f29882b06648bfe0b8387d": {
+      "id": "17f29882b06648bfe0b8387d",
+      "n": "MD. Abrar Faiyaz",
+      "pn": 48,
+      "u": "player48",
+      "best": 10162,
+      "coins": 27,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797143957436,
+      "updatedAt": 1797143957435
     }
   }
 }
