@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 66,
+  "nextPlayerNumber": 67,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -896,6 +896,20 @@
       "referredBy": "",
       "createdAt": 1797172973884,
       "updatedAt": 1797173041663
+    },
+    "b442f11d2cc08be87c293bb9": {
+      "id": "b442f11d2cc08be87c293bb9",
+      "n": "Tasin",
+      "pn": 66,
+      "u": "player66",
+      "best": 48840,
+      "coins": 37,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797173055900,
+      "updatedAt": 1797173055900
     }
   }
 }
