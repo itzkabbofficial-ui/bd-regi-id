@@ -2,6 +2,15 @@
   "wk": "2026-12-14",
   "week": [
     {
+      "n": "MR DRACULA N",
+      "s": 33631,
+      "p": 62,
+      "a": "National Parliament",
+      "id": "6d2d6084eb",
+      "pn": 598,
+      "sp": 0
+    },
+    {
       "n": "Water",
       "s": 8777,
       "p": 34,
@@ -54,15 +63,6 @@
       "id": "cee4df9ad9",
       "pn": 365,
       "sp": 0
-    },
-    {
-      "n": "MR DRACULA N",
-      "s": 70,
-      "p": 7,
-      "a": "Shahbag",
-      "id": "6d2d6084eb",
-      "pn": 598,
-      "sp": 0
     }
   ],
   "all": [
@@ -82,6 +82,15 @@
       "a": "Islampur",
       "id": "8830df8488",
       "pn": 83,
+      "sp": 0
+    },
+    {
+      "n": "MR DRACULA N",
+      "s": 33631,
+      "p": 62,
+      "a": "National Parliament",
+      "id": "6d2d6084eb",
+      "pn": 598,
       "sp": 0
     },
     {
@@ -145,15 +154,6 @@
       "a": "Banani Kakoli",
       "id": "2e494bad2d",
       "pn": 69,
-      "sp": 0
-    },
-    {
-      "n": "F l e e",
-      "s": 16710,
-      "p": 31,
-      "a": "New Market",
-      "id": "08da309eba",
-      "pn": 24,
       "sp": 0
     }
   ]
