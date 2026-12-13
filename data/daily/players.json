@@ -875,27 +875,27 @@
       "pn": 64,
       "u": "player64",
       "best": 1260,
-      "coins": 54,
+      "coins": 61,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797172371624,
-      "updatedAt": 1797172979900
+      "updatedAt": 1797172998358
     },
     "31840084d7f29fee8c754ba4": {
       "id": "31840084d7f29fee8c754ba4",
       "n": "Poran",
       "pn": 65,
       "u": "player65",
-      "best": 0,
-      "coins": 0,
+      "best": 140,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797172973884,
-      "updatedAt": 1797172973884
+      "updatedAt": 1797172999083
     }
   }
 }
