@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 79,
+  "nextPlayerNumber": 80,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -665,13 +665,13 @@
       "pn": 49,
       "u": "player49",
       "best": 10888,
-      "coins": 149,
+      "coins": 221,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797164415746,
-      "updatedAt": 1797175785286
+      "updatedAt": 1797176094480
     },
     "0bd1d1d772ff24e0d0ba3045": {
       "id": "0bd1d1d772ff24e0d0ba3045",
@@ -1056,28 +1056,42 @@
       "n": "রিয়ান শেখ",
       "pn": 77,
       "u": "player77",
-      "best": 820,
-      "coins": 13,
+      "best": 0,
+      "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797175076705,
-      "updatedAt": 1797175149449
+      "updatedAt": 1797175076705
     },
-    "3f68ffe4201e4f59d1acc1ec": {
-      "id": "3f68ffe4201e4f59d1acc1ec",
-      "n": "JUNAYED",
+    "77278699a9f6ac3a9389512b": {
+      "id": "77278699a9f6ac3a9389512b",
+      "n": "RafaT",
       "pn": 78,
       "u": "player78",
-      "best": 7379,
-      "coins": 44,
+      "best": 0,
+      "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797175887923,
-      "updatedAt": 1797175887923
+      "createdAt": 1797175752080,
+      "updatedAt": 1797175752080
+    },
+    "c93c77f4ac06c5ec708d3205": {
+      "id": "c93c77f4ac06c5ec708d3205",
+      "n": "Boss",
+      "pn": 79,
+      "u": "player79",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797176330772,
+      "updatedAt": 1797176330772
     }
   }
 }
