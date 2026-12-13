@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 59,
+  "nextPlayerNumber": 60,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -798,6 +798,20 @@
       "referredBy": "",
       "createdAt": 1797169278419,
       "updatedAt": 1797169278419
+    },
+    "6b78eb1da3c8509b07e6608b": {
+      "id": "6b78eb1da3c8509b07e6608b",
+      "n": "Cdi",
+      "pn": 59,
+      "u": "player59",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797169340572,
+      "updatedAt": 1797169340572
     }
   }
 }
