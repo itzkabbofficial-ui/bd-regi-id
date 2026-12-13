@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 32,
+  "nextPlayerNumber": 33,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -448,6 +448,20 @@
       "referredBy": "",
       "createdAt": 1797131006858,
       "updatedAt": 1797131006847
+    },
+    "64a926cdc33c629a140238c4": {
+      "id": "64a926cdc33c629a140238c4",
+      "n": "Sanjiy",
+      "pn": 32,
+      "u": "player32",
+      "best": 440,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797131037896,
+      "updatedAt": 1797131037896
     }
   }
 }
