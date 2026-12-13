@@ -21,13 +21,13 @@
       "pn": 2,
       "u": "player2",
       "best": 7269,
-      "coins": 258,
+      "coins": 278,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797090913941,
-      "updatedAt": 1797091166041
+      "updatedAt": 1797148995035
     },
     "6c80bbd8dedfd89bf67dd71e": {
       "id": "6c80bbd8dedfd89bf67dd71e",
@@ -216,14 +216,14 @@
       "n": "Shobuj mia",
       "pn": 15,
       "u": "player15",
-      "best": 3035,
-      "coins": 49,
+      "best": 525,
+      "coins": 22,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797094891137,
-      "updatedAt": 1797149742346
+      "updatedAt": 1797095114478
     },
     "f75426891ba257eba56abfe9": {
       "id": "f75426891ba257eba56abfe9",
@@ -412,14 +412,14 @@
       "n": "Anikgaming",
       "pn": 29,
       "u": "player29",
-      "best": 12740,
-      "coins": 103,
+      "best": 2175,
+      "coins": 60,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797126427795,
-      "updatedAt": 1797148606859
+      "updatedAt": 1797148477253
     },
     "70a9bb7ef7b4f15f7b522ba2": {
       "id": "70a9bb7ef7b4f15f7b522ba2",
@@ -692,70 +692,70 @@
       "n": "Tm.Arafat",
       "pn": 51,
       "u": "player51",
-      "best": 8402,
-      "coins": 128,
+      "best": 4091,
+      "coins": 63,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797147445753,
-      "updatedAt": 1797148292436
+      "updatedAt": 1797147818200
     },
     "823e5a1070d92ccce22c3247": {
       "id": "823e5a1070d92ccce22c3247",
       "n": "Fahad",
       "pn": 52,
       "u": "player52",
-      "best": 15936,
-      "coins": 184,
+      "best": 10945,
+      "coins": 116,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797147728796,
-      "updatedAt": 1797148036909
-    },
-    "940f78201c9e8b975c663e0b": {
-      "id": "940f78201c9e8b975c663e0b",
-      "n": "Gamingazan",
-      "pn": 53,
-      "u": "player53",
-      "best": 8681,
-      "coins": 135,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797148313173,
-      "updatedAt": 1797150005825
+      "updatedAt": 1797147843060
     },
     "3f362e47d239b7750e4b4519": {
       "id": "3f362e47d239b7750e4b4519",
       "n": "faiadh",
+      "pn": 53,
+      "u": "player53",
+      "best": 22759,
+      "coins": 45,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797149077228,
+      "updatedAt": 1797149225658
+    },
+    "34692fb07cce6da800c11768": {
+      "id": "34692fb07cce6da800c11768",
+      "n": "Djdfvdhddhdd",
       "pn": 54,
       "u": "player54",
-      "best": 24259,
-      "coins": 69,
+      "best": 1205,
+      "coins": 11,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797149367774,
-      "updatedAt": 1797149500966
+      "createdAt": 1797149106789,
+      "updatedAt": 1797149195386
     },
-    "4d5f94ba727c6a6badd7a500": {
-      "id": "4d5f94ba727c6a6badd7a500",
-      "n": "Sadat",
+    "bd55471f1380a2d99635d9e2": {
+      "id": "bd55471f1380a2d99635d9e2",
+      "n": "Ashraful",
       "pn": 55,
       "u": "player55",
-      "best": 140,
-      "coins": 7,
+      "best": 0,
+      "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797149462484,
-      "updatedAt": 1797149494248
+      "createdAt": 1797150089873,
+      "updatedAt": 1797150089873
     }
   }
 }
