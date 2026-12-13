@@ -595,13 +595,13 @@
       "pn": 44,
       "u": "player44",
       "best": 0,
-      "coins": 0,
+      "coins": 20,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797161309206,
-      "updatedAt": 1797161309206
+      "updatedAt": 1797161384990
     }
   }
 }
