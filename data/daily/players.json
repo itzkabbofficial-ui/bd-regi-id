@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 65,
+  "nextPlayerNumber": 66,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -882,6 +882,20 @@
       "referredBy": "",
       "createdAt": 1797154034685,
       "updatedAt": 1797154034685
+    },
+    "cfc411566e6cf963c29ad71d": {
+      "id": "cfc411566e6cf963c29ad71d",
+      "n": "Abdullah",
+      "pn": 65,
+      "u": "player65",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797154264713,
+      "updatedAt": 1797154264713
     }
   }
 }
