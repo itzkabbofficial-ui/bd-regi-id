@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 53,
+  "totalRegistered": 54,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -533,6 +533,16 @@
       "referredBy": "",
       "registeredAt": 1797156909059,
       "registeredAtDhaka": "13/12/2026 16:15:09"
+    },
+    {
+      "id": "6026b2c6e65b63b5105065a9",
+      "pn": 72,
+      "u": "player72",
+      "n": "সোহান ভাই",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797157023562,
+      "registeredAtDhaka": "13/12/2026 16:17:03"
     }
   ]
 }
