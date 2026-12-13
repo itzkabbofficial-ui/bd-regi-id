@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 34,
+  "totalRegistered": 35,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -343,6 +343,16 @@
       "referredBy": "",
       "registeredAt": 1797147728796,
       "registeredAtDhaka": "13/12/2026 13:42:08"
+    },
+    {
+      "id": "940f78201c9e8b975c663e0b",
+      "pn": 53,
+      "u": "player53",
+      "n": "Gamingazan",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797148313173,
+      "registeredAtDhaka": "13/12/2026 13:51:53"
     }
   ]
 }
