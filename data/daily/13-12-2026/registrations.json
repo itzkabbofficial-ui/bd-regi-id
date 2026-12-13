@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 81,
+  "totalRegistered": 82,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -743,6 +743,16 @@
       "referredBy": "",
       "registeredAt": 1797155664976,
       "registeredAtDhaka": "13/12/2026 15:54:24"
+    },
+    {
+      "id": "0d7de0b9a6ab160d666d1e49",
+      "pn": 68,
+      "u": "player68",
+      "n": "লিয়াম হোসাইন",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797171905189,
+      "registeredAtDhaka": "13/12/2026 20:25:05"
     },
     {
       "id": "241d15df945af1f1ca0d85c8",
