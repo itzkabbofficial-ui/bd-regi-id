@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 74,
+  "nextPlayerNumber": 75,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -1008,6 +1008,20 @@
       "referredBy": "",
       "createdAt": 1797157185707,
       "updatedAt": 1797157185707
+    },
+    "6026b2c6e65b63b5105065a9": {
+      "id": "6026b2c6e65b63b5105065a9",
+      "n": "সোহান ভাই",
+      "pn": 74,
+      "u": "player74",
+      "best": 1415,
+      "coins": 18,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797157229229,
+      "updatedAt": 1797157229229
     }
   }
 }
