@@ -335,15 +335,6 @@
       "sp": 0
     },
     {
-      "n": "Nafiz",
-      "s": 1500,
-      "p": 33,
-      "a": "Padma Bridge",
-      "id": "314a281742",
-      "pn": 67,
-      "sp": 0
-    },
-    {
       "n": "Djdfvdhddhdd",
       "s": 1205,
       "p": 11,
@@ -470,15 +461,6 @@
       "sp": 0
     },
     {
-      "n": "Abdullah",
-      "s": 350,
-      "p": 7,
-      "a": "Shahbag",
-      "id": "42e749cf4a",
-      "pn": 65,
-      "sp": 0
-    },
-    {
       "n": "Adiba_Rose🤗",
       "s": 325,
       "p": 12,
@@ -494,6 +476,15 @@
       "a": "Kuril Flyover",
       "id": "421a08db0f",
       "pn": 16,
+      "sp": 0
+    },
+    {
+      "n": "TAHMID Officer",
+      "s": 190,
+      "p": 7,
+      "a": "Shahbag",
+      "id": "29a7f0459a",
+      "pn": 66,
       "sp": 0
     }
   ],
@@ -832,15 +823,6 @@
       "sp": 0
     },
     {
-      "n": "Nafiz",
-      "s": 1500,
-      "p": 33,
-      "a": "Padma Bridge",
-      "id": "314a281742",
-      "pn": 67,
-      "sp": 0
-    },
-    {
       "n": "Djdfvdhddhdd",
       "s": 1205,
       "p": 11,
@@ -967,15 +949,6 @@
       "sp": 0
     },
     {
-      "n": "Abdullah",
-      "s": 350,
-      "p": 7,
-      "a": "Shahbag",
-      "id": "42e749cf4a",
-      "pn": 65,
-      "sp": 0
-    },
-    {
       "n": "Adiba_Rose🤗",
       "s": 325,
       "p": 12,
@@ -991,6 +964,15 @@
       "a": "Kuril Flyover",
       "id": "421a08db0f",
       "pn": 16,
+      "sp": 0
+    },
+    {
+      "n": "TAHMID Officer",
+      "s": 190,
+      "p": 7,
+      "a": "Shahbag",
+      "id": "29a7f0459a",
+      "pn": 66,
       "sp": 0
     }
   ]
