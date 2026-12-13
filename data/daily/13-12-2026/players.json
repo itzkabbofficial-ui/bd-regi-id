@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 102,
+  "totalRegistered": 100,
   "players": {
     "25c0598ba7b5cceb37382f83": {
       "id": "25c0598ba7b5cceb37382f83",
@@ -1254,14 +1254,14 @@
       "n": "Tanjila Tanna",
       "pn": 343,
       "u": "player343",
-      "best": 1930,
+      "best": 920,
       "coins": 14,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797179751340,
-      "updatedAt": 1797180231811,
+      "updatedAt": 1797180416458,
       "registeredAtDhaka": "13/12/2026 22:35:51"
     },
     "fac2521c4f46daade94cca2c": {
@@ -1503,36 +1503,6 @@
       "createdAt": 1797179751340,
       "updatedAt": 1797179751340,
       "registeredAtDhaka": "13/12/2026 22:35:51"
-    },
-    "802dd68bca8864d606e4c67c": {
-      "id": "802dd68bca8864d606e4c67c",
-      "n": "KAKA",
-      "pn": 360,
-      "u": "player360",
-      "best": 9478,
-      "coins": 103,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797179985453,
-      "updatedAt": 1797180320218,
-      "registeredAtDhaka": "13/12/2026 22:39:45"
-    },
-    "4f451ac3b50c268d94698802": {
-      "id": "4f451ac3b50c268d94698802",
-      "n": "lamim",
-      "pn": 361,
-      "u": "player361",
-      "best": 2175,
-      "coins": 18,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797180145001,
-      "updatedAt": 1797180253789,
-      "registeredAtDhaka": "13/12/2026 22:42:25"
     }
   }
 }
