@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 7,
+  "totalRegistered": 8,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -108,6 +108,21 @@
       "createdAt": 1797190375861,
       "updatedAt": 1797191174363,
       "registeredAtDhaka": "14/12/2026 01:32:55"
+    },
+    "894b0f783d40e9d65067e3e0": {
+      "id": "894b0f783d40e9d65067e3e0",
+      "n": "জয় বাংলা",
+      "pn": 901,
+      "u": "player901",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797196341093,
+      "updatedAt": 1797196341093,
+      "registeredAtDhaka": "14/12/2026 03:12:21"
     }
   }
 }
