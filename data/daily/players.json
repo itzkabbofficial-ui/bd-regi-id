@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 75,
+  "nextPlayerNumber": 76,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -1022,6 +1022,20 @@
       "referredBy": "",
       "createdAt": 1797173776957,
       "updatedAt": 1797173776957
+    },
+    "3f68ffe4201e4f59d1acc1ec": {
+      "id": "3f68ffe4201e4f59d1acc1ec",
+      "n": "JUNAYED",
+      "pn": 75,
+      "u": "player75",
+      "best": 130,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797173834972,
+      "updatedAt": 1797173834971
     }
   }
 }
