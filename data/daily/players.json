@@ -1028,14 +1028,14 @@
       "n": "Lll",
       "pn": 75,
       "u": "player75",
-      "best": 0,
-      "coins": 0,
+      "best": 1180,
+      "coins": 14,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797157786645,
-      "updatedAt": 1797157786645
+      "updatedAt": 1797157829604
     }
   }
 }
