@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 52,
+  "nextPlayerNumber": 53,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -700,6 +700,20 @@
       "referredBy": "",
       "createdAt": 1797165315410,
       "updatedAt": 1797165315410
+    },
+    "c89a4dc6b276b86fccb3ce15": {
+      "id": "c89a4dc6b276b86fccb3ce15",
+      "n": "Zoro",
+      "pn": 52,
+      "u": "player52",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797165330790,
+      "updatedAt": 1797165330790
     }
   }
 }
