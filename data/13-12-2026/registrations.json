@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 11,
+  "totalRegistered": 12,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -113,6 +113,16 @@
       "referredBy": "",
       "registeredAt": 1797131037896,
       "registeredAtDhaka": "13/12/2026 09:03:57"
+    },
+    {
+      "id": "8c61e2257e945ce5a3a1806a",
+      "pn": 33,
+      "u": "player33",
+      "n": "Najbul",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797132354304,
+      "registeredAtDhaka": "13/12/2026 09:25:54"
     }
   ]
 }
