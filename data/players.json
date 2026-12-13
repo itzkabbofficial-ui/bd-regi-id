@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 40,
+  "nextPlayerNumber": 41,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -560,6 +560,20 @@
       "referredBy": "",
       "createdAt": 1797139176069,
       "updatedAt": 1797139176068
+    },
+    "e4853601608e07d16f19def8": {
+      "id": "e4853601608e07d16f19def8",
+      "n": "Md Jhaid",
+      "pn": 40,
+      "u": "player40",
+      "best": 3340,
+      "coins": 58,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797139433956,
+      "updatedAt": 1797139525488
     }
   }
 }
