@@ -651,13 +651,13 @@
       "pn": 48,
       "u": "player48",
       "best": 10005,
-      "coins": 128,
+      "coins": 112,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797163743448,
-      "updatedAt": 1797165344334
+      "updatedAt": 1797163924907
     },
     "7b03c77325c68df0afc1e8b3": {
       "id": "7b03c77325c68df0afc1e8b3",
@@ -692,14 +692,14 @@
       "n": "RiFat",
       "pn": 51,
       "u": "player51",
-      "best": 110,
-      "coins": 7,
+      "best": 1765,
+      "coins": 48,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797165315410,
-      "updatedAt": 1797165315410
+      "createdAt": 1797165181710,
+      "updatedAt": 1797165455908
     },
     "c89a4dc6b276b86fccb3ce15": {
       "id": "c89a4dc6b276b86fccb3ce15",
@@ -712,8 +712,8 @@
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797165330790,
-      "updatedAt": 1797165330790
+      "createdAt": 1797165483326,
+      "updatedAt": 1797165483326
     }
   }
 }
