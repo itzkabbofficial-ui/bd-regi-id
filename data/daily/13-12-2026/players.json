@@ -1509,14 +1509,14 @@
       "n": "pagla driver",
       "pn": 360,
       "u": "player360",
-      "best": 0,
-      "coins": 0,
+      "best": 160,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797180814313,
-      "updatedAt": 1797180814313,
+      "updatedAt": 1797180863866,
       "registeredAtDhaka": "13/12/2026 22:53:34"
     }
   }
