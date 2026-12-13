@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalMessages": 2,
+  "totalMessages": 3,
   "messages": [
     {
       "id": 11,
@@ -19,6 +19,9 @@
       "mentionUids": [],
       "mentionNames": [],
       "rx": {},
+      "ed": 0,
+      "editedAt": 0,
+      "deleted": 0,
       "ver": 1797137909792
     },
     {
@@ -36,7 +39,30 @@
       "mentionUids": [],
       "mentionNames": [],
       "rx": {},
+      "ed": 0,
+      "editedAt": 0,
+      "deleted": 0,
       "ver": 1797139821921
+    },
+    {
+      "id": 13,
+      "uid": "38a5efe35ca3ebac9e33b202",
+      "pn": 45,
+      "u": "player45",
+      "n": "Rmchxjfkf",
+      "av": "",
+      "t": "😭💀🔥",
+      "ts": 1797162197,
+      "sentAtDhaka": "13/12/2026 17:43:17",
+      "sp": 0,
+      "replyTo": null,
+      "mentionUids": [],
+      "mentionNames": [],
+      "rx": {},
+      "ed": 0,
+      "editedAt": 0,
+      "deleted": 0,
+      "ver": 1797162197354
     }
   ]
 }
