@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 58,
+  "totalRegistered": 59,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -263,6 +263,16 @@
       "referredBy": "",
       "registeredAt": 1797143403678,
       "registeredAtDhaka": "13/12/2026 12:30:03"
+    },
+    {
+      "id": "b1d6d7bd6d44679adbb49ffb",
+      "pn": 44,
+      "u": "player44",
+      "n": "Rohan is the",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797160177306,
+      "registeredAtDhaka": "13/12/2026 17:09:37"
     },
     {
       "id": "26ded6f1c180712245f4dfe5",
