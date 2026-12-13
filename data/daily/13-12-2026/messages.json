@@ -1,0 +1,42 @@
+{
+  "date": "13/12/2026",
+  "dateKey": "13-12-2026",
+  "timezone": "Asia/Dhaka (UTC+6)",
+  "totalMessages": 2,
+  "messages": [
+    {
+      "id": 11,
+      "uid": "115212d4586ebc2b8ede6de4",
+      "pn": 38,
+      "u": "player38",
+      "n": "raju ahamed",
+      "av": "",
+      "t": "vai🙏",
+      "ts": 1797137909,
+      "sentAtDhaka": "13/12/2026 10:58:29",
+      "sp": 0,
+      "replyTo": null,
+      "mentionUids": [],
+      "mentionNames": [],
+      "rx": {},
+      "ver": 1797137909792
+    },
+    {
+      "id": 12,
+      "uid": "eacd227dd29e6719e45c9f58",
+      "pn": 4,
+      "u": "player4",
+      "n": "abir",
+      "av": "https://i.ibb.co.com/s9h4wHsR/game-over-glitch-logo-png-seeklogo-544497.png",
+      "t": "জি বলেন",
+      "ts": 1797139821,
+      "sentAtDhaka": "13/12/2026 11:30:21",
+      "sp": 0,
+      "replyTo": null,
+      "mentionUids": [],
+      "mentionNames": [],
+      "rx": {},
+      "ver": 1797139821921
+    }
+  ]
+}
