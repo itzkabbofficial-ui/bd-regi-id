@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 73,
+  "nextPlayerNumber": 74,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -994,6 +994,20 @@
       "referredBy": "",
       "createdAt": 1797173278866,
       "updatedAt": 1797173278865
+    },
+    "9e0850c2081d5b421715558a": {
+      "id": "9e0850c2081d5b421715558a",
+      "n": "Ramjan",
+      "pn": 73,
+      "u": "player73",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797173502625,
+      "updatedAt": 1797173502625
     }
   }
 }
