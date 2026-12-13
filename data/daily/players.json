@@ -1,6 +1,6 @@
 {
-  "nextPlayerNumber": 85,
-  "totalPlayers": 83,
+  "nextPlayerNumber": 86,
+  "totalPlayers": 84,
   "timezone": "Asia/Dhaka (UTC+6)",
   "dates": {
     "12-12-2026": {
@@ -341,7 +341,7 @@
     },
     "13-12-2026": {
       "date": "13/12/2026",
-      "totalRegistered": 61,
+      "totalRegistered": 62,
       "players": {
         "25c0598ba7b5cceb37382f83": {
           "id": "25c0598ba7b5cceb37382f83",
@@ -1257,6 +1257,21 @@
           "createdAt": 1797179419283,
           "updatedAt": 1797179419282,
           "registeredAtDhaka": "13/12/2026 22:30:19"
+        },
+        "e48a4e925ee2d5b3c27f47f1": {
+          "id": "e48a4e925ee2d5b3c27f47f1",
+          "n": "Sahil",
+          "pn": 85,
+          "u": "player85",
+          "best": 0,
+          "coins": 0,
+          "spent": 0,
+          "av": "",
+          "sp": 0,
+          "referredBy": "",
+          "createdAt": 1797179458867,
+          "updatedAt": 1797179458867,
+          "registeredAtDhaka": "13/12/2026 22:30:58"
         }
       }
     }
