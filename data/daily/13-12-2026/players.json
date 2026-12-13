@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 106,
+  "totalRegistered": 107,
   "players": {
     "25c0598ba7b5cceb37382f83": {
       "id": "25c0598ba7b5cceb37382f83",
@@ -1593,6 +1593,21 @@
       "createdAt": 1797183993001,
       "updatedAt": 1797183993001,
       "registeredAtDhaka": "13/12/2026 23:46:33"
+    },
+    "78de55739f9d7a1fd6fa0585": {
+      "id": "78de55739f9d7a1fd6fa0585",
+      "n": "RAYAT",
+      "pn": 404,
+      "u": "player404",
+      "best": 1075,
+      "coins": 20,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797184010697,
+      "updatedAt": 1797184010697,
+      "registeredAtDhaka": "13/12/2026 23:46:50"
     }
   }
 }
