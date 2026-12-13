@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 61,
+  "nextPlayerNumber": 62,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -826,6 +826,20 @@
       "referredBy": "",
       "createdAt": 1797170803265,
       "updatedAt": 1797170843419
+    },
+    "808fa15e2d1c6c39f5f3fd93": {
+      "id": "808fa15e2d1c6c39f5f3fd93",
+      "n": "ফোতা জাহাঙ্গীর",
+      "pn": 61,
+      "u": "player61",
+      "best": 0,
+      "coins": 30,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797170890916,
+      "updatedAt": 1797170897008
     }
   }
 }
