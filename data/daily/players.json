@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 46,
+  "nextPlayerNumber": 47,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -616,6 +616,20 @@
       "referredBy": "",
       "createdAt": 1797162180720,
       "updatedAt": 1797162180720
+    },
+    "04ba9ced95bb8dcca21e8768": {
+      "id": "04ba9ced95bb8dcca21e8768",
+      "n": "Adnan...vai",
+      "pn": 46,
+      "u": "player46",
+      "best": 4405,
+      "coins": 47,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797162202501,
+      "updatedAt": 1797162202501
     }
   }
 }
