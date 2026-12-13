@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 54,
+  "nextPlayerNumber": 55,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -728,6 +728,20 @@
       "referredBy": "",
       "createdAt": 1797166144828,
       "updatedAt": 1797166144828
+    },
+    "4dbefebe5397d5805efa057a": {
+      "id": "4dbefebe5397d5805efa057a",
+      "n": "Tanjim",
+      "pn": 54,
+      "u": "player54",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797166276051,
+      "updatedAt": 1797166276051
     }
   }
 }
