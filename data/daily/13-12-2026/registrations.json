@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 51,
+  "totalRegistered": 52,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -513,6 +513,16 @@
       "referredBy": "",
       "registeredAt": 1797156711560,
       "registeredAtDhaka": "13/12/2026 16:11:51"
+    },
+    {
+      "id": "1d778d818514696e5e0ae3f8",
+      "pn": 70,
+      "u": "player70",
+      "n": "Murtaza Jahangir",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797156835233,
+      "registeredAtDhaka": "13/12/2026 16:13:55"
     }
   ]
 }
