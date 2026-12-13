@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 62,
+  "nextPlayerNumber": 63,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -840,6 +840,20 @@
       "referredBy": "",
       "createdAt": 1797169588106,
       "updatedAt": 1797169648131
+    },
+    "1691ece5041256f33dd1209e": {
+      "id": "1691ece5041256f33dd1209e",
+      "n": "Rafi sheikh",
+      "pn": 62,
+      "u": "player62",
+      "best": 11048,
+      "coins": 44,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797169876336,
+      "updatedAt": 1797169876336
     }
   }
 }
