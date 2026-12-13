@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 53,
+  "nextPlayerNumber": 54,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -714,6 +714,20 @@
       "referredBy": "",
       "createdAt": 1797147728796,
       "updatedAt": 1797147843060
+    },
+    "3f362e47d239b7750e4b4519": {
+      "id": "3f362e47d239b7750e4b4519",
+      "n": "faiadh",
+      "pn": 53,
+      "u": "player53",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797149077228,
+      "updatedAt": 1797149077228
     }
   }
 }
