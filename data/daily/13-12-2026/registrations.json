@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 28,
+  "totalRegistered": 29,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -283,6 +283,16 @@
       "referredBy": "",
       "registeredAt": 1797143945201,
       "registeredAtDhaka": "13/12/2026 12:39:05"
+    },
+    {
+      "id": "17f29882b06648bfe0b8387d",
+      "pn": 48,
+      "u": "player48",
+      "n": "MD. Abrar Faiyaz",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797143957436,
+      "registeredAtDhaka": "13/12/2026 12:39:17"
     }
   ]
 }
