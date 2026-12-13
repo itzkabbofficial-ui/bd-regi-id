@@ -175,13 +175,13 @@
       "pn": 12,
       "u": "player12",
       "best": 4551,
-      "coins": 58,
+      "coins": 65,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797093407690,
-      "updatedAt": 1797093589696
+      "updatedAt": 1797143202467
     },
     "4fd1bac2b408198e7956f306": {
       "id": "4fd1bac2b408198e7956f306",
@@ -575,19 +575,19 @@
       "createdAt": 1797139433956,
       "updatedAt": 1797139525488
     },
-    "347cf6f8e9632531873035e7": {
-      "id": "347cf6f8e9632531873035e7",
-      "n": "Ghcjfcc",
+    "ee7ee0e2b82f2843093d2258": {
+      "id": "ee7ee0e2b82f2843093d2258",
+      "n": "Omsr",
       "pn": 43,
       "u": "player43",
-      "best": 870,
-      "coins": 14,
+      "best": 0,
+      "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797142777064,
-      "updatedAt": 1797142777063
+      "createdAt": 1797142054754,
+      "updatedAt": 1797142054754
     }
   }
 }
