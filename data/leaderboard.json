@@ -92,6 +92,15 @@
       "sp": 0
     },
     {
+      "n": "Gamingazan",
+      "s": 8681,
+      "p": 43,
+      "a": "New Market",
+      "id": "95dba7bc90",
+      "pn": 53,
+      "sp": 0
+    },
+    {
       "n": "Tm.Arafat",
       "s": 8402,
       "p": 45,
@@ -251,15 +260,6 @@
       "a": "Katabon",
       "id": "8f7a9a97fa",
       "pn": 13,
-      "sp": 0
-    },
-    {
-      "n": "Gamingazan",
-      "s": 2485,
-      "p": 19,
-      "a": "Katabon",
-      "id": "95dba7bc90",
-      "pn": 53,
       "sp": 0
     },
     {
@@ -490,6 +490,15 @@
       "sp": 0
     },
     {
+      "n": "Gamingazan",
+      "s": 8681,
+      "p": 43,
+      "a": "New Market",
+      "id": "95dba7bc90",
+      "pn": 53,
+      "sp": 0
+    },
+    {
       "n": "Tm.Arafat",
       "s": 8402,
       "p": 45,
@@ -649,15 +658,6 @@
       "a": "Katabon",
       "id": "8f7a9a97fa",
       "pn": 13,
-      "sp": 0
-    },
-    {
-      "n": "Gamingazan",
-      "s": 2485,
-      "p": 19,
-      "a": "Katabon",
-      "id": "95dba7bc90",
-      "pn": 53,
       "sp": 0
     },
     {
