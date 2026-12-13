@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 55,
+  "nextPlayerNumber": 56,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -21,13 +21,13 @@
       "pn": 2,
       "u": "player2",
       "best": 7269,
-      "coins": 278,
+      "coins": 258,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797090913941,
-      "updatedAt": 1797148995035
+      "updatedAt": 1797091166041
     },
     "6c80bbd8dedfd89bf67dd71e": {
       "id": "6c80bbd8dedfd89bf67dd71e",
@@ -412,14 +412,14 @@
       "n": "Anikgaming",
       "pn": 29,
       "u": "player29",
-      "best": 2175,
-      "coins": 60,
+      "best": 12740,
+      "coins": 103,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797126427795,
-      "updatedAt": 1797148477253
+      "updatedAt": 1797148606859
     },
     "70a9bb7ef7b4f15f7b522ba2": {
       "id": "70a9bb7ef7b4f15f7b522ba2",
@@ -692,56 +692,70 @@
       "n": "Tm.Arafat",
       "pn": 51,
       "u": "player51",
-      "best": 4091,
-      "coins": 63,
+      "best": 8402,
+      "coins": 128,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797147445753,
-      "updatedAt": 1797147818200
+      "updatedAt": 1797148292436
     },
     "823e5a1070d92ccce22c3247": {
       "id": "823e5a1070d92ccce22c3247",
       "n": "Fahad",
       "pn": 52,
       "u": "player52",
-      "best": 10945,
-      "coins": 116,
+      "best": 15936,
+      "coins": 184,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797147728796,
-      "updatedAt": 1797147843060
+      "updatedAt": 1797148036909
     },
-    "3f362e47d239b7750e4b4519": {
-      "id": "3f362e47d239b7750e4b4519",
-      "n": "faiadh",
+    "940f78201c9e8b975c663e0b": {
+      "id": "940f78201c9e8b975c663e0b",
+      "n": "Gamingazan",
       "pn": 53,
       "u": "player53",
-      "best": 0,
-      "coins": 20,
+      "best": 8681,
+      "coins": 120,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797149077228,
-      "updatedAt": 1797149140075
+      "createdAt": 1797148313173,
+      "updatedAt": 1797148893127
     },
-    "34692fb07cce6da800c11768": {
-      "id": "34692fb07cce6da800c11768",
-      "n": "Djdfvdhddhdd",
+    "3f362e47d239b7750e4b4519": {
+      "id": "3f362e47d239b7750e4b4519",
+      "n": "faiadh",
       "pn": 54,
       "u": "player54",
+      "best": 24259,
+      "coins": 35,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797149367774,
+      "updatedAt": 1797149367773
+    },
+    "4d5f94ba727c6a6badd7a500": {
+      "id": "4d5f94ba727c6a6badd7a500",
+      "n": "Sadat",
+      "pn": 55,
+      "u": "player55",
       "best": 0,
       "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797149106789,
-      "updatedAt": 1797149106789
+      "createdAt": 1797149462484,
+      "updatedAt": 1797149462484
     }
   }
 }
