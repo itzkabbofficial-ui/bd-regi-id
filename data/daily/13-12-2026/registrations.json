@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 53,
+  "totalRegistered": 50,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -475,64 +475,34 @@
       "registeredAtDhaka": "13/12/2026 15:31:04"
     },
     {
-      "id": "a2bdc2eb3df9c5429a765267",
+      "id": "22fc885ebb796f6d89ea6eec",
       "pn": 66,
       "u": "player66",
-      "n": "ললয়ঙভ্যুফ",
+      "n": "TAHMID Officer",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797154408963,
-      "registeredAtDhaka": "13/12/2026 15:33:28"
-    },
-    {
-      "id": "8887ebb0065b45b64cf9a04c",
-      "pn": 67,
-      "u": "player67",
-      "n": "Nafiz",
-      "av": "",
-      "referredBy": "",
-      "registeredAt": 1797154711767,
-      "registeredAtDhaka": "13/12/2026 15:38:31"
+      "registeredAt": 1797154789099,
+      "registeredAtDhaka": "13/12/2026 15:39:49"
     },
     {
       "id": "940f78201c9e8b975c663e0b",
-      "pn": 68,
-      "u": "player68",
+      "pn": 67,
+      "u": "player67",
       "n": "Gamingazan",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797155664976,
-      "registeredAtDhaka": "13/12/2026 15:54:24"
+      "registeredAt": 1797155412155,
+      "registeredAtDhaka": "13/12/2026 15:50:12"
     },
     {
-      "id": "241d15df945af1f1ca0d85c8",
-      "pn": 69,
-      "u": "player69",
-      "n": "Rakib",
+      "id": "861cd1208a9757b479ae83c4",
+      "pn": 68,
+      "u": "player68",
+      "n": "Bzbnxnznzbxbxbbx",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797155750101,
-      "registeredAtDhaka": "13/12/2026 15:55:50"
-    },
-    {
-      "id": "7728e9c57f53180e9d80019e",
-      "pn": 70,
-      "u": "player70",
-      "n": "bokachoda",
-      "av": "",
-      "referredBy": "",
-      "registeredAt": 1797156083531,
-      "registeredAtDhaka": "13/12/2026 16:01:23"
-    },
-    {
-      "id": "ec6fd438f10917f0c5eb31b6",
-      "pn": 71,
-      "u": "player71",
-      "n": "ABDULLA",
-      "av": "",
-      "referredBy": "",
-      "registeredAt": 1797156129908,
-      "registeredAtDhaka": "13/12/2026 16:02:09"
+      "registeredAt": 1797156654595,
+      "registeredAtDhaka": "13/12/2026 16:10:54"
     }
   ]
 }
