@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 36,
+  "totalRegistered": 37,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -363,6 +363,16 @@
       "referredBy": "",
       "registeredAt": 1797149367774,
       "registeredAtDhaka": "13/12/2026 14:09:27"
+    },
+    {
+      "id": "4d5f94ba727c6a6badd7a500",
+      "pn": 55,
+      "u": "player55",
+      "n": "Sadat",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797149462484,
+      "registeredAtDhaka": "13/12/2026 14:11:02"
     }
   ]
 }
