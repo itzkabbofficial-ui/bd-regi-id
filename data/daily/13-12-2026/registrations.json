@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 60,
+  "totalRegistered": 61,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -303,6 +303,16 @@
       "referredBy": "",
       "registeredAt": 1797143932860,
       "registeredAtDhaka": "13/12/2026 12:38:52"
+    },
+    {
+      "id": "86abb2de9e85d5fe0d05bf25",
+      "pn": 46,
+      "u": "player46",
+      "n": "eyas",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797160928414,
+      "registeredAtDhaka": "13/12/2026 17:22:08"
     },
     {
       "id": "cd0c59d0ae3f0515be7b5a9a",
