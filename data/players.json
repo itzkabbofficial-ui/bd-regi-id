@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 41,
+  "nextPlayerNumber": 39,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -20,14 +20,14 @@
       "n": "Nahid Ahamed",
       "pn": 2,
       "u": "player2",
-      "best": 16275,
-      "coins": 279,
+      "best": 7269,
+      "coins": 258,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797090913941,
-      "updatedAt": 1797137868783
+      "updatedAt": 1797137578640
     },
     "6c80bbd8dedfd89bf67dd71e": {
       "id": "6c80bbd8dedfd89bf67dd71e",
@@ -505,75 +505,47 @@
       "createdAt": 1797134476523,
       "updatedAt": 1797134476521
     },
-    "b2b964d1d15ad9312abee2c9": {
-      "id": "b2b964d1d15ad9312abee2c9",
-      "n": "Ikbal hasan",
+    "490c7708c1ba54887a8a39ce": {
+      "id": "490c7708c1ba54887a8a39ce",
+      "n": "Rajrajrajrajaj",
       "pn": 36,
       "u": "player36",
-      "best": 1785,
-      "coins": 13,
+      "best": 8069,
+      "coins": 76,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797135988929,
-      "updatedAt": 1797135988928
+      "createdAt": 1797137116506,
+      "updatedAt": 1797137618545
     },
-    "61bf763d7ba2b09fba9aafff": {
-      "id": "61bf763d7ba2b09fba9aafff",
-      "n": "Police",
+    "2266243e9407f69787c749ee": {
+      "id": "2266243e9407f69787c749ee",
+      "n": "Shehzad",
       "pn": 37,
       "u": "player37",
-      "best": 8103,
-      "coins": 54,
+      "best": 0,
+      "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797136343910,
-      "updatedAt": 1797136343909
+      "createdAt": 1797137205954,
+      "updatedAt": 1797137205954
     },
     "115212d4586ebc2b8ede6de4": {
       "id": "115212d4586ebc2b8ede6de4",
       "n": "raju ahamed",
       "pn": 38,
       "u": "player38",
-      "best": 22747,
-      "coins": 161,
+      "best": 0,
+      "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797137240682,
-      "updatedAt": 1797137862666
-    },
-    "2266243e9407f69787c749ee": {
-      "id": "2266243e9407f69787c749ee",
-      "n": "Shehzad",
-      "pn": 39,
-      "u": "player39",
-      "best": 1965,
-      "coins": 35,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797137742330,
-      "updatedAt": 1797137844567
-    },
-    "490c7708c1ba54887a8a39ce": {
-      "id": "490c7708c1ba54887a8a39ce",
-      "n": "Rajrajrajrajaj",
-      "pn": 40,
-      "u": "player40",
-      "best": 3308,
-      "coins": 66,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "115212d4586ebc2b8ede6de4",
-      "createdAt": 1797137752226,
-      "updatedAt": 1797137752226
+      "createdAt": 1797137906267,
+      "updatedAt": 1797137906267
     }
   }
 }
