@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 53,
+  "nextPlayerNumber": 54,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -714,6 +714,20 @@
       "referredBy": "",
       "createdAt": 1797165483326,
       "updatedAt": 1797165886648
+    },
+    "bbb401528558fb7e62ccf4ad": {
+      "id": "bbb401528558fb7e62ccf4ad",
+      "n": "CHUDLINGPONGGG",
+      "pn": 53,
+      "u": "player53",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797166144828,
+      "updatedAt": 1797166144828
     }
   }
 }
