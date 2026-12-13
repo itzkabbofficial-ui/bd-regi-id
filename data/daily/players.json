@@ -721,13 +721,13 @@
       "pn": 53,
       "u": "player53",
       "best": 0,
-      "coins": 0,
+      "coins": 20,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797149077228,
-      "updatedAt": 1797149077228
+      "updatedAt": 1797149140075
     },
     "34692fb07cce6da800c11768": {
       "id": "34692fb07cce6da800c11768",
