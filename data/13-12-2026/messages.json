@@ -1,0 +1,25 @@
+{
+  "date": "13/12/2026",
+  "dateKey": "13-12-2026",
+  "timezone": "Asia/Dhaka (UTC+6)",
+  "totalMessages": 1,
+  "messages": [
+    {
+      "id": 11,
+      "uid": "115212d4586ebc2b8ede6de4",
+      "pn": 38,
+      "u": "player38",
+      "n": "raju ahamed",
+      "av": "",
+      "t": "ভাই এই রকম আর কোনো গেম আছে আপনাদের",
+      "ts": 1797137243,
+      "sentAtDhaka": "13/12/2026 10:47:23",
+      "sp": 0,
+      "replyTo": null,
+      "mentionUids": [],
+      "mentionNames": [],
+      "rx": {},
+      "ver": 1797137243898
+    }
+  ]
+}
