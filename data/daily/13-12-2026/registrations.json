@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 61,
+  "totalRegistered": 62,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -289,10 +289,10 @@
       "pn": 45,
       "u": "player45",
       "n": "Rmchxjfkf",
-      "av": "",
+      "av": "https://i.ibb.co.com/s9h4wHsR/game-over-glitch-logo-png-seeklogo-544497.png",
       "referredBy": "",
-      "registeredAt": 1797162277616,
-      "registeredAtDhaka": "13/12/2026 17:44:37"
+      "registeredAt": 1797162180720,
+      "registeredAtDhaka": "13/12/2026 17:43:00"
     },
     {
       "id": "f9971c53ff36f100f1f6cdb1",
@@ -305,14 +305,14 @@
       "registeredAtDhaka": "13/12/2026 12:38:52"
     },
     {
-      "id": "55e82e450d8f30be1bea159f",
+      "id": "04ba9ced95bb8dcca21e8768",
       "pn": 46,
       "u": "player46",
-      "n": "Mims fun",
+      "n": "Adnan...vai",
       "av": "",
       "referredBy": "",
-      "registeredAt": 1797162286396,
-      "registeredAtDhaka": "13/12/2026 17:44:46"
+      "registeredAt": 1797162202501,
+      "registeredAtDhaka": "13/12/2026 17:43:22"
     },
     {
       "id": "cd0c59d0ae3f0515be7b5a9a",
@@ -323,6 +323,16 @@
       "referredBy": "",
       "registeredAt": 1797143945201,
       "registeredAtDhaka": "13/12/2026 12:39:05"
+    },
+    {
+      "id": "c427809108cd260cb1b31325",
+      "pn": 47,
+      "u": "player47",
+      "n": "RS Rifat",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797162929283,
+      "registeredAtDhaka": "13/12/2026 17:55:29"
     },
     {
       "id": "17f29882b06648bfe0b8387d",
