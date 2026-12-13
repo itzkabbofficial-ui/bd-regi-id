@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 19,
+  "totalRegistered": 20,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -193,6 +193,16 @@
       "referredBy": "",
       "registeredAt": 1797139176069,
       "registeredAtDhaka": "13/12/2026 11:19:36"
+    },
+    {
+      "id": "e4853601608e07d16f19def8",
+      "pn": 40,
+      "u": "player40",
+      "n": "Md Jhaid",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797139433956,
+      "registeredAtDhaka": "13/12/2026 11:23:53"
     }
   ]
 }
