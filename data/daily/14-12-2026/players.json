@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 1,
+  "totalRegistered": 2,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -18,6 +18,21 @@
       "createdAt": 1797185213391,
       "updatedAt": 1797185262066,
       "registeredAtDhaka": "14/12/2026 00:06:53"
+    },
+    "5c094a94edc9a9e291d549c5": {
+      "id": "5c094a94edc9a9e291d549c5",
+      "n": "Water",
+      "pn": 366,
+      "u": "player366",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797185670723,
+      "updatedAt": 1797185670723,
+      "registeredAtDhaka": "14/12/2026 00:14:30"
     }
   }
 }
