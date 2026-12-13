@@ -29,15 +29,6 @@
       "sp": 0
     },
     {
-      "n": "Fahad",
-      "s": 15936,
-      "p": 48,
-      "a": "Agargaon",
-      "id": "ed30808db8",
-      "pn": 52,
-      "sp": 0
-    },
-    {
       "n": "Russell",
       "s": 14504,
       "p": 27,
@@ -56,12 +47,12 @@
       "sp": 0
     },
     {
-      "n": "Anikgaming",
-      "s": 12740,
-      "p": 63,
-      "a": "Science Lab",
-      "id": "154f3bb4d0",
-      "pn": 29,
+      "n": "Fahad",
+      "s": 10945,
+      "p": 55,
+      "a": "Bijoy Sarani",
+      "id": "ed30808db8",
+      "pn": 52,
       "sp": 0
     },
     {
@@ -89,24 +80,6 @@
       "a": "New Market",
       "id": "6c0035d6b8",
       "pn": 5,
-      "sp": 0
-    },
-    {
-      "n": "Gamingazan",
-      "s": 8681,
-      "p": 43,
-      "a": "New Market",
-      "id": "95dba7bc90",
-      "pn": 53,
-      "sp": 0
-    },
-    {
-      "n": "Tm.Arafat",
-      "s": 8402,
-      "p": 45,
-      "a": "Banani Kakoli",
-      "id": "06589c215d",
-      "pn": 51,
       "sp": 0
     },
     {
@@ -179,6 +152,15 @@
       "a": "Nilkhet",
       "id": "cdafcc70f2",
       "pn": 47,
+      "sp": 0
+    },
+    {
+      "n": "Tm.Arafat",
+      "s": 4091,
+      "p": 27,
+      "a": "Gulshan 2",
+      "id": "06589c215d",
+      "pn": 51,
       "sp": 0
     },
     {
@@ -263,6 +245,15 @@
       "sp": 0
     },
     {
+      "n": "Anikgaming",
+      "s": 2175,
+      "p": 26,
+      "a": "Shahbag",
+      "id": "154f3bb4d0",
+      "pn": 29,
+      "sp": 0
+    },
+    {
       "n": "Hhhhhhhh",
       "s": 2090,
       "p": 15,
@@ -296,6 +287,15 @@
       "a": "Shahbag",
       "id": "cfb4d9f972",
       "pn": 36,
+      "sp": 0
+    },
+    {
+      "n": "Djdfvdhddhdd",
+      "s": 1205,
+      "p": 11,
+      "a": "Islampur",
+      "id": "4b6aa604f2",
+      "pn": 54,
       "sp": 0
     },
     {
@@ -427,15 +427,6 @@
       "sp": 0
     },
     {
-      "n": "Fahad",
-      "s": 15936,
-      "p": 48,
-      "a": "Agargaon",
-      "id": "ed30808db8",
-      "pn": 52,
-      "sp": 0
-    },
-    {
       "n": "Russell",
       "s": 14504,
       "p": 27,
@@ -454,12 +445,12 @@
       "sp": 0
     },
     {
-      "n": "Anikgaming",
-      "s": 12740,
-      "p": 63,
-      "a": "Science Lab",
-      "id": "154f3bb4d0",
-      "pn": 29,
+      "n": "Fahad",
+      "s": 10945,
+      "p": 55,
+      "a": "Bijoy Sarani",
+      "id": "ed30808db8",
+      "pn": 52,
       "sp": 0
     },
     {
@@ -487,24 +478,6 @@
       "a": "New Market",
       "id": "6c0035d6b8",
       "pn": 5,
-      "sp": 0
-    },
-    {
-      "n": "Gamingazan",
-      "s": 8681,
-      "p": 43,
-      "a": "New Market",
-      "id": "95dba7bc90",
-      "pn": 53,
-      "sp": 0
-    },
-    {
-      "n": "Tm.Arafat",
-      "s": 8402,
-      "p": 45,
-      "a": "Banani Kakoli",
-      "id": "06589c215d",
-      "pn": 51,
       "sp": 0
     },
     {
@@ -577,6 +550,15 @@
       "a": "Nilkhet",
       "id": "cdafcc70f2",
       "pn": 47,
+      "sp": 0
+    },
+    {
+      "n": "Tm.Arafat",
+      "s": 4091,
+      "p": 27,
+      "a": "Gulshan 2",
+      "id": "06589c215d",
+      "pn": 51,
       "sp": 0
     },
     {
@@ -661,6 +643,15 @@
       "sp": 0
     },
     {
+      "n": "Anikgaming",
+      "s": 2175,
+      "p": 26,
+      "a": "Shahbag",
+      "id": "154f3bb4d0",
+      "pn": 29,
+      "sp": 0
+    },
+    {
       "n": "Hhhhhhhh",
       "s": 2090,
       "p": 15,
@@ -694,6 +685,15 @@
       "a": "Shahbag",
       "id": "cfb4d9f972",
       "pn": 36,
+      "sp": 0
+    },
+    {
+      "n": "Djdfvdhddhdd",
+      "s": 1205,
+      "p": 11,
+      "a": "Islampur",
+      "id": "4b6aa604f2",
+      "pn": 54,
       "sp": 0
     },
     {
