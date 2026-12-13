@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 102,
+  "totalRegistered": 103,
   "players": {
     "25c0598ba7b5cceb37382f83": {
       "id": "25c0598ba7b5cceb37382f83",
@@ -1533,6 +1533,21 @@
       "createdAt": 1797181236421,
       "updatedAt": 1797181268838,
       "registeredAtDhaka": "13/12/2026 23:00:36"
+    },
+    "64784bac31681dbb742bb0de": {
+      "id": "64784bac31681dbb742bb0de",
+      "n": "শাকিল",
+      "pn": 400,
+      "u": "player400",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797181333160,
+      "updatedAt": 1797181333160,
+      "registeredAtDhaka": "13/12/2026 23:02:13"
     }
   }
 }
