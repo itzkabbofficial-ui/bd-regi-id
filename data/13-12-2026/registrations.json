@@ -2,7 +2,7 @@
   "date": "13/12/2026",
   "dateKey": "13-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 16,
+  "totalRegistered": 17,
   "players": [
     {
       "id": "25c0598ba7b5cceb37382f83",
@@ -163,6 +163,16 @@
       "referredBy": "",
       "registeredAt": 1797137116506,
       "registeredAtDhaka": "13/12/2026 10:45:16"
+    },
+    {
+      "id": "2266243e9407f69787c749ee",
+      "pn": 37,
+      "u": "player37",
+      "n": "Shehzad",
+      "av": "",
+      "referredBy": "",
+      "registeredAt": 1797137205954,
+      "registeredAtDhaka": "13/12/2026 10:46:45"
     }
   ]
 }
