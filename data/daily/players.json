@@ -1,5 +1,5 @@
 {
-  "nextPlayerNumber": 65,
+  "nextPlayerNumber": 63,
   "players": {
     "e2fd6d6397550fafaa1a012a": {
       "id": "e2fd6d6397550fafaa1a012a",
@@ -315,13 +315,13 @@
       "pn": 22,
       "u": "player22",
       "best": 10267,
-      "coins": 98,
+      "coins": 112,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797098592458,
-      "updatedAt": 1797098990099
+      "updatedAt": 1797153952925
     },
     "eef770c3d6497e97b5db5e0a": {
       "id": "eef770c3d6497e97b5db5e0a",
@@ -854,34 +854,6 @@
       "referredBy": "",
       "createdAt": 1797153012354,
       "updatedAt": 1797153012354
-    },
-    "f38c588973cc18d2a612ff40": {
-      "id": "f38c588973cc18d2a612ff40",
-      "n": "hdhhdhdbdixbfr",
-      "pn": 63,
-      "u": "player63",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797153894385,
-      "updatedAt": 1797153894385
-    },
-    "03b2907328d74c7bac22246e": {
-      "id": "03b2907328d74c7bac22246e",
-      "n": "Rajjo",
-      "pn": 64,
-      "u": "player64",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797153897758,
-      "updatedAt": 1797153897758
     }
   }
 }
