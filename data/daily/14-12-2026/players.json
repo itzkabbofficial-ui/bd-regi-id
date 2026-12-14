@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 29,
+  "totalRegistered": 30,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -438,6 +438,21 @@
       "createdAt": 1797230880565,
       "updatedAt": 1797231354386,
       "registeredAtDhaka": "14/12/2026 12:48:00"
+    },
+    "612fb961ecd7b5ba5194b207": {
+      "id": "612fb961ecd7b5ba5194b207",
+      "n": "Hero Alom",
+      "pn": 1473,
+      "u": "player1473",
+      "best": 4441,
+      "coins": 45,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797231384751,
+      "updatedAt": 1797231384751,
+      "registeredAtDhaka": "14/12/2026 12:56:24"
     }
   }
 }
