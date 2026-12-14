@@ -29,24 +29,6 @@
       "sp": 0
     },
     {
-      "n": "Samantha Neha",
-      "s": 21872,
-      "p": 19,
-      "a": "Chawkbazar",
-      "id": "b8c3a668bd",
-      "pn": 1713,
-      "sp": 0
-    },
-    {
-      "n": "sk shaon",
-      "s": 11565,
-      "p": 57,
-      "a": "Gulshan 2",
-      "id": "da8b744a75",
-      "pn": 26,
-      "sp": 0
-    },
-    {
       "n": "আউঁ",
       "s": 11382,
       "p": 44,
@@ -215,6 +197,15 @@
       "a": "Katabon",
       "id": "a3c8a46b77",
       "pn": 1285,
+      "sp": 0
+    },
+    {
+      "n": "SOWROV",
+      "s": 3795,
+      "p": 32,
+      "a": "Jajira End",
+      "id": "acd00722a0",
+      "pn": 1753,
       "sp": 0
     },
     {
@@ -526,21 +517,21 @@
       "sp": 0
     },
     {
-      "n": "Samantha Neha",
-      "s": 21872,
-      "p": 19,
-      "a": "Chawkbazar",
-      "id": "b8c3a668bd",
-      "pn": 1713,
-      "sp": 0
-    },
-    {
       "n": "Adnan...vai",
       "s": 21325,
       "p": 66,
       "a": "Uttara North",
       "id": "d7fde5d556",
       "pn": 46,
+      "sp": 0
+    },
+    {
+      "n": "sk shaon",
+      "s": 21023,
+      "p": 76,
+      "a": "Gulshan 1",
+      "id": "da8b744a75",
+      "pn": 26,
       "sp": 0
     }
   ]
