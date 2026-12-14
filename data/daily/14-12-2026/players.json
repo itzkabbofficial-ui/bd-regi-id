@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 16,
+  "totalRegistered": 14,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -172,8 +172,8 @@
     "63c578603244a5b2f1c7b0dd": {
       "id": "63c578603244a5b2f1c7b0dd",
       "n": "জিহাদ",
-      "pn": 1205,
-      "u": "player1205",
+      "pn": 1167,
+      "u": "player1167",
       "best": 4885,
       "coins": 62,
       "spent": 0,
@@ -187,62 +187,32 @@
     "18497e2ae8bedc3516d535ec": {
       "id": "18497e2ae8bedc3516d535ec",
       "n": "JAHIR ALL NOOR",
-      "pn": 1206,
-      "u": "player1206",
-      "best": 260,
-      "coins": 27,
+      "pn": 1168,
+      "u": "player1168",
+      "best": 795,
+      "coins": 14,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797216886474,
-      "updatedAt": 1797217013451,
+      "updatedAt": 1797217071432,
       "registeredAtDhaka": "14/12/2026 08:54:46"
     },
-    "7cf5036a17fa0bf4fb7532a8": {
-      "id": "7cf5036a17fa0bf4fb7532a8",
-      "n": "RISANUL HASAN",
-      "pn": 1207,
-      "u": "player1207",
+    "b9d00c65d319e3bda98a06f5": {
+      "id": "b9d00c65d319e3bda98a06f5",
+      "n": "আউঁ",
+      "pn": 1243,
+      "u": "player1243",
       "best": 0,
       "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797217564019,
-      "updatedAt": 1797217564019,
-      "registeredAtDhaka": "14/12/2026 09:06:04"
-    },
-    "a65531c3057ce69b6cefc478": {
-      "id": "a65531c3057ce69b6cefc478",
-      "n": "Fahad",
-      "pn": 1208,
-      "u": "player1208",
-      "best": 9629,
-      "coins": 60,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797217591066,
-      "updatedAt": 1797217829380,
-      "registeredAtDhaka": "14/12/2026 09:06:31"
-    },
-    "ea19cfd14e6c4abb856913f4": {
-      "id": "ea19cfd14e6c4abb856913f4",
-      "n": "Jeshan",
-      "pn": 1209,
-      "u": "player1209",
-      "best": 1650,
-      "coins": 29,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797218121097,
-      "updatedAt": 1797218228209,
-      "registeredAtDhaka": "14/12/2026 09:15:21"
+      "createdAt": 1797218379598,
+      "updatedAt": 1797218379598,
+      "registeredAtDhaka": "14/12/2026 09:19:39"
     }
   }
 }
