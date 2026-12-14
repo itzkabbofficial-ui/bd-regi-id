@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 18,
+  "totalRegistered": 19,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -273,6 +273,21 @@
       "createdAt": 1797223245776,
       "updatedAt": 1797223449365,
       "registeredAtDhaka": "14/12/2026 10:40:45"
+    },
+    "9b6d2ad87e1dbaa2004bdff2": {
+      "id": "9b6d2ad87e1dbaa2004bdff2",
+      "n": "Himel",
+      "pn": 1357,
+      "u": "player1357",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797225530312,
+      "updatedAt": 1797225530312,
+      "registeredAtDhaka": "14/12/2026 11:18:50"
     }
   }
 }
