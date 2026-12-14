@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 71,
+  "totalRegistered": 72,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -1068,6 +1068,21 @@
       "createdAt": 1797258412335,
       "updatedAt": 1797258412335,
       "registeredAtDhaka": "14/12/2026 20:26:52"
+    },
+    "0e7c39339da24baaa80251eb": {
+      "id": "0e7c39339da24baaa80251eb",
+      "n": "Orgho devnath",
+      "pn": 1966,
+      "u": "player1966",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797258802962,
+      "updatedAt": 1797258802962,
+      "registeredAtDhaka": "14/12/2026 20:33:22"
     }
   }
 }
