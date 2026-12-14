@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 70,
+  "totalRegistered": 69,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -789,14 +789,14 @@
       "n": "Nabila",
       "pn": 1777,
       "u": "player1777",
-      "best": 2365,
-      "coins": 58,
+      "best": 17256,
+      "coins": 111,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797249073456,
-      "updatedAt": 1797257944295,
+      "updatedAt": 1797257751742,
       "registeredAtDhaka": "14/12/2026 17:51:13"
     },
     "d4c7dddb8f3fb7e53c4f6974": {
@@ -907,8 +907,8 @@
     "f71def6fd459eab968e8f98c": {
       "id": "f71def6fd459eab968e8f98c",
       "n": "SHAKIB",
-      "pn": 1927,
-      "u": "player1927",
+      "pn": 1889,
+      "u": "player1889",
       "best": 2420,
       "coins": 53,
       "spent": 0,
@@ -922,8 +922,8 @@
     "7232107308e9fc14919c5787": {
       "id": "7232107308e9fc14919c5787",
       "n": "Yasin",
-      "pn": 1928,
-      "u": "player1928",
+      "pn": 1890,
+      "u": "player1890",
       "best": 770,
       "coins": 11,
       "spent": 0,
@@ -937,8 +937,8 @@
     "1cc0126e21bcacbc33c6eb1a": {
       "id": "1cc0126e21bcacbc33c6eb1a",
       "n": "Kashem",
-      "pn": 1929,
-      "u": "player1929",
+      "pn": 1891,
+      "u": "player1891",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -952,8 +952,8 @@
     "756449cea12fbe54a74b9e30": {
       "id": "756449cea12fbe54a74b9e30",
       "n": "TAWHID",
-      "pn": 1930,
-      "u": "player1930",
+      "pn": 1892,
+      "u": "player1892",
       "best": 220,
       "coins": 7,
       "spent": 0,
@@ -967,8 +967,8 @@
     "955214916672c5ac3033f20d": {
       "id": "955214916672c5ac3033f20d",
       "n": "Taiba",
-      "pn": 1931,
-      "u": "player1931",
+      "pn": 1893,
+      "u": "player1893",
       "best": 5315,
       "coins": 315,
       "spent": 0,
@@ -982,8 +982,8 @@
     "5283505e3e0efd0aaf303075": {
       "id": "5283505e3e0efd0aaf303075",
       "n": "MMmmmmmmmmmmmmmm",
-      "pn": 1932,
-      "u": "player1932",
+      "pn": 1894,
+      "u": "player1894",
       "best": 1345,
       "coins": 33,
       "spent": 0,
@@ -997,8 +997,8 @@
     "62744260c090c23afa3a40e7": {
       "id": "62744260c090c23afa3a40e7",
       "n": "আব্দুল রহমান",
-      "pn": 1933,
-      "u": "player1933",
+      "pn": 1895,
+      "u": "player1895",
       "best": 5825,
       "coins": 30,
       "spent": 0,
@@ -1009,50 +1009,35 @@
       "updatedAt": 1797256230605,
       "registeredAtDhaka": "14/12/2026 19:50:30"
     },
-    "7876e5bb31b2f8e166746262": {
-      "id": "7876e5bb31b2f8e166746262",
-      "n": "কাল্লু গুন্ডা",
-      "pn": 1934,
-      "u": "player1934",
-      "best": 2275,
-      "coins": 33,
+    "4c88183a915b7a760382ea59": {
+      "id": "4c88183a915b7a760382ea59",
+      "n": "Cironjit Paul",
+      "pn": 1896,
+      "u": "player1896",
+      "best": 170,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797256850137,
-      "updatedAt": 1797256969882,
-      "registeredAtDhaka": "14/12/2026 20:00:50"
+      "createdAt": 1797257160386,
+      "updatedAt": 1797257202272,
+      "registeredAtDhaka": "14/12/2026 20:06:00"
     },
     "767feb166d7dc47a99093ba8": {
       "id": "767feb166d7dc47a99093ba8",
       "n": "Nafis",
-      "pn": 1935,
-      "u": "player1935",
-      "best": 0,
-      "coins": 0,
+      "pn": 1897,
+      "u": "player1897",
+      "best": 385,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797256877209,
-      "updatedAt": 1797256877209,
-      "registeredAtDhaka": "14/12/2026 20:01:17"
-    },
-    "fa62fabff666b011eb6a44aa": {
-      "id": "fa62fabff666b011eb6a44aa",
-      "n": "মাসুদ",
-      "pn": 1936,
-      "u": "player1936",
-      "best": 650,
-      "coins": 10,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797256968816,
-      "updatedAt": 1797256968815,
-      "registeredAtDhaka": "14/12/2026 20:02:48"
+      "createdAt": 1797257290317,
+      "updatedAt": 1797257290317,
+      "registeredAtDhaka": "14/12/2026 20:08:10"
     }
   }
 }
