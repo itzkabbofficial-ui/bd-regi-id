@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 43,
+  "totalRegistered": 44,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -487,8 +487,8 @@
     "12c27241c99d78cfcc94f959": {
       "id": "12c27241c99d78cfcc94f959",
       "n": "Mohib",
-      "pn": 1737,
-      "u": "player1737",
+      "pn": 1699,
+      "u": "player1699",
       "best": 485,
       "coins": 28,
       "spent": 0,
@@ -502,8 +502,8 @@
     "2de53f787e7e5526866d5756": {
       "id": "2de53f787e7e5526866d5756",
       "n": "অর্কদেব ব",
-      "pn": 1738,
-      "u": "player1738",
+      "pn": 1700,
+      "u": "player1700",
       "best": 6340,
       "coins": 114,
       "spent": 0,
@@ -517,8 +517,8 @@
     "d922d1857384e8f6a3161650": {
       "id": "d922d1857384e8f6a3161650",
       "n": "Montasir",
-      "pn": 1739,
-      "u": "player1739",
+      "pn": 1701,
+      "u": "player1701",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -532,8 +532,8 @@
     "e2341d1c4cf5c4850a385eb3": {
       "id": "e2341d1c4cf5c4850a385eb3",
       "n": "Muhtashim Allam",
-      "pn": 1740,
-      "u": "player1740",
+      "pn": 1702,
+      "u": "player1702",
       "best": 1700,
       "coins": 22,
       "spent": 0,
@@ -547,8 +547,8 @@
     "3196f82314f0436c66b5120a": {
       "id": "3196f82314f0436c66b5120a",
       "n": "Hznax/l@mmn",
-      "pn": 1741,
-      "u": "player1741",
+      "pn": 1703,
+      "u": "player1703",
       "best": 990,
       "coins": 14,
       "spent": 0,
@@ -562,8 +562,8 @@
     "bb888cd4d7a2258cad3594ee": {
       "id": "bb888cd4d7a2258cad3594ee",
       "n": "রান্ন",
-      "pn": 1742,
-      "u": "player1742",
+      "pn": 1704,
+      "u": "player1704",
       "best": 4600,
       "coins": 78,
       "spent": 0,
@@ -577,8 +577,8 @@
     "ca48ed085daf9e52b4ecfad3": {
       "id": "ca48ed085daf9e52b4ecfad3",
       "n": "Erfan",
-      "pn": 1743,
-      "u": "player1743",
+      "pn": 1705,
+      "u": "player1705",
       "best": 105977,
       "coins": 203,
       "spent": 0,
@@ -592,8 +592,8 @@
     "d33ceb137155e3954390a34f": {
       "id": "d33ceb137155e3954390a34f",
       "n": "Shahem",
-      "pn": 1744,
-      "u": "player1744",
+      "pn": 1706,
+      "u": "player1706",
       "best": 140,
       "coins": 7,
       "spent": 0,
@@ -607,8 +607,8 @@
     "465be7af4aa325e3bd3864cb": {
       "id": "465be7af4aa325e3bd3864cb",
       "n": "Kuddus",
-      "pn": 1745,
-      "u": "player1745",
+      "pn": 1707,
+      "u": "player1707",
       "best": 3010,
       "coins": 16,
       "spent": 0,
@@ -622,8 +622,8 @@
     "abd3e95df69b45732cd464fd": {
       "id": "abd3e95df69b45732cd464fd",
       "n": "Alif king 👑",
-      "pn": 1746,
-      "u": "player1746",
+      "pn": 1708,
+      "u": "player1708",
       "best": 11043,
       "coins": 147,
       "spent": 0,
@@ -637,17 +637,32 @@
     "967a89d623cd36b843984556": {
       "id": "967a89d623cd36b843984556",
       "n": "arif",
-      "pn": 1747,
-      "u": "player1747",
+      "pn": 1709,
+      "u": "player1709",
       "best": 10228,
-      "coins": 36,
+      "coins": 81,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797242077213,
-      "updatedAt": 1797242237733,
+      "updatedAt": 1797242377458,
       "registeredAtDhaka": "14/12/2026 15:54:37"
+    },
+    "2991054c15d6e8a6b2e31072": {
+      "id": "2991054c15d6e8a6b2e31072",
+      "n": "Rakib",
+      "pn": 1710,
+      "u": "player1710",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797242627423,
+      "updatedAt": 1797242627423,
+      "registeredAtDhaka": "14/12/2026 16:03:47"
     }
   }
 }
