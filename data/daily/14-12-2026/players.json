@@ -1189,35 +1189,35 @@
       "updatedAt": 1797265838943,
       "registeredAtDhaka": "14/12/2026 22:30:38"
     },
-    "5393437af4995b21bf5b624b": {
-      "id": "5393437af4995b21bf5b624b",
-      "n": "Ariq",
-      "pn": 2012,
-      "u": "player2012",
-      "best": 295,
-      "coins": 27,
+    "38341302ea07c4666059c07f": {
+      "id": "38341302ea07c4666059c07f",
+      "n": "Abdullah al anas",
+      "pn": 2079,
+      "u": "player2079",
+      "best": 0,
+      "coins": 20,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797267057577,
-      "updatedAt": 1797267172095,
-      "registeredAtDhaka": "14/12/2026 22:50:57"
+      "createdAt": 1797266363659,
+      "updatedAt": 1797266444192,
+      "registeredAtDhaka": "14/12/2026 22:39:23"
     },
-    "03b6bf87423d7c115c2396dc": {
-      "id": "03b6bf87423d7c115c2396dc",
-      "n": "Jobair",
-      "pn": 2013,
-      "u": "player2013",
+    "cf9e35c9fff4d19d6a25c70c": {
+      "id": "cf9e35c9fff4d19d6a25c70c",
+      "n": "RIGBI",
+      "pn": 2080,
+      "u": "player2080",
       "best": 0,
       "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797267501662,
-      "updatedAt": 1797267501662,
-      "registeredAtDhaka": "14/12/2026 22:58:21"
+      "createdAt": 1797267529882,
+      "updatedAt": 1797267529882,
+      "registeredAtDhaka": "14/12/2026 22:58:49"
     }
   }
 }
