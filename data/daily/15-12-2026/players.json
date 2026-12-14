@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 1,
+  "totalRegistered": 2,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -18,6 +18,21 @@
       "createdAt": 1797271497089,
       "updatedAt": 1797271621080,
       "registeredAtDhaka": "15/12/2026 00:04:57"
+    },
+    "1cd4fd85c232773af0c37ec7": {
+      "id": "1cd4fd85c232773af0c37ec7",
+      "n": "Codumon",
+      "pn": 2202,
+      "u": "player2202",
+      "best": 200,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797272531132,
+      "updatedAt": 1797272588260,
+      "registeredAtDhaka": "15/12/2026 00:22:11"
     }
   }
 }
