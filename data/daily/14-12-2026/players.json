@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 10,
+  "totalRegistered": 11,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -112,8 +112,8 @@
     "894b0f783d40e9d65067e3e0": {
       "id": "894b0f783d40e9d65067e3e0",
       "n": "জয় বাংলা",
-      "pn": 1091,
-      "u": "player1091",
+      "pn": 1053,
+      "u": "player1053",
       "best": 11677,
       "coins": 66,
       "spent": 0,
@@ -127,8 +127,8 @@
     "aefc4ebef1d59e7c77df7ec6": {
       "id": "aefc4ebef1d59e7c77df7ec6",
       "n": "Alif",
-      "pn": 1092,
-      "u": "player1092",
+      "pn": 1054,
+      "u": "player1054",
       "best": 1255,
       "coins": 15,
       "spent": 0,
@@ -142,8 +142,8 @@
     "fd62196bc7ce7e907946f6b5": {
       "id": "fd62196bc7ce7e907946f6b5",
       "n": "MD Naim",
-      "pn": 1093,
-      "u": "player1093",
+      "pn": 1055,
+      "u": "player1055",
       "best": 465,
       "coins": 21,
       "spent": 0,
@@ -153,6 +153,21 @@
       "createdAt": 1797210296115,
       "updatedAt": 1797210352404,
       "registeredAtDhaka": "14/12/2026 07:04:56"
+    },
+    "6f21cc2c4379fcd2fa24f890": {
+      "id": "6f21cc2c4379fcd2fa24f890",
+      "n": "Rezaul Karim",
+      "pn": 1056,
+      "u": "player1056",
+      "best": 5013,
+      "coins": 39,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797214017861,
+      "updatedAt": 1797214017859,
+      "registeredAtDhaka": "14/12/2026 08:06:57"
     }
   }
 }
