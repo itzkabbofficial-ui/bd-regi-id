@@ -1209,14 +1209,14 @@
       "n": "RIGBI",
       "pn": 2080,
       "u": "player2080",
-      "best": 0,
-      "coins": 0,
+      "best": 170,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797267529882,
-      "updatedAt": 1797267529882,
+      "updatedAt": 1797267563167,
       "registeredAtDhaka": "14/12/2026 22:58:49"
     }
   }
