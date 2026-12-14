@@ -970,13 +970,13 @@
       "pn": 1789,
       "u": "player1789",
       "best": 0,
-      "coins": 0,
+      "coins": 20,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797252992404,
-      "updatedAt": 1797252992404,
+      "updatedAt": 1797253069105,
       "registeredAtDhaka": "14/12/2026 18:56:32"
     }
   }
