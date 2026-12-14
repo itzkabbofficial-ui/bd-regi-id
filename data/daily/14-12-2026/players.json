@@ -1060,13 +1060,13 @@
       "pn": 1965,
       "u": "player1965",
       "best": 1630,
-      "coins": 44,
+      "coins": 64,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797258412335,
-      "updatedAt": 1797259250263,
+      "updatedAt": 1797261309151,
       "registeredAtDhaka": "14/12/2026 20:26:52"
     },
     "0e7c39339da24baaa80251eb": {
@@ -1119,14 +1119,14 @@
       "n": "jjjjjjjjjjjjjjjj",
       "pn": 1969,
       "u": "player1969",
-      "best": 0,
-      "coins": 0,
+      "best": 1590,
+      "coins": 26,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797261110676,
-      "updatedAt": 1797261110676,
+      "updatedAt": 1797261196706,
       "registeredAtDhaka": "14/12/2026 21:11:50"
     }
   }
