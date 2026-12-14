@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 91,
+  "totalRegistered": 89,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -1282,8 +1282,8 @@
     "9affa753056a8da2d33a68e5": {
       "id": "9affa753056a8da2d33a68e5",
       "n": "মিশকাত",
-      "pn": 2193,
-      "u": "player2193",
+      "pn": 2231,
+      "u": "player2231",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -1297,8 +1297,8 @@
     "475af29e357298ec75386a64": {
       "id": "475af29e357298ec75386a64",
       "n": "x1 GAMER",
-      "pn": 2194,
-      "u": "player2194",
+      "pn": 2232,
+      "u": "player2232",
       "best": 3340,
       "coins": 46,
       "spent": 0,
@@ -1309,65 +1309,35 @@
       "updatedAt": 1797269464928,
       "registeredAtDhaka": "14/12/2026 23:28:06"
     },
-    "70e8c3f1b252ef62c3291caf": {
-      "id": "70e8c3f1b252ef62c3291caf",
-      "n": "penny",
-      "pn": 2195,
-      "u": "player2195",
-      "best": 2165,
-      "coins": 37,
+    "3d61529f419cd340f35a5e29": {
+      "id": "3d61529f419cd340f35a5e29",
+      "n": "Asad",
+      "pn": 2233,
+      "u": "player2233",
+      "best": 605,
+      "coins": 14,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797269813375,
-      "updatedAt": 1797270000264,
-      "registeredAtDhaka": "14/12/2026 23:36:53"
+      "createdAt": 1797269673548,
+      "updatedAt": 1797269764767,
+      "registeredAtDhaka": "14/12/2026 23:34:33"
     },
     "362711040dd1fc35eec764c9": {
       "id": "362711040dd1fc35eec764c9",
       "n": "MdSabbir Rahman",
-      "pn": 2196,
-      "u": "player2196",
-      "best": 3045,
-      "coins": 51,
+      "pn": 2234,
+      "u": "player2234",
+      "best": 160,
+      "coins": 34,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797269851018,
-      "updatedAt": 1797269936001,
-      "registeredAtDhaka": "14/12/2026 23:37:31"
-    },
-    "3d61529f419cd340f35a5e29": {
-      "id": "3d61529f419cd340f35a5e29",
-      "n": "Asad",
-      "pn": 2197,
-      "u": "player2197",
-      "best": 3273,
-      "coins": 29,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797269894430,
-      "updatedAt": 1797269979406,
-      "registeredAtDhaka": "14/12/2026 23:38:14"
-    },
-    "ae804dce0770bd17b27e4bb0": {
-      "id": "ae804dce0770bd17b27e4bb0",
-      "n": "In Strom",
-      "pn": 2198,
-      "u": "player2198",
-      "best": 740,
-      "coins": 7,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797269941400,
-      "updatedAt": 1797269970067,
-      "registeredAtDhaka": "14/12/2026 23:39:01"
+      "createdAt": 1797269709239,
+      "updatedAt": 1797270044699,
+      "registeredAtDhaka": "14/12/2026 23:35:09"
     }
   }
 }
