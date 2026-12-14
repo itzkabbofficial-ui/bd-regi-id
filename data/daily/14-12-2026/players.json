@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 60,
+  "totalRegistered": 61,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -445,13 +445,13 @@
       "pn": 1473,
       "u": "player1473",
       "best": 4441,
-      "coins": 110,
+      "coins": 64,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797231384751,
-      "updatedAt": 1797251713045,
+      "updatedAt": 1797232301804,
       "registeredAtDhaka": "14/12/2026 12:56:24"
     },
     "a750f8638ccca17af261ecac": {
@@ -903,6 +903,21 @@
       "createdAt": 1797250235669,
       "updatedAt": 1797250342554,
       "registeredAtDhaka": "14/12/2026 18:10:35"
+    },
+    "afef84cdccbaeefd8be3b357": {
+      "id": "afef84cdccbaeefd8be3b357",
+      "n": "Zishan",
+      "pn": 1785,
+      "u": "player1785",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797251766829,
+      "updatedAt": 1797251766829,
+      "registeredAtDhaka": "14/12/2026 18:36:06"
     }
   }
 }
