@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 47,
+  "totalRegistered": 48,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -708,6 +708,21 @@
       "createdAt": 1797244994695,
       "updatedAt": 1797244994695,
       "registeredAtDhaka": "14/12/2026 16:43:14"
+    },
+    "9f4240d1052b24bd397e5085": {
+      "id": "9f4240d1052b24bd397e5085",
+      "n": "Samantha Neha",
+      "pn": 1752,
+      "u": "player1752",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797245034320,
+      "updatedAt": 1797245034320,
+      "registeredAtDhaka": "14/12/2026 16:43:54"
     }
   }
 }
