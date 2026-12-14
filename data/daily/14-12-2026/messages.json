@@ -58,11 +58,18 @@
       "replyTo": null,
       "mentionUids": [],
       "mentionNames": [],
-      "rx": {},
+      "rx": {
+        "❤️": [
+          {
+            "uid": "9cea88c334d5ff5f7efb0d51",
+            "n": "nvv"
+          }
+        ]
+      },
       "ed": 0,
       "editedAt": 0,
       "deleted": 0,
-      "ver": 1797219794331
+      "ver": 1797222209237
     }
   ]
 }
