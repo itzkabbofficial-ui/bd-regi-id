@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 44,
+  "totalRegistered": 45,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -663,6 +663,21 @@
       "createdAt": 1797242627423,
       "updatedAt": 1797242627423,
       "registeredAtDhaka": "14/12/2026 16:03:47"
+    },
+    "01afe9ad020cff29ae01eb2e": {
+      "id": "01afe9ad020cff29ae01eb2e",
+      "n": "Akash game",
+      "pn": 1711,
+      "u": "player1711",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797242643296,
+      "updatedAt": 1797242643296,
+      "registeredAtDhaka": "14/12/2026 16:04:03"
     }
   }
 }
