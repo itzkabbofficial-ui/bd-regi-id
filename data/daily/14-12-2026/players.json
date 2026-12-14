@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 19,
+  "totalRegistered": 22,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -279,15 +279,60 @@
       "n": "Himel",
       "pn": 1357,
       "u": "player1357",
+      "best": 3435,
+      "coins": 39,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797225530312,
+      "updatedAt": 1797225660791,
+      "registeredAtDhaka": "14/12/2026 11:18:50"
+    },
+    "51ba5fbf68893010d685b579": {
+      "id": "51ba5fbf68893010d685b579",
+      "n": "কৌশিক রায়",
+      "pn": 1358,
+      "u": "player1358",
+      "best": 740,
+      "coins": 28,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797225713992,
+      "updatedAt": 1797225791837,
+      "registeredAtDhaka": "14/12/2026 11:21:53"
+    },
+    "400afd7cc47de191c838bd34": {
+      "id": "400afd7cc47de191c838bd34",
+      "n": "Nafis",
+      "pn": 1359,
+      "u": "player1359",
+      "best": 1615,
+      "coins": 70,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797226772912,
+      "updatedAt": 1797226930615,
+      "registeredAtDhaka": "14/12/2026 11:39:32"
+    },
+    "9813b5bfd93927e42922d8b5": {
+      "id": "9813b5bfd93927e42922d8b5",
+      "n": "মাইমুনা ইসলাম ছা",
+      "pn": 1360,
+      "u": "player1360",
       "best": 0,
       "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797225530312,
-      "updatedAt": 1797225530312,
-      "registeredAtDhaka": "14/12/2026 11:18:50"
+      "createdAt": 1797227849931,
+      "updatedAt": 1797227849931,
+      "registeredAtDhaka": "14/12/2026 11:57:29"
     }
   }
 }
