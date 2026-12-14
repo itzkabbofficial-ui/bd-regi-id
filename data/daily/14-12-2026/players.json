@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 9,
+  "totalRegistered": 10,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -138,6 +138,21 @@
       "createdAt": 1797209991603,
       "updatedAt": 1797210099613,
       "registeredAtDhaka": "14/12/2026 06:59:51"
+    },
+    "fd62196bc7ce7e907946f6b5": {
+      "id": "fd62196bc7ce7e907946f6b5",
+      "n": "MD Naim",
+      "pn": 979,
+      "u": "player979",
+      "best": 285,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797210296115,
+      "updatedAt": 1797210296114,
+      "registeredAtDhaka": "14/12/2026 07:04:56"
     }
   }
 }
