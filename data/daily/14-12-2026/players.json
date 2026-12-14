@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 33,
+  "totalRegistered": 34,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -498,6 +498,21 @@
       "createdAt": 1797233575178,
       "updatedAt": 1797233575178,
       "registeredAtDhaka": "14/12/2026 13:32:55"
+    },
+    "7d335500062f3f459bf9d472": {
+      "id": "7d335500062f3f459bf9d472",
+      "n": "Ashraful",
+      "pn": 1586,
+      "u": "player1586",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797233740086,
+      "updatedAt": 1797233740086,
+      "registeredAtDhaka": "14/12/2026 13:35:40"
     }
   }
 }
