@@ -310,13 +310,13 @@
       "pn": 21,
       "u": "player21",
       "best": 49905,
-      "coins": 436,
+      "coins": 405,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797098093728,
-      "updatedAt": 1797218074422,
+      "updatedAt": 1797218413380,
       "registeredAtDhaka": "12/12/2026 23:54:53"
     },
     "aa11aad8b1ed1201298566fd": {
@@ -337,8 +337,8 @@
     "11223344556677889900aabb": {
       "id": "11223344556677889900aabb",
       "n": "TestDailyUser",
-      "pn": 306,
-      "u": "player306",
+      "pn": 307,
+      "u": "player307",
       "best": 0,
       "coins": 0,
       "spent": 0,
