@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 12,
+  "totalRegistered": 13,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -175,14 +175,29 @@
       "pn": 1167,
       "u": "player1167",
       "best": 4885,
-      "coins": 53,
+      "coins": 62,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797216142877,
-      "updatedAt": 1797216207561,
+      "updatedAt": 1797216264274,
       "registeredAtDhaka": "14/12/2026 08:42:22"
+    },
+    "18497e2ae8bedc3516d535ec": {
+      "id": "18497e2ae8bedc3516d535ec",
+      "n": "JAHIR ALL NOOR",
+      "pn": 1168,
+      "u": "player1168",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797216886474,
+      "updatedAt": 1797216886474,
+      "registeredAtDhaka": "14/12/2026 08:54:46"
     }
   }
 }
