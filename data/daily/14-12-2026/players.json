@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 54,
+  "totalRegistered": 53,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -565,13 +565,13 @@
       "pn": 1704,
       "u": "player1704",
       "best": 4600,
-      "coins": 98,
+      "coins": 78,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797238642974,
-      "updatedAt": 1797248331804,
+      "updatedAt": 1797238771900,
       "registeredAtDhaka": "14/12/2026 14:57:22"
     },
     "ca48ed085daf9e52b4ecfad3": {
@@ -754,65 +754,50 @@
       "updatedAt": 1797246988101,
       "registeredAtDhaka": "14/12/2026 17:13:44"
     },
-    "36d41bbf76ead3e3f2b47c0f": {
-      "id": "36d41bbf76ead3e3f2b47c0f",
-      "n": "মিঠুন",
-      "pn": 1813,
-      "u": "player1813",
-      "best": 2135,
-      "coins": 25,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797248288741,
-      "updatedAt": 1797248347092,
-      "registeredAtDhaka": "14/12/2026 17:38:08"
-    },
     "62ebae8d4b1309f3f3141760": {
       "id": "62ebae8d4b1309f3f3141760",
       "n": "Df",
-      "pn": 1814,
-      "u": "player1814",
-      "best": 2850,
-      "coins": 55,
+      "pn": 1775,
+      "u": "player1775",
+      "best": 14490,
+      "coins": 87,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797248440161,
-      "updatedAt": 1797248610381,
-      "registeredAtDhaka": "14/12/2026 17:40:40"
+      "createdAt": 1797248769682,
+      "updatedAt": 1797248952790,
+      "registeredAtDhaka": "14/12/2026 17:46:09"
     },
-    "02d7aecd5f10a9b58bb91bc3": {
-      "id": "02d7aecd5f10a9b58bb91bc3",
-      "n": "SAJID",
-      "pn": 1815,
-      "u": "player1815",
-      "best": 5310,
-      "coins": 37,
+    "36d41bbf76ead3e3f2b47c0f": {
+      "id": "36d41bbf76ead3e3f2b47c0f",
+      "n": "মিঠুন",
+      "pn": 1776,
+      "u": "player1776",
+      "best": 4780,
+      "coins": 28,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797248486760,
-      "updatedAt": 1797248630185,
-      "registeredAtDhaka": "14/12/2026 17:41:26"
+      "createdAt": 1797248782846,
+      "updatedAt": 1797248782845,
+      "registeredAtDhaka": "14/12/2026 17:46:22"
     },
-    "55752cd55281822bd6828bbb": {
-      "id": "55752cd55281822bd6828bbb",
-      "n": "kuki",
-      "pn": 1816,
-      "u": "player1816",
+    "5b6aee88c9720585b27c29bf": {
+      "id": "5b6aee88c9720585b27c29bf",
+      "n": "Nabila",
+      "pn": 1777,
+      "u": "player1777",
       "best": 0,
       "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797249013304,
-      "updatedAt": 1797249013304,
-      "registeredAtDhaka": "14/12/2026 17:50:13"
+      "createdAt": 1797249073456,
+      "updatedAt": 1797249073456,
+      "registeredAtDhaka": "14/12/2026 17:51:13"
     }
   }
 }
