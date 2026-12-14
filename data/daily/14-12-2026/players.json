@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 32,
+  "totalRegistered": 29,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -409,80 +409,35 @@
       "updatedAt": 1797229780059,
       "registeredAtDhaka": "14/12/2026 12:29:40"
     },
-    "fca0de1f180a9c1af5b05271": {
-      "id": "fca0de1f180a9c1af5b05271",
-      "n": "Safwan",
-      "pn": 1366,
-      "u": "player1366",
-      "best": 0,
-      "coins": 0,
+    "b5dc6a76d4bac399765ea82a": {
+      "id": "b5dc6a76d4bac399765ea82a",
+      "n": "Hrntr",
+      "pn": 1471,
+      "u": "player1471",
+      "best": 2745,
+      "coins": 11,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797230733726,
-      "updatedAt": 1797230733726,
-      "registeredAtDhaka": "14/12/2026 12:45:33"
-    },
-    "b6c6a86a3bf25a4a9c5ad644": {
-      "id": "b6c6a86a3bf25a4a9c5ad644",
-      "n": "GOWA MARMO",
-      "pn": 1367,
-      "u": "player1367",
-      "best": 13601,
-      "coins": 53,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797230744474,
-      "updatedAt": 1797230744473,
-      "registeredAtDhaka": "14/12/2026 12:45:44"
-    },
-    "612fb961ecd7b5ba5194b207": {
-      "id": "612fb961ecd7b5ba5194b207",
-      "n": "Hero Alom",
-      "pn": 1509,
-      "u": "player1509",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797230923833,
-      "updatedAt": 1797230923833,
-      "registeredAtDhaka": "14/12/2026 12:48:43"
+      "createdAt": 1797230872220,
+      "updatedAt": 1797230872219,
+      "registeredAtDhaka": "14/12/2026 12:47:52"
     },
     "0ba8e104f71b06a7b48cf579": {
       "id": "0ba8e104f71b06a7b48cf579",
       "n": "FARHAN",
-      "pn": 1510,
-      "u": "player1510",
-      "best": 720,
-      "coins": 15,
+      "pn": 1472,
+      "u": "player1472",
+      "best": 5263,
+      "coins": 73,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797231130573,
-      "updatedAt": 1797231130572,
-      "registeredAtDhaka": "14/12/2026 12:52:10"
-    },
-    "2f15c191c6c992d80fe14c8e": {
-      "id": "2f15c191c6c992d80fe14c8e",
-      "n": "Rafi",
-      "pn": 1511,
-      "u": "player1511",
-      "best": 560,
-      "coins": 7,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797231310897,
-      "updatedAt": 1797231335664,
-      "registeredAtDhaka": "14/12/2026 12:55:10"
+      "createdAt": 1797230880565,
+      "updatedAt": 1797231347304,
+      "registeredAtDhaka": "14/12/2026 12:48:00"
     }
   }
 }
