@@ -1270,13 +1270,13 @@
       "pn": 2084,
       "u": "player2084",
       "best": 0,
-      "coins": 0,
+      "coins": 20,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797268758029,
-      "updatedAt": 1797268758029,
+      "updatedAt": 1797268868927,
       "registeredAtDhaka": "14/12/2026 23:19:18"
     }
   }
