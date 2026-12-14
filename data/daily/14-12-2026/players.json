@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 11,
+  "totalRegistered": 12,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -168,6 +168,21 @@
       "createdAt": 1797214017861,
       "updatedAt": 1797214017859,
       "registeredAtDhaka": "14/12/2026 08:06:57"
+    },
+    "63c578603244a5b2f1c7b0dd": {
+      "id": "63c578603244a5b2f1c7b0dd",
+      "n": "জিহাদ",
+      "pn": 1167,
+      "u": "player1167",
+      "best": 4885,
+      "coins": 23,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797216142877,
+      "updatedAt": 1797216142876,
+      "registeredAtDhaka": "14/12/2026 08:42:22"
     }
   }
 }
