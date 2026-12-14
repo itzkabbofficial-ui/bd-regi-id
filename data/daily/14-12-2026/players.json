@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 86,
+  "totalRegistered": 87,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -1284,15 +1284,30 @@
       "n": "তাসমিয়া",
       "pn": 2123,
       "u": "player2123",
-      "best": 435,
-      "coins": 20,
+      "best": 2360,
+      "coins": 55,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797270909072,
-      "updatedAt": 1797270909071,
+      "updatedAt": 1797271043271,
       "registeredAtDhaka": "14/12/2026 23:55:09"
+    },
+    "68c74fdd3153b10a7209e771": {
+      "id": "68c74fdd3153b10a7209e771",
+      "n": "Tahmid Abrar",
+      "pn": 2124,
+      "u": "player2124",
+      "best": 2430,
+      "coins": 14,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797270971300,
+      "updatedAt": 1797270971299,
+      "registeredAtDhaka": "14/12/2026 23:56:11"
     }
   }
 }
