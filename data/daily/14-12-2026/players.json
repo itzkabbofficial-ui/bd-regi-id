@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 32,
+  "totalRegistered": 33,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -483,6 +483,21 @@
       "createdAt": 1797233475741,
       "updatedAt": 1797233475741,
       "registeredAtDhaka": "14/12/2026 13:31:15"
+    },
+    "12c27241c99d78cfcc94f959": {
+      "id": "12c27241c99d78cfcc94f959",
+      "n": "Mohib",
+      "pn": 1623,
+      "u": "player1623",
+      "best": 245,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797236222663,
+      "updatedAt": 1797236222661,
+      "registeredAtDhaka": "14/12/2026 14:17:02"
     }
   }
 }
