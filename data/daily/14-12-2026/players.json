@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 28,
+  "totalRegistered": 29,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -423,6 +423,21 @@
       "createdAt": 1797230733726,
       "updatedAt": 1797230733726,
       "registeredAtDhaka": "14/12/2026 12:45:33"
+    },
+    "b6c6a86a3bf25a4a9c5ad644": {
+      "id": "b6c6a86a3bf25a4a9c5ad644",
+      "n": "GOWA MARMO",
+      "pn": 1367,
+      "u": "player1367",
+      "best": 13601,
+      "coins": 53,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797230744474,
+      "updatedAt": 1797230744473,
+      "registeredAtDhaka": "14/12/2026 12:45:44"
     }
   }
 }
