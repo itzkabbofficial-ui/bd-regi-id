@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 69,
+  "totalRegistered": 70,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -1038,6 +1038,21 @@
       "createdAt": 1797257290317,
       "updatedAt": 1797257290317,
       "registeredAtDhaka": "14/12/2026 20:08:10"
+    },
+    "1d778d818514696e5e0ae3f8": {
+      "id": "1d778d818514696e5e0ae3f8",
+      "n": "Murtaza Jahangir",
+      "pn": 1898,
+      "u": "player1898",
+      "best": 2260,
+      "coins": 21,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797258077837,
+      "updatedAt": 1797258077837,
+      "registeredAtDhaka": "14/12/2026 20:21:17"
     }
   }
 }
