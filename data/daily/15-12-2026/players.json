@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 3,
+  "totalRegistered": 2,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -33,21 +33,6 @@
       "createdAt": 1797272531132,
       "updatedAt": 1797272588260,
       "registeredAtDhaka": "15/12/2026 00:22:11"
-    },
-    "a55efa70bb28872d9036fa56": {
-      "id": "a55efa70bb28872d9036fa56",
-      "n": "Cool Head",
-      "pn": 2345,
-      "u": "player2345",
-      "best": 380,
-      "coins": 7,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797274253649,
-      "updatedAt": 1797274293139,
-      "registeredAtDhaka": "15/12/2026 00:50:53"
     }
   }
 }
