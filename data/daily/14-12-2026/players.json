@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 25,
+  "totalRegistered": 26,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -378,6 +378,21 @@
       "createdAt": 1797228584794,
       "updatedAt": 1797228584793,
       "registeredAtDhaka": "14/12/2026 12:09:44"
+    },
+    "0ac9572aea0cd12b018097f7": {
+      "id": "0ac9572aea0cd12b018097f7",
+      "n": "Lionel Messi",
+      "pn": 1364,
+      "u": "player1364",
+      "best": 33992,
+      "coins": 69,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797229049607,
+      "updatedAt": 1797229049607,
+      "registeredAtDhaka": "14/12/2026 12:17:29"
     }
   }
 }
