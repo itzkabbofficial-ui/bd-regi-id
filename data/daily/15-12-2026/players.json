@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 5,
+  "totalRegistered": 6,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -78,6 +78,21 @@
       "createdAt": 1797286516370,
       "updatedAt": 1797286672342,
       "registeredAtDhaka": "15/12/2026 04:15:16"
+    },
+    "ced8315b7204e872dc550e53": {
+      "id": "ced8315b7204e872dc550e53",
+      "n": "Sha Poran",
+      "pn": 2840,
+      "u": "player2840",
+      "best": 620,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797290080115,
+      "updatedAt": 1797290080114,
+      "registeredAtDhaka": "15/12/2026 05:14:40"
     }
   }
 }
