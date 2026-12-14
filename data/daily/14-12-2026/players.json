@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 26,
+  "totalRegistered": 27,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -393,6 +393,21 @@
       "createdAt": 1797229049607,
       "updatedAt": 1797229049607,
       "registeredAtDhaka": "14/12/2026 12:17:29"
+    },
+    "6dfc61d2656c0c811c5707f3": {
+      "id": "6dfc61d2656c0c811c5707f3",
+      "n": "Tonmoy",
+      "pn": 1441,
+      "u": "player1441",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797229541044,
+      "updatedAt": 1797229541044,
+      "registeredAtDhaka": "14/12/2026 12:25:41"
     }
   }
 }
