@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 53,
+  "totalRegistered": 54,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -790,14 +790,29 @@
       "pn": 1757,
       "u": "player1757",
       "best": 7060,
-      "coins": 25,
+      "coins": 39,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797245951690,
-      "updatedAt": 1797245951690,
+      "updatedAt": 1797246005413,
       "registeredAtDhaka": "14/12/2026 16:59:11"
+    },
+    "de380d55136b5a547c7991af": {
+      "id": "de380d55136b5a547c7991af",
+      "n": "Sheshan Mojumder",
+      "pn": 1758,
+      "u": "player1758",
+      "best": 3935,
+      "coins": 46,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797246021409,
+      "updatedAt": 1797246021409,
+      "registeredAtDhaka": "14/12/2026 17:00:21"
     }
   }
 }
