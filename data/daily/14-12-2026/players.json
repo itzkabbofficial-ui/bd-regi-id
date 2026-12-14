@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 75,
+  "totalRegistered": 76,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -1057,8 +1057,8 @@
     "4334090e5da2f1ba964c5a29": {
       "id": "4334090e5da2f1ba964c5a29",
       "n": "faaaaah",
-      "pn": 2041,
-      "u": "player2041",
+      "pn": 1965,
+      "u": "player1965",
       "best": 35747,
       "coins": 110,
       "spent": 0,
@@ -1072,8 +1072,8 @@
     "0e7c39339da24baaa80251eb": {
       "id": "0e7c39339da24baaa80251eb",
       "n": "Orgho devnath",
-      "pn": 2042,
-      "u": "player2042",
+      "pn": 1966,
+      "u": "player1966",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -1087,8 +1087,8 @@
     "662b860567d4a488f83c3cd3": {
       "id": "662b860567d4a488f83c3cd3",
       "n": "abdullah",
-      "pn": 2043,
-      "u": "player2043",
+      "pn": 1967,
+      "u": "player1967",
       "best": 330,
       "coins": 7,
       "spent": 0,
@@ -1102,8 +1102,8 @@
     "da3a416a112666e077ab4673": {
       "id": "da3a416a112666e077ab4673",
       "n": "Tesla fucker",
-      "pn": 2044,
-      "u": "player2044",
+      "pn": 1968,
+      "u": "player1968",
       "best": 13081,
       "coins": 243,
       "spent": 0,
@@ -1117,8 +1117,8 @@
     "fc74c5fbdfa3f883befad5b4": {
       "id": "fc74c5fbdfa3f883befad5b4",
       "n": "jjjjjjjjjjjjjjjj",
-      "pn": 2045,
-      "u": "player2045",
+      "pn": 1969,
+      "u": "player1969",
       "best": 1590,
       "coins": 26,
       "spent": 0,
@@ -1128,6 +1128,21 @@
       "createdAt": 1797261110676,
       "updatedAt": 1797261196706,
       "registeredAtDhaka": "14/12/2026 21:11:50"
+    },
+    "73073b04588a96a70498e9cf": {
+      "id": "73073b04588a96a70498e9cf",
+      "n": "Samiul Rahman",
+      "pn": 1970,
+      "u": "player1970",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797262352493,
+      "updatedAt": 1797262352493,
+      "registeredAtDhaka": "14/12/2026 21:32:32"
     }
   }
 }
