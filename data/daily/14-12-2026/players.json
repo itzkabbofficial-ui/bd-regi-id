@@ -445,13 +445,13 @@
       "pn": 1473,
       "u": "player1473",
       "best": 4441,
-      "coins": 84,
+      "coins": 110,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797231384751,
-      "updatedAt": 1797251767828,
+      "updatedAt": 1797251713045,
       "registeredAtDhaka": "14/12/2026 12:56:24"
     },
     "a750f8638ccca17af261ecac": {
@@ -904,20 +904,20 @@
       "updatedAt": 1797250342554,
       "registeredAtDhaka": "14/12/2026 18:10:35"
     },
-    "afef84cdccbaeefd8be3b357": {
-      "id": "afef84cdccbaeefd8be3b357",
-      "n": "Zishan",
-      "pn": 1785,
-      "u": "player1785",
+    "f71def6fd459eab968e8f98c": {
+      "id": "f71def6fd459eab968e8f98c",
+      "n": "SHAKIB",
+      "pn": 1851,
+      "u": "player1851",
       "best": 0,
       "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797251766829,
-      "updatedAt": 1797251766829,
-      "registeredAtDhaka": "14/12/2026 18:36:06"
+      "createdAt": 1797251825455,
+      "updatedAt": 1797251825455,
+      "registeredAtDhaka": "14/12/2026 18:37:05"
     }
   }
 }
