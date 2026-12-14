@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 19,
+  "totalRegistered": 20,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -279,15 +279,30 @@
       "n": "Shahem",
       "pn": 1324,
       "u": "player1324",
-      "best": 0,
-      "coins": 0,
+      "best": 1345,
+      "coins": 18,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797227879827,
-      "updatedAt": 1797227879827,
+      "updatedAt": 1797227937927,
       "registeredAtDhaka": "14/12/2026 11:57:59"
+    },
+    "9813b5bfd93927e42922d8b5": {
+      "id": "9813b5bfd93927e42922d8b5",
+      "n": "মাইমুনা ইসলাম ছা",
+      "pn": 1325,
+      "u": "player1325",
+      "best": 150,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797227968828,
+      "updatedAt": 1797227968828,
+      "registeredAtDhaka": "14/12/2026 11:59:28"
     }
   }
 }
