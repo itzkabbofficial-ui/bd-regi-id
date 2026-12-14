@@ -181,7 +181,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797093407690,
-      "updatedAt": 1797242386825,
+      "updatedAt": 1797093589696,
       "registeredAtDhaka": "12/12/2026 22:36:47"
     },
     "4fd1bac2b408198e7956f306": {
@@ -337,8 +337,8 @@
     "11223344556677889900aabb": {
       "id": "11223344556677889900aabb",
       "n": "TestDailyUser",
-      "pn": 320,
-      "u": "player320",
+      "pn": 321,
+      "u": "player321",
       "best": 0,
       "coins": 0,
       "spent": 0,
