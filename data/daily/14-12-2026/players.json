@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 84,
+  "totalRegistered": 87,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -1192,8 +1192,8 @@
     "38341302ea07c4666059c07f": {
       "id": "38341302ea07c4666059c07f",
       "n": "Abdullah al anas",
-      "pn": 2117,
-      "u": "player2117",
+      "pn": 2079,
+      "u": "player2079",
       "best": 0,
       "coins": 20,
       "spent": 0,
@@ -1207,8 +1207,8 @@
     "cf9e35c9fff4d19d6a25c70c": {
       "id": "cf9e35c9fff4d19d6a25c70c",
       "n": "RIGBI",
-      "pn": 2118,
-      "u": "player2118",
+      "pn": 2080,
+      "u": "player2080",
       "best": 3720,
       "coins": 57,
       "spent": 0,
@@ -1222,8 +1222,8 @@
     "0b6aaabafb36f509fadd48d5": {
       "id": "0b6aaabafb36f509fadd48d5",
       "n": "Bkhkb",
-      "pn": 2119,
-      "u": "player2119",
+      "pn": 2081,
+      "u": "player2081",
       "best": 455,
       "coins": 7,
       "spent": 0,
@@ -1237,8 +1237,8 @@
     "03b6bf87423d7c115c2396dc": {
       "id": "03b6bf87423d7c115c2396dc",
       "n": "Jobair",
-      "pn": 2120,
-      "u": "player2120",
+      "pn": 2082,
+      "u": "player2082",
       "best": 8833,
       "coins": 66,
       "spent": 0,
@@ -1249,20 +1249,65 @@
       "updatedAt": 1797267844603,
       "registeredAtDhaka": "14/12/2026 23:03:37"
     },
-    "475af29e357298ec75386a64": {
-      "id": "475af29e357298ec75386a64",
-      "n": "x1 GAMER",
-      "pn": 2121,
-      "u": "player2121",
+    "3aad063dd62de42fa926ff4b": {
+      "id": "3aad063dd62de42fa926ff4b",
+      "n": "MAHI",
+      "pn": 2083,
+      "u": "player2083",
+      "best": 2670,
+      "coins": 36,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797268719731,
+      "updatedAt": 1797268948462,
+      "registeredAtDhaka": "14/12/2026 23:18:39"
+    },
+    "7b845c398e0c8734f3b45f5b": {
+      "id": "7b845c398e0c8734f3b45f5b",
+      "n": "Sohel",
+      "pn": 2084,
+      "u": "player2084",
+      "best": 2280,
+      "coins": 51,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797268758029,
+      "updatedAt": 1797268893786,
+      "registeredAtDhaka": "14/12/2026 23:19:18"
+    },
+    "9affa753056a8da2d33a68e5": {
+      "id": "9affa753056a8da2d33a68e5",
+      "n": "মিশকাত",
+      "pn": 2193,
+      "u": "player2193",
       "best": 0,
       "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797269171182,
-      "updatedAt": 1797269171182,
-      "registeredAtDhaka": "14/12/2026 23:26:11"
+      "createdAt": 1797269120972,
+      "updatedAt": 1797269120972,
+      "registeredAtDhaka": "14/12/2026 23:25:20"
+    },
+    "475af29e357298ec75386a64": {
+      "id": "475af29e357298ec75386a64",
+      "n": "x1 GAMER",
+      "pn": 2194,
+      "u": "player2194",
+      "best": 615,
+      "coins": 16,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797269286604,
+      "updatedAt": 1797269286603,
+      "registeredAtDhaka": "14/12/2026 23:28:06"
     }
   }
 }
