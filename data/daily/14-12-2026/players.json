@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 56,
+  "totalRegistered": 57,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -843,6 +843,21 @@
       "createdAt": 1797249679862,
       "updatedAt": 1797249679862,
       "registeredAtDhaka": "14/12/2026 18:01:19"
+    },
+    "8f369855862fa2e1000a4ea2": {
+      "id": "8f369855862fa2e1000a4ea2",
+      "n": "খালি মারমু",
+      "pn": 1781,
+      "u": "player1781",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797249704721,
+      "updatedAt": 1797249704721,
+      "registeredAtDhaka": "14/12/2026 18:01:44"
     }
   }
 }
