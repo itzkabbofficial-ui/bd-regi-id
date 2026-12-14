@@ -29,6 +29,24 @@
       "sp": 0
     },
     {
+      "n": "Samantha Neha",
+      "s": 21872,
+      "p": 19,
+      "a": "Chawkbazar",
+      "id": "b8c3a668bd",
+      "pn": 1713,
+      "sp": 0
+    },
+    {
+      "n": "sk shaon",
+      "s": 11565,
+      "p": 57,
+      "a": "Gulshan 2",
+      "id": "da8b744a75",
+      "pn": 26,
+      "sp": 0
+    },
+    {
       "n": "আউঁ",
       "s": 11382,
       "p": 44,
@@ -65,15 +83,6 @@
       "sp": 0
     },
     {
-      "n": "Samantha Neha",
-      "s": 10816,
-      "p": 23,
-      "a": "Marine Drive",
-      "id": "b8c3a668bd",
-      "pn": 1752,
-      "sp": 0
-    },
-    {
       "n": "Tasin",
       "s": 10598,
       "p": 48,
@@ -98,24 +107,6 @@
       "a": "Nilkhet",
       "id": "9fcf4f5699",
       "pn": 366,
-      "sp": 0
-    },
-    {
-      "n": "Tahmid Abrar",
-      "s": 7707,
-      "p": 24,
-      "a": "Gulistan",
-      "id": "552a06e79f",
-      "pn": 1756,
-      "sp": 0
-    },
-    {
-      "n": "Murtaza Jahangir",
-      "s": 7060,
-      "p": 25,
-      "a": "Haji Biriyani St",
-      "id": "01dc86f3df",
-      "pn": 1757,
       "sp": 0
     },
     {
@@ -191,15 +182,6 @@
       "sp": 0
     },
     {
-      "n": "Abir Islam",
-      "s": 4810,
-      "p": 40,
-      "a": "Katabon",
-      "id": "03f2aeefde",
-      "pn": 1754,
-      "sp": 0
-    },
-    {
       "n": "রান্ন",
       "s": 4600,
       "p": 35,
@@ -227,30 +209,12 @@
       "sp": 0
     },
     {
-      "n": "Sheshan Mojumder",
-      "s": 3935,
-      "p": 46,
-      "a": "Uttara Center",
-      "id": "56cea62cd0",
-      "pn": 1758,
-      "sp": 0
-    },
-    {
       "n": "johaer",
       "s": 3858,
       "p": 42,
       "a": "Katabon",
       "id": "a3c8a46b77",
       "pn": 1285,
-      "sp": 0
-    },
-    {
-      "n": "SOWROV",
-      "s": 3795,
-      "p": 32,
-      "a": "Jajira End",
-      "id": "acd00722a0",
-      "pn": 1753,
       "sp": 0
     },
     {
@@ -317,6 +281,15 @@
       "sp": 0
     },
     {
+      "n": "Adnan",
+      "s": 2575,
+      "p": 29,
+      "a": "Katabon",
+      "id": "f8205d42ed",
+      "pn": 1715,
+      "sp": 0
+    },
+    {
       "n": "Ghcjfcc",
       "s": 2520,
       "p": 24,
@@ -359,15 +332,6 @@
       "a": "Shahbag",
       "id": "7340ad3850",
       "pn": 1244,
-      "sp": 0
-    },
-    {
-      "n": "Alif",
-      "s": 1715,
-      "p": 21,
-      "a": "Shahbag",
-      "id": "9be4f232cb",
-      "pn": 1755,
       "sp": 0
     },
     {
@@ -431,6 +395,15 @@
       "a": "Shahbag",
       "id": "cee4df9ad9",
       "pn": 365,
+      "sp": 0
+    },
+    {
+      "n": "Alif",
+      "s": 875,
+      "p": 7,
+      "a": "Shahbag",
+      "id": "9be4f232cb",
+      "pn": 1714,
       "sp": 0
     },
     {
@@ -571,21 +544,21 @@
       "sp": 0
     },
     {
+      "n": "Samantha Neha",
+      "s": 21872,
+      "p": 19,
+      "a": "Chawkbazar",
+      "id": "b8c3a668bd",
+      "pn": 1713,
+      "sp": 0
+    },
+    {
       "n": "Adnan...vai",
       "s": 21325,
       "p": 66,
       "a": "Uttara North",
       "id": "d7fde5d556",
       "pn": 46,
-      "sp": 0
-    },
-    {
-      "n": "sk shaon",
-      "s": 21023,
-      "p": 76,
-      "a": "Gulshan 1",
-      "id": "da8b744a75",
-      "pn": 26,
       "sp": 0
     }
   ]
