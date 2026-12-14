@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 79,
+  "totalRegistered": 80,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -1188,6 +1188,21 @@
       "createdAt": 1797265838944,
       "updatedAt": 1797265838943,
       "registeredAtDhaka": "14/12/2026 22:30:38"
+    },
+    "38341302ea07c4666059c07f": {
+      "id": "38341302ea07c4666059c07f",
+      "n": "Abdullah al anas",
+      "pn": 2079,
+      "u": "player2079",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797266363659,
+      "updatedAt": 1797266363659,
+      "registeredAtDhaka": "14/12/2026 22:39:23"
     }
   }
 }
