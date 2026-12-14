@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 90,
+  "totalRegistered": 91,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -1353,6 +1353,21 @@
       "createdAt": 1797269894430,
       "updatedAt": 1797269894430,
       "registeredAtDhaka": "14/12/2026 23:38:14"
+    },
+    "ae804dce0770bd17b27e4bb0": {
+      "id": "ae804dce0770bd17b27e4bb0",
+      "n": "In Strom",
+      "pn": 2198,
+      "u": "player2198",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797269941400,
+      "updatedAt": 1797269941400,
+      "registeredAtDhaka": "14/12/2026 23:39:01"
     }
   }
 }
