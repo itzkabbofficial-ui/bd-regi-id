@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 55,
+  "totalRegistered": 56,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -828,6 +828,21 @@
       "createdAt": 1797249658010,
       "updatedAt": 1797249658009,
       "registeredAtDhaka": "14/12/2026 18:00:58"
+    },
+    "ba7d2c9114f0c06f2fceeaa1": {
+      "id": "ba7d2c9114f0c06f2fceeaa1",
+      "n": "মাহিম বিশ্বাস",
+      "pn": 1780,
+      "u": "player1780",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797249679862,
+      "updatedAt": 1797249679862,
+      "registeredAtDhaka": "14/12/2026 18:01:19"
     }
   }
 }
