@@ -191,11 +191,18 @@
       "replyTo": null,
       "mentionUids": [],
       "mentionNames": [],
-      "rx": {},
+      "rx": {
+        "❤️": [
+          {
+            "uid": "18497e2ae8bedc3516d535ec",
+            "n": "JAHIR ALL NOOR"
+          }
+        ]
+      },
       "ed": 0,
       "editedAt": 0,
       "deleted": 0,
-      "ver": 1797232575823
+      "ver": 1797234482399
     }
   ]
 }
