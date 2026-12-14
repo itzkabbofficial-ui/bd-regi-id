@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 54,
+  "totalRegistered": 55,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -813,6 +813,21 @@
       "createdAt": 1797249516862,
       "updatedAt": 1797249516862,
       "registeredAtDhaka": "14/12/2026 17:58:36"
+    },
+    "83afc4305f71add6288ea59f": {
+      "id": "83afc4305f71add6288ea59f",
+      "n": "বাংলার টেসলা🫦",
+      "pn": 1779,
+      "u": "player1779",
+      "best": 8415,
+      "coins": 30,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797249658010,
+      "updatedAt": 1797249658009,
+      "registeredAtDhaka": "14/12/2026 18:00:58"
     }
   }
 }
