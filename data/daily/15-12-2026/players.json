@@ -1,0 +1,23 @@
+{
+  "date": "15/12/2026",
+  "dateKey": "15-12-2026",
+  "timezone": "Asia/Dhaka (UTC+6)",
+  "totalRegistered": 1,
+  "players": {
+    "5831a0531323cb888dc5007a": {
+      "id": "5831a0531323cb888dc5007a",
+      "n": "Rony",
+      "pn": 2201,
+      "u": "player2201",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797271497089,
+      "updatedAt": 1797271497089,
+      "registeredAtDhaka": "15/12/2026 00:04:57"
+    }
+  }
+}
