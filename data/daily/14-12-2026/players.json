@@ -2,7 +2,7 @@
   "date": "14/12/2026",
   "dateKey": "14-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 34,
+  "totalRegistered": 35,
   "players": {
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
@@ -414,14 +414,14 @@
       "n": "Hrntr",
       "pn": 1471,
       "u": "player1471",
-      "best": 2980,
-      "coins": 36,
+      "best": 2745,
+      "coins": 11,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797230872220,
-      "updatedAt": 1797235450817,
+      "updatedAt": 1797230872219,
       "registeredAtDhaka": "14/12/2026 12:47:52"
     },
     "0ba8e104f71b06a7b48cf579": {
@@ -484,35 +484,50 @@
       "updatedAt": 1797233475741,
       "registeredAtDhaka": "14/12/2026 13:31:15"
     },
-    "db422942e2ff52f648c233ff": {
-      "id": "db422942e2ff52f648c233ff",
-      "n": "Inshaf Rownok",
-      "pn": 1549,
-      "u": "player1549",
-      "best": 11362,
-      "coins": 39,
+    "12c27241c99d78cfcc94f959": {
+      "id": "12c27241c99d78cfcc94f959",
+      "n": "Mohib",
+      "pn": 1623,
+      "u": "player1623",
+      "best": 350,
+      "coins": 21,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797234658668,
-      "updatedAt": 1797234658668,
-      "registeredAtDhaka": "14/12/2026 13:50:58"
+      "createdAt": 1797236222663,
+      "updatedAt": 1797236285351,
+      "registeredAtDhaka": "14/12/2026 14:17:02"
+    },
+    "2de53f787e7e5526866d5756": {
+      "id": "2de53f787e7e5526866d5756",
+      "n": "অর্কদেব ব",
+      "pn": 1624,
+      "u": "player1624",
+      "best": 430,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797236252176,
+      "updatedAt": 1797236300078,
+      "registeredAtDhaka": "14/12/2026 14:17:32"
     },
     "d922d1857384e8f6a3161650": {
       "id": "d922d1857384e8f6a3161650",
       "n": "Montasir",
-      "pn": 1550,
-      "u": "player1550",
+      "pn": 1625,
+      "u": "player1625",
       "best": 0,
       "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797236308685,
-      "updatedAt": 1797236308685,
-      "registeredAtDhaka": "14/12/2026 14:18:28"
+      "createdAt": 1797236304465,
+      "updatedAt": 1797236308678,
+      "registeredAtDhaka": "14/12/2026 14:18:24"
     }
   }
 }
