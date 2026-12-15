@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 32,
+  "totalRegistered": 33,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -483,6 +483,21 @@
       "createdAt": 1797316729846,
       "updatedAt": 1797316729846,
       "registeredAtDhaka": "15/12/2026 12:38:49"
+    },
+    "e5aef839a6136c5854ecb787": {
+      "id": "e5aef839a6136c5854ecb787",
+      "n": "Tahtihal anhar t",
+      "pn": 3527,
+      "u": "player3527",
+      "best": 23882,
+      "coins": 28,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797317216086,
+      "updatedAt": 1797317216085,
+      "registeredAtDhaka": "15/12/2026 12:46:56"
     }
   }
 }
