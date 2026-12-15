@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 23,
+  "totalRegistered": 24,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -348,6 +348,21 @@
       "createdAt": 1797311142196,
       "updatedAt": 1797311374098,
       "registeredAtDhaka": "15/12/2026 11:05:42"
+    },
+    "d147cafc3d52d98eb0367fd6": {
+      "id": "d147cafc3d52d98eb0367fd6",
+      "n": "Marjia jannat fr",
+      "pn": 3373,
+      "u": "player3373",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797311578380,
+      "updatedAt": 1797311578380,
+      "registeredAtDhaka": "15/12/2026 11:12:58"
     }
   }
 }
