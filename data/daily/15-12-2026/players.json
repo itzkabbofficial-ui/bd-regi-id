@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 38,
+  "totalRegistered": 39,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -573,6 +573,21 @@
       "createdAt": 1797320093182,
       "updatedAt": 1797320133881,
       "registeredAtDhaka": "15/12/2026 13:34:53"
+    },
+    "eb2826fbe342cfdd5fde2d7a": {
+      "id": "eb2826fbe342cfdd5fde2d7a",
+      "n": "RASHIK RAIHAN",
+      "pn": 3571,
+      "u": "player3571",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797320298587,
+      "updatedAt": 1797320298587,
+      "registeredAtDhaka": "15/12/2026 13:38:18"
     }
   }
 }
