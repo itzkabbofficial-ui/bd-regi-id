@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 47,
+  "totalRegistered": 48,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -708,6 +708,21 @@
       "createdAt": 1797331146182,
       "updatedAt": 1797331146181,
       "registeredAtDhaka": "15/12/2026 16:39:06"
+    },
+    "77ae9b78d1fb659ebcb45217": {
+      "id": "77ae9b78d1fb659ebcb45217",
+      "n": "Milon",
+      "pn": 3904,
+      "u": "player3904",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797331364340,
+      "updatedAt": 1797331364340,
+      "registeredAtDhaka": "15/12/2026 16:42:44"
     }
   }
 }
