@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 24,
+  "totalRegistered": 25,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -363,6 +363,21 @@
       "createdAt": 1797311578380,
       "updatedAt": 1797311784813,
       "registeredAtDhaka": "15/12/2026 11:12:58"
+    },
+    "a2b980d1a14cb29e3e177212": {
+      "id": "a2b980d1a14cb29e3e177212",
+      "n": "ARIYEN AHMED SHO",
+      "pn": 3374,
+      "u": "player3374",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797311812988,
+      "updatedAt": 1797311812988,
+      "registeredAtDhaka": "15/12/2026 11:16:52"
     }
   }
 }
