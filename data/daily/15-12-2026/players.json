@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 55,
+  "totalRegistered": 56,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -828,6 +828,21 @@
       "createdAt": 1797336606951,
       "updatedAt": 1797336606951,
       "registeredAtDhaka": "15/12/2026 18:10:06"
+    },
+    "7dbda5235d5591c7834269a8": {
+      "id": "7dbda5235d5591c7834269a8",
+      "n": "BoldA",
+      "pn": 4135,
+      "u": "player4135",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797336779366,
+      "updatedAt": 1797336779366,
+      "registeredAtDhaka": "15/12/2026 18:12:59"
     }
   }
 }
