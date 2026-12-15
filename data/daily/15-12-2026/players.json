@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 89,
+  "totalRegistered": 90,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -1338,6 +1338,21 @@
       "createdAt": 1797354446093,
       "updatedAt": 1797354446093,
       "registeredAtDhaka": "15/12/2026 23:07:26"
+    },
+    "0f6df1f04eae89579639e732": {
+      "id": "0f6df1f04eae89579639e732",
+      "n": "Snigdha Meem",
+      "pn": 5095,
+      "u": "player5095",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797354801544,
+      "updatedAt": 1797354801544,
+      "registeredAtDhaka": "15/12/2026 23:13:21"
     }
   }
 }
