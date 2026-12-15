@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 53,
+  "totalRegistered": 54,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -798,6 +798,21 @@
       "createdAt": 1797336468735,
       "updatedAt": 1797336468734,
       "registeredAtDhaka": "15/12/2026 18:07:48"
+    },
+    "2bd7d1817d50d98efc480b1d": {
+      "id": "2bd7d1817d50d98efc480b1d",
+      "n": "Refat665",
+      "pn": 4095,
+      "u": "player4095",
+      "best": 12710,
+      "coins": 84,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797336472851,
+      "updatedAt": 1797336472851,
+      "registeredAtDhaka": "15/12/2026 18:07:52"
     }
   }
 }
