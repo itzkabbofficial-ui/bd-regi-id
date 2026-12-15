@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 29,
+  "totalRegistered": 30,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -438,6 +438,21 @@
       "createdAt": 1797313892411,
       "updatedAt": 1797313985878,
       "registeredAtDhaka": "15/12/2026 11:51:32"
+    },
+    "379a292517a95a1ab08b1fe7": {
+      "id": "379a292517a95a1ab08b1fe7",
+      "n": "Ishtiak",
+      "pn": 3457,
+      "u": "player3457",
+      "best": 270,
+      "coins": 11,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797314071971,
+      "updatedAt": 1797314071971,
+      "registeredAtDhaka": "15/12/2026 11:54:31"
     }
   }
 }
