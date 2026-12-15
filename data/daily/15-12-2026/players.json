@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 11,
+  "totalRegistered": 12,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -168,6 +168,21 @@
       "createdAt": 1797301857080,
       "updatedAt": 1797302383333,
       "registeredAtDhaka": "15/12/2026 08:30:57"
+    },
+    "bd144a962965d6e0059c0c29": {
+      "id": "bd144a962965d6e0059c0c29",
+      "n": "tesla slapper ga",
+      "pn": 3109,
+      "u": "player3109",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797302420010,
+      "updatedAt": 1797302420010,
+      "registeredAtDhaka": "15/12/2026 08:40:20"
     }
   }
 }
