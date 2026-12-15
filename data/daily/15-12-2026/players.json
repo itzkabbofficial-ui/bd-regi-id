@@ -880,13 +880,13 @@
       "pn": 4100,
       "u": "player4100",
       "best": 0,
-      "coins": 0,
+      "coins": 20,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797338117108,
-      "updatedAt": 1797338117108,
+      "updatedAt": 1797338246968,
       "registeredAtDhaka": "15/12/2026 18:35:17"
     }
   }
