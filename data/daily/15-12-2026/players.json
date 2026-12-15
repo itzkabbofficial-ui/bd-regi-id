@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 75,
+  "totalRegistered": 76,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -1128,6 +1128,21 @@
       "createdAt": 1797347209870,
       "updatedAt": 1797347262495,
       "registeredAtDhaka": "15/12/2026 21:06:49"
+    },
+    "06b5252221d7c98319a5e9b4": {
+      "id": "06b5252221d7c98319a5e9b4",
+      "n": "রাফা",
+      "pn": 4629,
+      "u": "player4629",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797347334662,
+      "updatedAt": 1797347334662,
+      "registeredAtDhaka": "15/12/2026 21:08:54"
     }
   }
 }
