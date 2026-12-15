@@ -700,29 +700,29 @@
       "pn": 3652,
       "u": "player3652",
       "best": 1530,
-      "coins": 44,
+      "coins": 23,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797331146182,
-      "updatedAt": 1797331222585,
+      "updatedAt": 1797331146181,
       "registeredAtDhaka": "15/12/2026 16:39:06"
     },
-    "cd884e8cd9fdfae116a1c5a3": {
-      "id": "cd884e8cd9fdfae116a1c5a3",
-      "n": "Siam",
-      "pn": 3653,
-      "u": "player3653",
-      "best": 0,
-      "coins": 0,
+    "77ae9b78d1fb659ebcb45217": {
+      "id": "77ae9b78d1fb659ebcb45217",
+      "n": "Milon",
+      "pn": 3904,
+      "u": "player3904",
+      "best": 12803,
+      "coins": 74,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797331426951,
-      "updatedAt": 1797331426951,
-      "registeredAtDhaka": "15/12/2026 16:43:46"
+      "createdAt": 1797331364340,
+      "updatedAt": 1797332143718,
+      "registeredAtDhaka": "15/12/2026 16:42:44"
     }
   }
 }
