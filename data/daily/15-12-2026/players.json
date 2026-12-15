@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 35,
+  "totalRegistered": 36,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -519,15 +519,30 @@
       "n": "Ggggggggghhhhhhh",
       "pn": 3567,
       "u": "player3567",
-      "best": 170,
-      "coins": 7,
+      "best": 280,
+      "coins": 14,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797319334504,
-      "updatedAt": 1797319360926,
+      "updatedAt": 1797319389298,
       "registeredAtDhaka": "15/12/2026 13:22:14"
+    },
+    "af51c1cc707497f7540d78ac": {
+      "id": "af51c1cc707497f7540d78ac",
+      "n": "Tahia",
+      "pn": 3568,
+      "u": "player3568",
+      "best": 450,
+      "coins": 11,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797319635054,
+      "updatedAt": 1797319635054,
+      "registeredAtDhaka": "15/12/2026 13:27:15"
     }
   }
 }
