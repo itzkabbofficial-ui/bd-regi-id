@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 60,
+  "totalRegistered": 59,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -865,13 +865,13 @@
       "pn": 4099,
       "u": "player4099",
       "best": 2130,
-      "coins": 22,
+      "coins": 42,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797338107314,
-      "updatedAt": 1797338107314,
+      "updatedAt": 1797338243330,
       "registeredAtDhaka": "15/12/2026 18:35:07"
     },
     "3435e6a2dc44f356005fda7a": {
@@ -888,21 +888,6 @@
       "createdAt": 1797338117108,
       "updatedAt": 1797338117108,
       "registeredAtDhaka": "15/12/2026 18:35:17"
-    },
-    "41fdfaef53bc47d157108208": {
-      "id": "41fdfaef53bc47d157108208",
-      "n": "Yeamin",
-      "pn": 4170,
-      "u": "player4170",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797338210113,
-      "updatedAt": 1797338210113,
-      "registeredAtDhaka": "15/12/2026 18:36:50"
     }
   }
 }
