@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 86,
+  "totalRegistered": 89,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -1267,8 +1267,8 @@
     "c3e8de39c8686f0feedd5a80": {
       "id": "c3e8de39c8686f0feedd5a80",
       "n": "Palash",
-      "pn": 5014,
-      "u": "player5014",
+      "pn": 5090,
+      "u": "player5090",
       "best": 995,
       "coins": 66,
       "spent": 0,
@@ -1279,20 +1279,65 @@
       "updatedAt": 1797346068251,
       "registeredAtDhaka": "15/12/2026 20:43:56"
     },
-    "69b0b76abc07761713a444c4": {
-      "id": "69b0b76abc07761713a444c4",
-      "n": "মাশুক",
-      "pn": 5015,
-      "u": "player5015",
-      "best": 4070,
-      "coins": 72,
+    "7fd42518cf2bffb702d54b3f": {
+      "id": "7fd42518cf2bffb702d54b3f",
+      "n": "Rohis",
+      "pn": 5091,
+      "u": "player5091",
+      "best": 4698,
+      "coins": 71,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797353570389,
-      "updatedAt": 1797353712839,
-      "registeredAtDhaka": "15/12/2026 22:52:50"
+      "createdAt": 1797352620256,
+      "updatedAt": 1797352729807,
+      "registeredAtDhaka": "15/12/2026 22:37:00"
+    },
+    "b7e0520322e4b56abd6b888e": {
+      "id": "b7e0520322e4b56abd6b888e",
+      "n": "kala patha",
+      "pn": 5092,
+      "u": "player5092",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797353068879,
+      "updatedAt": 1797353068879,
+      "registeredAtDhaka": "15/12/2026 22:44:28"
+    },
+    "69b0b76abc07761713a444c4": {
+      "id": "69b0b76abc07761713a444c4",
+      "n": "মাশুক",
+      "pn": 5093,
+      "u": "player5093",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "https://i.ibb.co/9R4gYpm/image.jpg",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797353463471,
+      "updatedAt": 1797353733321,
+      "registeredAtDhaka": "15/12/2026 22:51:03"
+    },
+    "ea972b59b0c3f23c1b70f40c": {
+      "id": "ea972b59b0c3f23c1b70f40c",
+      "n": "Rafi",
+      "pn": 5094,
+      "u": "player5094",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797354446093,
+      "updatedAt": 1797354446093,
+      "registeredAtDhaka": "15/12/2026 23:07:26"
     }
   }
 }
