@@ -654,14 +654,14 @@
       "n": "Nirob",
       "pn": 3649,
       "u": "player3649",
-      "best": 0,
-      "coins": 0,
+      "best": 200,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797328913836,
-      "updatedAt": 1797328913836,
+      "updatedAt": 1797328969915,
       "registeredAtDhaka": "15/12/2026 16:01:53"
     }
   }
