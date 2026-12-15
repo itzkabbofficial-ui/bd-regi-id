@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 86,
+  "totalRegistered": 87,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -1284,15 +1284,30 @@
       "n": "Rohis",
       "pn": 5091,
       "u": "player5091",
-      "best": 0,
-      "coins": 20,
+      "best": 4698,
+      "coins": 71,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797352620256,
-      "updatedAt": 1797352707332,
+      "updatedAt": 1797352729807,
       "registeredAtDhaka": "15/12/2026 22:37:00"
+    },
+    "b7e0520322e4b56abd6b888e": {
+      "id": "b7e0520322e4b56abd6b888e",
+      "n": "kala patha",
+      "pn": 5092,
+      "u": "player5092",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797353068879,
+      "updatedAt": 1797353068879,
+      "registeredAtDhaka": "15/12/2026 22:44:28"
     }
   }
 }
