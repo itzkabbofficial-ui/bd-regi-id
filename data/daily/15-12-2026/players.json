@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 88,
+  "totalRegistered": 89,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -1323,6 +1323,21 @@
       "createdAt": 1797354913502,
       "updatedAt": 1797355262699,
       "registeredAtDhaka": "15/12/2026 23:15:13"
+    },
+    "ce5abf04630f645dcdd4c145": {
+      "id": "ce5abf04630f645dcdd4c145",
+      "n": "Nayem Bhai",
+      "pn": 5018,
+      "u": "player5018",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797355328600,
+      "updatedAt": 1797355328600,
+      "registeredAtDhaka": "15/12/2026 23:22:08"
     }
   }
 }
