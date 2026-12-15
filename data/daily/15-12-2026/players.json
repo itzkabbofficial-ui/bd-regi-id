@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 82,
+  "totalRegistered": 83,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -1233,6 +1233,21 @@
       "createdAt": 1797345836776,
       "updatedAt": 1797346068251,
       "registeredAtDhaka": "15/12/2026 20:43:56"
+    },
+    "afef84cdccbaeefd8be3b357": {
+      "id": "afef84cdccbaeefd8be3b357",
+      "n": "Zishan",
+      "pn": 4861,
+      "u": "player4861",
+      "best": 240,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797350940457,
+      "updatedAt": 1797350940456,
+      "registeredAtDhaka": "15/12/2026 22:09:00"
     }
   }
 }
