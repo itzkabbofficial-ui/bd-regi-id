@@ -504,14 +504,14 @@
       "n": "Babu",
       "pn": 3566,
       "u": "player3566",
-      "best": 0,
-      "coins": 0,
+      "best": 200,
+      "coins": 9,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797318125956,
-      "updatedAt": 1797318125956,
+      "updatedAt": 1797318170873,
       "registeredAtDhaka": "15/12/2026 13:02:05"
     }
   }
