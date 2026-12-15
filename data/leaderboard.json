@@ -74,6 +74,15 @@
       "sp": 0
     },
     {
+      "n": "চাচা",
+      "s": 20468,
+      "p": 68,
+      "a": "Dhanmondi 27",
+      "id": "5606005804",
+      "pn": 3572,
+      "sp": 0
+    },
+    {
       "n": "Hero Alom",
       "s": 20322,
       "p": 49,
@@ -1091,30 +1100,21 @@
       "sp": 0
     },
     {
-      "n": "Aviana",
-      "s": 200,
-      "p": 7,
-      "a": "Mirpur 10",
-      "id": "dd852dda85",
-      "pn": 3530,
-      "sp": 0
-    },
-    {
-      "n": "AROP SARKER",
-      "s": 180,
-      "p": 7,
-      "a": "Shahbag",
-      "id": "f76e250ba2",
-      "pn": 3531,
-      "sp": 0
-    },
-    {
       "n": "Cironjit Paul",
       "s": 170,
       "p": 7,
       "a": "Shahbag",
       "id": "0ee6afe635",
       "pn": 1896,
+      "sp": 0
+    },
+    {
+      "n": "AROP SARKER",
+      "s": 160,
+      "p": 9,
+      "a": "Banani Kakoli",
+      "id": "f76e250ba2",
+      "pn": 3573,
       "sp": 0
     },
     {
