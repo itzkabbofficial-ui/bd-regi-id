@@ -685,13 +685,13 @@
       "pn": 3866,
       "u": "player3866",
       "best": 8784,
-      "coins": 65,
+      "coins": 85,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797330031408,
-      "updatedAt": 1797330268978,
+      "updatedAt": 1797330348753,
       "registeredAtDhaka": "15/12/2026 16:20:31"
     },
     "5d766796f1856076f7976d98": {
@@ -699,14 +699,14 @@
       "n": "MD Musarof",
       "pn": 3867,
       "u": "player3867",
-      "best": 0,
-      "coins": 0,
+      "best": 170,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797330311087,
-      "updatedAt": 1797330311087,
+      "updatedAt": 1797330349756,
       "registeredAtDhaka": "15/12/2026 16:25:11"
     }
   }
