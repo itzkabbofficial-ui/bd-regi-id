@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 31,
+  "totalRegistered": 32,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -459,15 +459,30 @@
       "n": "Suad",
       "pn": 3380,
       "u": "player3380",
-      "best": 0,
-      "coins": 0,
+      "best": 8639,
+      "coins": 65,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797316160585,
-      "updatedAt": 1797316160585,
+      "updatedAt": 1797316411434,
       "registeredAtDhaka": "15/12/2026 12:29:20"
+    },
+    "a8c49b2605fd8712bee4cd0b": {
+      "id": "a8c49b2605fd8712bee4cd0b",
+      "n": "Morshed",
+      "pn": 3381,
+      "u": "player3381",
+      "best": 11980,
+      "coins": 31,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797316729846,
+      "updatedAt": 1797316729846,
+      "registeredAtDhaka": "15/12/2026 12:38:49"
     }
   }
 }
