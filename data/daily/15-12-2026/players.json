@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 47,
+  "totalRegistered": 46,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -669,45 +669,30 @@
       "n": "Saiyedainislammu",
       "pn": 3650,
       "u": "player3650",
-      "best": 0,
-      "coins": 0,
+      "best": 1205,
+      "coins": 19,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797329526979,
-      "updatedAt": 1797329526979,
+      "updatedAt": 1797329722366,
       "registeredAtDhaka": "15/12/2026 16:12:06"
     },
     "84ca3f0954c0ff1e1304017d": {
       "id": "84ca3f0954c0ff1e1304017d",
       "n": "Gou",
-      "pn": 3866,
-      "u": "player3866",
-      "best": 11604,
-      "coins": 165,
+      "pn": 3651,
+      "u": "player3651",
+      "best": 220,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797330031408,
-      "updatedAt": 1797330543410,
-      "registeredAtDhaka": "15/12/2026 16:20:31"
-    },
-    "5d766796f1856076f7976d98": {
-      "id": "5d766796f1856076f7976d98",
-      "n": "MD Musarof",
-      "pn": 3867,
-      "u": "player3867",
-      "best": 310,
-      "coins": 27,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797330311087,
-      "updatedAt": 1797330421242,
-      "registeredAtDhaka": "15/12/2026 16:25:11"
+      "createdAt": 1797330611212,
+      "updatedAt": 1797330611212,
+      "registeredAtDhaka": "15/12/2026 16:30:11"
     }
   }
 }
