@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 54,
+  "totalRegistered": 55,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -813,6 +813,21 @@
       "createdAt": 1797336472851,
       "updatedAt": 1797336472851,
       "registeredAtDhaka": "15/12/2026 18:07:52"
+    },
+    "4c982260c5bd8a5b2a4cf51a": {
+      "id": "4c982260c5bd8a5b2a4cf51a",
+      "n": "সাইম",
+      "pn": 4096,
+      "u": "player4096",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797336606951,
+      "updatedAt": 1797336606951,
+      "registeredAtDhaka": "15/12/2026 18:10:06"
     }
   }
 }
