@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 45,
+  "totalRegistered": 46,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -678,6 +678,21 @@
       "createdAt": 1797329526979,
       "updatedAt": 1797329526979,
       "registeredAtDhaka": "15/12/2026 16:12:06"
+    },
+    "84ca3f0954c0ff1e1304017d": {
+      "id": "84ca3f0954c0ff1e1304017d",
+      "n": "Gou",
+      "pn": 3866,
+      "u": "player3866",
+      "best": 8784,
+      "coins": 43,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797330031408,
+      "updatedAt": 1797330171756,
+      "registeredAtDhaka": "15/12/2026 16:20:31"
     }
   }
 }
