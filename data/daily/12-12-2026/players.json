@@ -144,14 +144,14 @@
       "n": "Shame",
       "pn": 10,
       "u": "player10",
-      "best": 0,
-      "coins": 0,
+      "best": 50,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797091644910,
-      "updatedAt": 1797091644910,
+      "updatedAt": 1797325821823,
       "registeredAtDhaka": "12/12/2026 22:07:24"
     },
     "d1ae8db906fc33e4adf01c71": {
