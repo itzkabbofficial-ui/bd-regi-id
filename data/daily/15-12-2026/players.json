@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 16,
+  "totalRegistered": 17,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -243,6 +243,21 @@
       "createdAt": 1797306420969,
       "updatedAt": 1797306420969,
       "registeredAtDhaka": "15/12/2026 09:47:00"
+    },
+    "b432b0450158a7d8d5174aa2": {
+      "id": "b432b0450158a7d8d5174aa2",
+      "n": "আপন,সাব্বির",
+      "pn": 3258,
+      "u": "player3258",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797308232662,
+      "updatedAt": 1797308232662,
+      "registeredAtDhaka": "15/12/2026 10:17:12"
     }
   }
 }
