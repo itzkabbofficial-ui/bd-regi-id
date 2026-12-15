@@ -265,13 +265,13 @@
       "pn": 3259,
       "u": "player3259",
       "best": 11682,
-      "coins": 116,
+      "coins": 136,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797308916627,
-      "updatedAt": 1797309534933,
+      "updatedAt": 1797309611412,
       "registeredAtDhaka": "15/12/2026 10:28:36"
     },
     "e22cf0cf6fd67eb51c87c107": {
@@ -294,14 +294,14 @@
       "n": "kmjgllmmj",
       "pn": 3261,
       "u": "player3261",
-      "best": 0,
-      "coins": 0,
+      "best": 2055,
+      "coins": 11,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797309550967,
-      "updatedAt": 1797309550967,
+      "updatedAt": 1797309634118,
       "registeredAtDhaka": "15/12/2026 10:39:10"
     }
   }
