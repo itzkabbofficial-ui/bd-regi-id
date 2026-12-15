@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 44,
+  "totalRegistered": 45,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -663,6 +663,21 @@
       "createdAt": 1797327456011,
       "updatedAt": 1797327456011,
       "registeredAtDhaka": "15/12/2026 15:37:36"
+    },
+    "9c7bc15ed200d486717da4b9": {
+      "id": "9c7bc15ed200d486717da4b9",
+      "n": "Hasbi",
+      "pn": 3612,
+      "u": "player3612",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797327844358,
+      "updatedAt": 1797327844358,
+      "registeredAtDhaka": "15/12/2026 15:44:04"
     }
   }
 }
