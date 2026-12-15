@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 60,
+  "totalRegistered": 61,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -903,6 +903,21 @@
       "createdAt": 1797338210113,
       "updatedAt": 1797338401160,
       "registeredAtDhaka": "15/12/2026 18:36:50"
+    },
+    "882dc465d4e147278b2b76a7": {
+      "id": "882dc465d4e147278b2b76a7",
+      "n": "Asadislam",
+      "pn": 4171,
+      "u": "player4171",
+      "best": 2245,
+      "coins": 27,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797338446617,
+      "updatedAt": 1797338446616,
+      "registeredAtDhaka": "15/12/2026 18:40:46"
     }
   }
 }
