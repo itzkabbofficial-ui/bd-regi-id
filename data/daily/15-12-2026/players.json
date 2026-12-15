@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 29,
+  "totalRegistered": 31,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -234,14 +234,14 @@
       "n": "NUNU MIA",
       "pn": 3113,
       "u": "player3113",
-      "best": 4105,
-      "coins": 46,
+      "best": 60,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797306420969,
-      "updatedAt": 1797315981750,
+      "updatedAt": 1797306420969,
       "registeredAtDhaka": "15/12/2026 09:47:00"
     },
     "b432b0450158a7d8d5174aa2": {
@@ -438,6 +438,36 @@
       "createdAt": 1797314951645,
       "updatedAt": 1797314951645,
       "registeredAtDhaka": "15/12/2026 12:09:11"
+    },
+    "bffbc1d7a6acb90b3265be61": {
+      "id": "bffbc1d7a6acb90b3265be61",
+      "n": "Kazi md Rafat",
+      "pn": 3379,
+      "u": "player3379",
+      "best": 15770,
+      "coins": 91,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797315094873,
+      "updatedAt": 1797315334819,
+      "registeredAtDhaka": "15/12/2026 12:11:34"
+    },
+    "5391a1b4801a4c1b446857a6": {
+      "id": "5391a1b4801a4c1b446857a6",
+      "n": "Suad",
+      "pn": 3380,
+      "u": "player3380",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797316160585,
+      "updatedAt": 1797316160585,
+      "registeredAtDhaka": "15/12/2026 12:29:20"
     }
   }
 }
