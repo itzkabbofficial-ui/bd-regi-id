@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 60,
+  "totalRegistered": 61,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -903,6 +903,21 @@
       "createdAt": 1797340028301,
       "updatedAt": 1797340028301,
       "registeredAtDhaka": "15/12/2026 19:07:08"
+    },
+    "55cf118ef7506613eab921b6": {
+      "id": "55cf118ef7506613eab921b6",
+      "n": "Vvcx",
+      "pn": 4140,
+      "u": "player4140",
+      "best": 840,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797340707715,
+      "updatedAt": 1797340707714,
+      "registeredAtDhaka": "15/12/2026 19:18:27"
     }
   }
 }
