@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 72,
+  "totalRegistered": 73,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -1083,6 +1083,21 @@
       "createdAt": 1797345598667,
       "updatedAt": 1797345753399,
       "registeredAtDhaka": "15/12/2026 20:39:58"
+    },
+    "c3e8de39c8686f0feedd5a80": {
+      "id": "c3e8de39c8686f0feedd5a80",
+      "n": "Palash",
+      "pn": 4626,
+      "u": "player4626",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797345836776,
+      "updatedAt": 1797345836776,
+      "registeredAtDhaka": "15/12/2026 20:43:56"
     }
   }
 }
