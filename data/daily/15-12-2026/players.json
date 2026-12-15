@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 27,
+  "totalRegistered": 28,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -408,6 +408,21 @@
       "createdAt": 1797314109305,
       "updatedAt": 1797314427462,
       "registeredAtDhaka": "15/12/2026 11:55:09"
+    },
+    "2d7408d2d5066b7ced277e8c": {
+      "id": "2d7408d2d5066b7ced277e8c",
+      "n": "তর বাপের টেসলা",
+      "pn": 3377,
+      "u": "player3377",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797314681238,
+      "updatedAt": 1797314681238,
+      "registeredAtDhaka": "15/12/2026 12:04:41"
     }
   }
 }
