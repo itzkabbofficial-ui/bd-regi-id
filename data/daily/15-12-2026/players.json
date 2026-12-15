@@ -1285,13 +1285,13 @@
       "pn": 5091,
       "u": "player5091",
       "best": 0,
-      "coins": 0,
+      "coins": 20,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797352620256,
-      "updatedAt": 1797352620256,
+      "updatedAt": 1797352707332,
       "registeredAtDhaka": "15/12/2026 22:37:00"
     }
   }
