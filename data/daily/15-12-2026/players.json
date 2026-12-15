@@ -849,14 +849,14 @@
       "n": "SHAHARIA",
       "pn": 4136,
       "u": "player4136",
-      "best": 220,
-      "coins": 7,
+      "best": 1055,
+      "coins": 14,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797337872012,
-      "updatedAt": 1797337909398,
+      "updatedAt": 1797337988992,
       "registeredAtDhaka": "15/12/2026 18:31:12"
     },
     "28905cfe1a00a9ecceeb9b2b": {
@@ -864,14 +864,14 @@
       "n": "Sajid",
       "pn": 4137,
       "u": "player4137",
-      "best": 0,
-      "coins": 0,
+      "best": 310,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797337962911,
-      "updatedAt": 1797337962911,
+      "updatedAt": 1797338008598,
       "registeredAtDhaka": "15/12/2026 18:32:42"
     }
   }
