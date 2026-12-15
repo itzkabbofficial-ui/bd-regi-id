@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 20,
+  "totalRegistered": 21,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -303,6 +303,21 @@
       "createdAt": 1797309550967,
       "updatedAt": 1797309763677,
       "registeredAtDhaka": "15/12/2026 10:39:10"
+    },
+    "099daaf17ca6a1128425e115": {
+      "id": "099daaf17ca6a1128425e115",
+      "n": "Manik",
+      "pn": 3262,
+      "u": "player3262",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797310173216,
+      "updatedAt": 1797310173216,
+      "registeredAtDhaka": "15/12/2026 10:49:33"
     }
   }
 }
