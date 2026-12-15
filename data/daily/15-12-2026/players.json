@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 51,
+  "totalRegistered": 52,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -760,14 +760,29 @@
       "pn": 3656,
       "u": "player3656",
       "best": 1329,
-      "coins": 23,
+      "coins": 43,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797334516934,
-      "updatedAt": 1797334516934,
+      "updatedAt": 1797334678091,
       "registeredAtDhaka": "15/12/2026 17:35:16"
+    },
+    "59129ee04baa02f63e72e1ce": {
+      "id": "59129ee04baa02f63e72e1ce",
+      "n": "Md Billal",
+      "pn": 3657,
+      "u": "player3657",
+      "best": 17199,
+      "coins": 70,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797334949875,
+      "updatedAt": 1797334949875,
+      "registeredAtDhaka": "15/12/2026 17:42:29"
     }
   }
 }
