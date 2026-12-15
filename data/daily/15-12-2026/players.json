@@ -534,14 +534,14 @@
       "n": "Tahia",
       "pn": 3568,
       "u": "player3568",
-      "best": 735,
-      "coins": 32,
+      "best": 975,
+      "coins": 54,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797319635054,
-      "updatedAt": 1797319725699,
+      "updatedAt": 1797319791843,
       "registeredAtDhaka": "15/12/2026 13:27:15"
     },
     "95724a9c2e71e2308b2bdbb6": {
@@ -549,14 +549,14 @@
       "n": "Kuddus",
       "pn": 3569,
       "u": "player3569",
-      "best": 240,
-      "coins": 7,
+      "best": 820,
+      "coins": 21,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797319684374,
-      "updatedAt": 1797319720425,
+      "updatedAt": 1797319779700,
       "registeredAtDhaka": "15/12/2026 13:28:04"
     }
   }
