@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 14,
+  "totalRegistered": 13,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -112,8 +112,8 @@
     "c52e2a84e97d69c56694de6d": {
       "id": "c52e2a84e97d69c56694de6d",
       "n": "Mithun",
-      "pn": 3105,
-      "u": "player3105",
+      "pn": 3143,
+      "u": "player3143",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -127,8 +127,8 @@
     "659071d483fcce3457d28f7c": {
       "id": "659071d483fcce3457d28f7c",
       "n": "Mahadi",
-      "pn": 3106,
-      "u": "player3106",
+      "pn": 3144,
+      "u": "player3144",
       "best": 15470,
       "coins": 69,
       "spent": 0,
@@ -142,8 +142,8 @@
     "09ff3e8dadf57b587e3c6b1d": {
       "id": "09ff3e8dadf57b587e3c6b1d",
       "n": "Tamim",
-      "pn": 3107,
-      "u": "player3107",
+      "pn": 3145,
+      "u": "player3145",
       "best": 4006,
       "coins": 74,
       "spent": 0,
@@ -157,8 +157,8 @@
     "3d6fa3f11876272205d79a2d": {
       "id": "3d6fa3f11876272205d79a2d",
       "n": "লিয়ন",
-      "pn": 3108,
-      "u": "player3108",
+      "pn": 3146,
+      "u": "player3146",
       "best": 11879,
       "coins": 176,
       "spent": 0,
@@ -172,47 +172,32 @@
     "bd144a962965d6e0059c0c29": {
       "id": "bd144a962965d6e0059c0c29",
       "n": "tesla slapper ga",
-      "pn": 3109,
-      "u": "player3109",
-      "best": 3140,
-      "coins": 63,
+      "pn": 3147,
+      "u": "player3147",
+      "best": 0,
+      "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797302420010,
-      "updatedAt": 1797302638898,
+      "updatedAt": 1797302420010,
       "registeredAtDhaka": "15/12/2026 08:40:20"
-    },
-    "8cae2db02c2972acc2cc404b": {
-      "id": "8cae2db02c2972acc2cc404b",
-      "n": "Elon Musk",
-      "pn": 3110,
-      "u": "player3110",
-      "best": 0,
-      "coins": 30,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797302978399,
-      "updatedAt": 1797302992308,
-      "registeredAtDhaka": "15/12/2026 08:49:38"
     },
     "ea19cfd14e6c4abb856913f4": {
       "id": "ea19cfd14e6c4abb856913f4",
       "n": "Jeshan",
-      "pn": 3111,
-      "u": "player3111",
-      "best": 2475,
-      "coins": 55,
+      "pn": 3148,
+      "u": "player3148",
+      "best": 3740,
+      "coins": 79,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797303038548,
-      "updatedAt": 1797303200828,
-      "registeredAtDhaka": "15/12/2026 08:50:38"
+      "createdAt": 1797302850543,
+      "updatedAt": 1797303442533,
+      "registeredAtDhaka": "15/12/2026 08:47:30"
     }
   }
 }
