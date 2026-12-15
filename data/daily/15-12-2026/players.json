@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 36,
+  "totalRegistered": 37,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -543,6 +543,21 @@
       "createdAt": 1797319635054,
       "updatedAt": 1797319675525,
       "registeredAtDhaka": "15/12/2026 13:27:15"
+    },
+    "95724a9c2e71e2308b2bdbb6": {
+      "id": "95724a9c2e71e2308b2bdbb6",
+      "n": "Kuddus",
+      "pn": 3569,
+      "u": "player3569",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797319684374,
+      "updatedAt": 1797319684374,
+      "registeredAtDhaka": "15/12/2026 13:28:04"
     }
   }
 }
