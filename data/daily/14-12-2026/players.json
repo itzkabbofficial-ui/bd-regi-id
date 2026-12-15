@@ -4,21 +4,6 @@
   "timezone": "Asia/Dhaka (UTC+6)",
   "totalRegistered": 87,
   "players": {
-    "5c094a94edc9a9e291d549c5": {
-      "id": "5c094a94edc9a9e291d549c5",
-      "n": "Water",
-      "pn": 366,
-      "u": "player366",
-      "best": 8777,
-      "coins": 54,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797185670723,
-      "updatedAt": 1797185772502,
-      "registeredAtDhaka": "14/12/2026 00:14:30"
-    },
     "0d2f9e71d08766b5894d271a": {
       "id": "0d2f9e71d08766b5894d271a",
       "n": "yeas",
@@ -1294,11 +1279,26 @@
       "updatedAt": 1797270971299,
       "registeredAtDhaka": "14/12/2026 23:56:11"
     },
+    "5c094a94edc9a9e291d549c5": {
+      "id": "5c094a94edc9a9e291d549c5",
+      "n": "Water",
+      "pn": 3448,
+      "u": "player3448",
+      "best": 8777,
+      "coins": 54,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797185670723,
+      "updatedAt": 1797185772502,
+      "registeredAtDhaka": "14/12/2026 00:14:30"
+    },
     "2d3fd8249de2780f1be6f8c0": {
       "id": "2d3fd8249de2780f1be6f8c0",
       "n": "Nazim,s gpx",
-      "pn": 3410,
-      "u": "player3410",
+      "pn": 3449,
+      "u": "player3449",
       "best": 985,
       "coins": 28,
       "spent": 0,
