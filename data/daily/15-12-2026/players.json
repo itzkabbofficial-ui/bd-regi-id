@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 25,
+  "totalRegistered": 26,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -378,6 +378,21 @@
       "createdAt": 1797311812988,
       "updatedAt": 1797312206953,
       "registeredAtDhaka": "15/12/2026 11:16:52"
+    },
+    "d38e040a59d7703dc79cbf12": {
+      "id": "d38e040a59d7703dc79cbf12",
+      "n": "Rup",
+      "pn": 3453,
+      "u": "player3453",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797312335312,
+      "updatedAt": 1797312335312,
+      "registeredAtDhaka": "15/12/2026 11:25:35"
     }
   }
 }
