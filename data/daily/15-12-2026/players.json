@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 52,
+  "totalRegistered": 53,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -783,6 +783,21 @@
       "createdAt": 1797334949875,
       "updatedAt": 1797334949875,
       "registeredAtDhaka": "15/12/2026 17:42:29"
+    },
+    "706734a25b96f6cdeccafe79": {
+      "id": "706734a25b96f6cdeccafe79",
+      "n": "meherob",
+      "pn": 4094,
+      "u": "player4094",
+      "best": 435,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797336468735,
+      "updatedAt": 1797336468734,
+      "registeredAtDhaka": "15/12/2026 18:07:48"
     }
   }
 }
