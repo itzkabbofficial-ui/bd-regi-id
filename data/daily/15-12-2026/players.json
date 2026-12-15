@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 43,
+  "totalRegistered": 42,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -205,13 +205,13 @@
       "pn": 3111,
       "u": "player3111",
       "best": 18407,
-      "coins": 378,
+      "coins": 462,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797303038548,
-      "updatedAt": 1797305431266,
+      "updatedAt": 1797325372046,
       "registeredAtDhaka": "15/12/2026 08:50:38"
     },
     "5a46066288cf8c90417b67f1": {
@@ -487,8 +487,8 @@
     "e5aef839a6136c5854ecb787": {
       "id": "e5aef839a6136c5854ecb787",
       "n": "Tahtihal anhar t",
-      "pn": 3565,
-      "u": "player3565",
+      "pn": 3638,
+      "u": "player3638",
       "best": 51901,
       "coins": 207,
       "spent": 105,
@@ -502,8 +502,8 @@
     "436cc18f4270a5cf62978fc6": {
       "id": "436cc18f4270a5cf62978fc6",
       "n": "Babu",
-      "pn": 3566,
-      "u": "player3566",
+      "pn": 3639,
+      "u": "player3639",
       "best": 200,
       "coins": 9,
       "spent": 0,
@@ -517,8 +517,8 @@
     "035f5cc34474f1e96deab3f7": {
       "id": "035f5cc34474f1e96deab3f7",
       "n": "Ggggggggghhhhhhh",
-      "pn": 3567,
-      "u": "player3567",
+      "pn": 3640,
+      "u": "player3640",
       "best": 280,
       "coins": 14,
       "spent": 0,
@@ -532,8 +532,8 @@
     "af51c1cc707497f7540d78ac": {
       "id": "af51c1cc707497f7540d78ac",
       "n": "Tahia",
-      "pn": 3568,
-      "u": "player3568",
+      "pn": 3641,
+      "u": "player3641",
       "best": 975,
       "coins": 74,
       "spent": 0,
@@ -547,8 +547,8 @@
     "95724a9c2e71e2308b2bdbb6": {
       "id": "95724a9c2e71e2308b2bdbb6",
       "n": "Kuddus",
-      "pn": 3569,
-      "u": "player3569",
+      "pn": 3642,
+      "u": "player3642",
       "best": 4140,
       "coins": 84,
       "spent": 0,
@@ -562,8 +562,8 @@
     "c3a7ca191b5b58c38f7838fb": {
       "id": "c3a7ca191b5b58c38f7838fb",
       "n": "Mamun",
-      "pn": 3570,
-      "u": "player3570",
+      "pn": 3643,
+      "u": "player3643",
       "best": 725,
       "coins": 14,
       "spent": 0,
@@ -577,8 +577,8 @@
     "eb2826fbe342cfdd5fde2d7a": {
       "id": "eb2826fbe342cfdd5fde2d7a",
       "n": "RASHIK RAIHAN",
-      "pn": 3571,
-      "u": "player3571",
+      "pn": 3644,
+      "u": "player3644",
       "best": 335,
       "coins": 7,
       "spent": 0,
@@ -592,8 +592,8 @@
     "a7a8915d290fe26e636a7ea3": {
       "id": "a7a8915d290fe26e636a7ea3",
       "n": "চাচা",
-      "pn": 3572,
-      "u": "player3572",
+      "pn": 3645,
+      "u": "player3645",
       "best": 20468,
       "coins": 104,
       "spent": 0,
@@ -607,8 +607,8 @@
     "18d952d560b3c611266060f4": {
       "id": "18d952d560b3c611266060f4",
       "n": "AROP SARKER",
-      "pn": 3573,
-      "u": "player3573",
+      "pn": 3646,
+      "u": "player3646",
       "best": 160,
       "coins": 9,
       "spent": 0,
@@ -619,35 +619,20 @@
       "updatedAt": 1797321817411,
       "registeredAtDhaka": "15/12/2026 14:03:37"
     },
-    "4f2fa0569f8f552cd2493dda": {
-      "id": "4f2fa0569f8f552cd2493dda",
-      "n": "Fahad",
-      "pn": 3574,
-      "u": "player3574",
-      "best": 485,
-      "coins": 16,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797323338982,
-      "updatedAt": 1797323391073,
-      "registeredAtDhaka": "15/12/2026 14:28:58"
-    },
     "49c5208b765fc7ad8db09ddd": {
       "id": "49c5208b765fc7ad8db09ddd",
       "n": "Tamim",
-      "pn": 3575,
-      "u": "player3575",
-      "best": 2145,
-      "coins": 45,
+      "pn": 3647,
+      "u": "player3647",
+      "best": 3905,
+      "coins": 46,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797325455214,
-      "updatedAt": 1797325635779,
-      "registeredAtDhaka": "15/12/2026 15:04:15"
+      "createdAt": 1797325324562,
+      "updatedAt": 1797325828842,
+      "registeredAtDhaka": "15/12/2026 15:02:04"
     }
   }
 }
