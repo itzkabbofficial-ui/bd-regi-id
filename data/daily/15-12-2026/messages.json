@@ -1,0 +1,32 @@
+{
+  "date": "15/12/2026",
+  "dateKey": "15-12-2026",
+  "timezone": "Asia/Dhaka (UTC+6)",
+  "totalMessages": 1,
+  "messages": [
+    {
+      "id": 34,
+      "uid": "9cbfa049551abec16c71813c",
+      "pn": 15,
+      "u": "player15",
+      "n": "Shobuj mia",
+      "av": "",
+      "t": "@নাভিল যাক",
+      "ts": 1797327641,
+      "sentAtDhaka": "15/12/2026 15:40:41",
+      "sp": 0,
+      "replyTo": null,
+      "mentionUids": [
+        "0ff68e990f49d4096b7219ec"
+      ],
+      "mentionNames": [
+        "নাভিল যাক"
+      ],
+      "rx": {},
+      "ed": 0,
+      "editedAt": 0,
+      "deleted": 0,
+      "ver": 1797327641505
+    }
+  ]
+}
