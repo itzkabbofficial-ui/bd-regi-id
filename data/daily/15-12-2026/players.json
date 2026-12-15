@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 75,
+  "totalRegistered": 77,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -1084,50 +1084,80 @@
       "updatedAt": 1797345753399,
       "registeredAtDhaka": "15/12/2026 20:39:58"
     },
-    "2c987617dd20d8a8d7bf9c42": {
-      "id": "2c987617dd20d8a8d7bf9c42",
-      "n": "Mustakim",
-      "pn": 4408,
-      "u": "player4408",
-      "best": 3950,
+    "c3e8de39c8686f0feedd5a80": {
+      "id": "c3e8de39c8686f0feedd5a80",
+      "n": "Palash",
+      "pn": 4626,
+      "u": "player4626",
+      "best": 995,
+      "coins": 66,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797345836776,
+      "updatedAt": 1797346068251,
+      "registeredAtDhaka": "15/12/2026 20:43:56"
+    },
+    "caa390e8f3a3a768ed640c7a": {
+      "id": "caa390e8f3a3a768ed640c7a",
+      "n": "SK..SHUVO",
+      "pn": 4627,
+      "u": "player4627",
+      "best": 8476,
       "coins": 45,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797346286118,
-      "updatedAt": 1797346563221,
-      "registeredAtDhaka": "15/12/2026 20:51:26"
+      "createdAt": 1797346993915,
+      "updatedAt": 1797347283280,
+      "registeredAtDhaka": "15/12/2026 21:03:13"
     },
-    "7f58ee12875df9f97f4bffc8": {
-      "id": "7f58ee12875df9f97f4bffc8",
-      "n": "R;r",
-      "pn": 4409,
-      "u": "player4409",
-      "best": 1730,
-      "coins": 14,
+    "29f6771b093a610a0063f72a": {
+      "id": "29f6771b093a610a0063f72a",
+      "n": "Mahfuz",
+      "pn": 4628,
+      "u": "player4628",
+      "best": 185,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797346815534,
-      "updatedAt": 1797346815533,
-      "registeredAtDhaka": "15/12/2026 21:00:15"
+      "createdAt": 1797347209870,
+      "updatedAt": 1797347262495,
+      "registeredAtDhaka": "15/12/2026 21:06:49"
     },
-    "e95a1a0fc75b3ae6e08aa71b": {
-      "id": "e95a1a0fc75b3ae6e08aa71b",
-      "n": "TS ARAF",
-      "pn": 4410,
-      "u": "player4410",
+    "06b5252221d7c98319a5e9b4": {
+      "id": "06b5252221d7c98319a5e9b4",
+      "n": "রাফা",
+      "pn": 4629,
+      "u": "player4629",
+      "best": 2480,
+      "coins": 58,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797347334662,
+      "updatedAt": 1797347495105,
+      "registeredAtDhaka": "15/12/2026 21:08:54"
+    },
+    "dd1d01eabdeedbbd947281e4": {
+      "id": "dd1d01eabdeedbbd947281e4",
+      "n": "রাহিম",
+      "pn": 4630,
+      "u": "player4630",
       "best": 0,
       "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797347603056,
-      "updatedAt": 1797347603056,
-      "registeredAtDhaka": "15/12/2026 21:13:23"
+      "createdAt": 1797348062741,
+      "updatedAt": 1797348062741,
+      "registeredAtDhaka": "15/12/2026 21:21:02"
     }
   }
 }
