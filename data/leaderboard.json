@@ -47,15 +47,6 @@
       "sp": 0
     },
     {
-      "n": "Murtaza Jahangir",
-      "s": 26206,
-      "p": 29,
-      "a": "Lalbagh Fort",
-      "id": "01dc86f3df",
-      "pn": 1898,
-      "sp": 0
-    },
-    {
       "n": "MD. Abrar Faiyaz",
       "s": 24163,
       "p": 41,
@@ -161,15 +152,6 @@
       "a": "Uttara South",
       "id": "77dc88e48a",
       "pn": 3106,
-      "sp": 0
-    },
-    {
-      "n": "Milon",
-      "s": 15040,
-      "p": 46,
-      "a": "Pallabi",
-      "id": "78f53a9367",
-      "pn": 3904,
       "sp": 0
     },
     {
@@ -368,6 +350,15 @@
       "a": "Nilkhet",
       "id": "2eaf3592b0",
       "pn": 2801,
+      "sp": 0
+    },
+    {
+      "n": "Murtaza Jahangir",
+      "s": 7060,
+      "p": 25,
+      "a": "Haji Biriyani St",
+      "id": "01dc86f3df",
+      "pn": 1898,
       "sp": 0
     },
     {
@@ -755,6 +746,15 @@
       "a": "Lalbagh Fort",
       "id": "48d62f66cb",
       "pn": 1168,
+      "sp": 0
+    },
+    {
+      "n": "Washi",
+      "s": 2510,
+      "p": 26,
+      "a": "Katabon",
+      "id": "6e803aeb99",
+      "pn": 3654,
       "sp": 0
     },
     {
@@ -1273,15 +1273,6 @@
       "sp": 0
     },
     {
-      "n": "Murtaza Jahangir",
-      "s": 26206,
-      "p": 29,
-      "a": "Lalbagh Fort",
-      "id": "01dc86f3df",
-      "pn": 1898,
-      "sp": 0
-    },
-    {
       "n": "abir",
       "s": 24199,
       "p": 26,
@@ -1297,6 +1288,15 @@
       "a": "Shewrapara",
       "id": "aca237bf43",
       "pn": 3495,
+      "sp": 0
+    },
+    {
+      "n": "sabbir",
+      "s": 24105,
+      "p": 46,
+      "a": "Science Lab",
+      "id": "6e65f5ea34",
+      "pn": 45,
       "sp": 0
     }
   ]
