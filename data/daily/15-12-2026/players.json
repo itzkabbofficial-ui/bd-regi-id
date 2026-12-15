@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 31,
+  "totalRegistered": 32,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -468,6 +468,21 @@
       "createdAt": 1797314187376,
       "updatedAt": 1797314187376,
       "registeredAtDhaka": "15/12/2026 11:56:27"
+    },
+    "ad58cd4319da63c4223e798c": {
+      "id": "ad58cd4319da63c4223e798c",
+      "n": "Borenno/Bornil",
+      "pn": 3459,
+      "u": "player3459",
+      "best": 75210,
+      "coins": 61,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797314309163,
+      "updatedAt": 1797314309162,
+      "registeredAtDhaka": "15/12/2026 11:58:29"
     }
   }
 }
