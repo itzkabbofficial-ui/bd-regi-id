@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 81,
+  "totalRegistered": 82,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -1218,6 +1218,21 @@
       "createdAt": 1797350573032,
       "updatedAt": 1797350573032,
       "registeredAtDhaka": "15/12/2026 22:02:53"
+    },
+    "be2f13f0db160e0de6e678a8": {
+      "id": "be2f13f0db160e0de6e678a8",
+      "n": "Ariyan",
+      "pn": 4635,
+      "u": "player4635",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797350790635,
+      "updatedAt": 1797350790635,
+      "registeredAtDhaka": "15/12/2026 22:06:30"
     }
   }
 }
