@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 14,
+  "totalRegistered": 15,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -205,14 +205,29 @@
       "pn": 3111,
       "u": "player3111",
       "best": 18407,
-      "coins": 195,
+      "coins": 276,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797303038548,
-      "updatedAt": 1797304198003,
+      "updatedAt": 1797304540880,
       "registeredAtDhaka": "15/12/2026 08:50:38"
+    },
+    "5a46066288cf8c90417b67f1": {
+      "id": "5a46066288cf8c90417b67f1",
+      "n": "Fif",
+      "pn": 3112,
+      "u": "player3112",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797304655632,
+      "updatedAt": 1797304655632,
+      "registeredAtDhaka": "15/12/2026 09:17:35"
     }
   }
 }
