@@ -2,7 +2,7 @@
   "date": "15/12/2026",
   "dateKey": "15-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 56,
+  "totalRegistered": 57,
   "players": {
     "5831a0531323cb888dc5007a": {
       "id": "5831a0531323cb888dc5007a",
@@ -787,8 +787,8 @@
     "706734a25b96f6cdeccafe79": {
       "id": "706734a25b96f6cdeccafe79",
       "n": "meherob",
-      "pn": 4094,
-      "u": "player4094",
+      "pn": 4132,
+      "u": "player4132",
       "best": 435,
       "coins": 7,
       "spent": 0,
@@ -802,23 +802,23 @@
     "2bd7d1817d50d98efc480b1d": {
       "id": "2bd7d1817d50d98efc480b1d",
       "n": "Refat665",
-      "pn": 4095,
-      "u": "player4095",
+      "pn": 4133,
+      "u": "player4133",
       "best": 12710,
-      "coins": 176,
+      "coins": 166,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797336472851,
-      "updatedAt": 1797336845365,
+      "updatedAt": 1797336770177,
       "registeredAtDhaka": "15/12/2026 18:07:52"
     },
     "4c982260c5bd8a5b2a4cf51a": {
       "id": "4c982260c5bd8a5b2a4cf51a",
       "n": "সাইম",
-      "pn": 4096,
-      "u": "player4096",
+      "pn": 4134,
+      "u": "player4134",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -832,17 +832,32 @@
     "7dbda5235d5591c7834269a8": {
       "id": "7dbda5235d5591c7834269a8",
       "n": "BoldA",
-      "pn": 4097,
-      "u": "player4097",
-      "best": 2225,
-      "coins": 36,
+      "pn": 4135,
+      "u": "player4135",
+      "best": 0,
+      "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797336884641,
-      "updatedAt": 1797336884640,
-      "registeredAtDhaka": "15/12/2026 18:14:44"
+      "createdAt": 1797336779366,
+      "updatedAt": 1797336779366,
+      "registeredAtDhaka": "15/12/2026 18:12:59"
+    },
+    "2f217bdedef506f2dbc79ea6": {
+      "id": "2f217bdedef506f2dbc79ea6",
+      "n": "SHAHARIA",
+      "pn": 4136,
+      "u": "player4136",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797337872012,
+      "updatedAt": 1797337872012,
+      "registeredAtDhaka": "15/12/2026 18:31:12"
     }
   }
 }
