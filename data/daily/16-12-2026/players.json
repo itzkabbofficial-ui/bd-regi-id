@@ -54,14 +54,14 @@
       "n": "Abdullah",
       "pn": 5926,
       "u": "player5926",
-      "best": 1000,
-      "coins": 17,
+      "best": 6224,
+      "coins": 52,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797387379361,
-      "updatedAt": 1797387379360,
+      "updatedAt": 1797392012569,
       "registeredAtDhaka": "16/12/2026 08:16:19"
     },
     "f3dfe6d5a8499becb386281f": {
@@ -82,8 +82,8 @@
     "f6efb6c7173ab0db9d4111f4": {
       "id": "f6efb6c7173ab0db9d4111f4",
       "n": "মমম",
-      "pn": 6116,
-      "u": "player6116",
+      "pn": 6078,
+      "u": "player6078",
       "best": 280,
       "coins": 7,
       "spent": 0,
@@ -94,50 +94,50 @@
       "updatedAt": 1797389737299,
       "registeredAtDhaka": "16/12/2026 08:54:58"
     },
-    "12035946a9c745500f7af75f": {
-      "id": "12035946a9c745500f7af75f",
-      "n": "RAKIB",
-      "pn": 6117,
-      "u": "player6117",
+    "483234464a2a5a5b207c0f1c": {
+      "id": "483234464a2a5a5b207c0f1c",
+      "n": "জিললু",
+      "pn": 6079,
+      "u": "player6079",
       "best": 0,
       "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797392120140,
-      "updatedAt": 1797392120140,
-      "registeredAtDhaka": "16/12/2026 09:35:20"
+      "createdAt": 1797392043753,
+      "updatedAt": 1797392043753,
+      "registeredAtDhaka": "16/12/2026 09:34:03"
     },
-    "483234464a2a5a5b207c0f1c": {
-      "id": "483234464a2a5a5b207c0f1c",
-      "n": "জিললু",
-      "pn": 6118,
-      "u": "player6118",
-      "best": 1495,
-      "coins": 32,
+    "12035946a9c745500f7af75f": {
+      "id": "12035946a9c745500f7af75f",
+      "n": "RAKIB",
+      "pn": 6080,
+      "u": "player6080",
+      "best": 4658,
+      "coins": 44,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797392132880,
-      "updatedAt": 1797392178464,
-      "registeredAtDhaka": "16/12/2026 09:35:32"
+      "createdAt": 1797392220700,
+      "updatedAt": 1797392327530,
+      "registeredAtDhaka": "16/12/2026 09:37:00"
     },
-    "f92ab9c4577954752c1dfb31": {
-      "id": "f92ab9c4577954752c1dfb31",
-      "n": "Rx.Rayhan yt",
-      "pn": 6119,
-      "u": "player6119",
-      "best": 1140,
-      "coins": 20,
+    "745977511d915a772a912083": {
+      "id": "745977511d915a772a912083",
+      "n": "লামিয়া",
+      "pn": 6081,
+      "u": "player6081",
+      "best": 0,
+      "coins": 0,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797392796020,
-      "updatedAt": 1797392875906,
-      "registeredAtDhaka": "16/12/2026 09:46:36"
+      "createdAt": 1797392896826,
+      "updatedAt": 1797392896826,
+      "registeredAtDhaka": "16/12/2026 09:48:16"
     }
   }
 }
