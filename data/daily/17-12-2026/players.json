@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 3,
+  "totalRegistered": 4,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -48,6 +48,21 @@
       "createdAt": 1797446263470,
       "updatedAt": 1797446436261,
       "registeredAtDhaka": "17/12/2026 00:37:43"
+    },
+    "8b3598e308d8d16a2b63f5b1": {
+      "id": "8b3598e308d8d16a2b63f5b1",
+      "n": "Jihad",
+      "pn": 7073,
+      "u": "player7073",
+      "best": 585,
+      "coins": 13,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797446534260,
+      "updatedAt": 1797446590925,
+      "registeredAtDhaka": "17/12/2026 00:42:14"
     }
   }
 }
