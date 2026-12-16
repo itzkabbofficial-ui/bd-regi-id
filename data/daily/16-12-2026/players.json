@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 20,
+  "totalRegistered": 21,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -303,6 +303,21 @@
       "createdAt": 1797405535281,
       "updatedAt": 1797405535281,
       "registeredAtDhaka": "16/12/2026 13:18:55"
+    },
+    "4d5f94ba727c6a6badd7a500": {
+      "id": "4d5f94ba727c6a6badd7a500",
+      "n": "Sadat",
+      "pn": 6241,
+      "u": "player6241",
+      "best": 335,
+      "coins": 11,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797405571101,
+      "updatedAt": 1797405571101,
+      "registeredAtDhaka": "16/12/2026 13:19:31"
     }
   }
 }
