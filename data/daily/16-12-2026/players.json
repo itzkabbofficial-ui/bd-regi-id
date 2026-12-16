@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 22,
+  "totalRegistered": 23,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -333,6 +333,21 @@
       "createdAt": 1797404829235,
       "updatedAt": 1797404829235,
       "registeredAtDhaka": "16/12/2026 13:07:09"
+    },
+    "8c6382b83e89157e6d0677d3": {
+      "id": "8c6382b83e89157e6d0677d3",
+      "n": "Junayed Islam",
+      "pn": 6272,
+      "u": "player6272",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797404915992,
+      "updatedAt": 1797404915992,
+      "registeredAtDhaka": "16/12/2026 13:08:35"
     }
   }
 }
