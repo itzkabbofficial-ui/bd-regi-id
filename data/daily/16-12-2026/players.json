@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 38,
+  "totalRegistered": 39,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -573,6 +573,21 @@
       "createdAt": 1797414663711,
       "updatedAt": 1797414663711,
       "registeredAtDhaka": "16/12/2026 15:51:03"
+    },
+    "654f23ddc2bd94f3b994d19a": {
+      "id": "654f23ddc2bd94f3b994d19a",
+      "n": "Fayan",
+      "pn": 6423,
+      "u": "player6423",
+      "best": 690,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797414714281,
+      "updatedAt": 1797414714281,
+      "registeredAtDhaka": "16/12/2026 15:51:54"
     }
   }
 }
