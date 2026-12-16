@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 3,
+  "totalRegistered": 4,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -48,6 +48,21 @@
       "createdAt": 1797364098520,
       "updatedAt": 1797364160490,
       "registeredAtDhaka": "16/12/2026 01:48:18"
+    },
+    "c9fab89d5078e809f2d1b638": {
+      "id": "c9fab89d5078e809f2d1b638",
+      "n": "Nayeem",
+      "pn": 5964,
+      "u": "player5964",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797386588318,
+      "updatedAt": 1797386591166,
+      "registeredAtDhaka": "16/12/2026 08:03:08"
     }
   }
 }
