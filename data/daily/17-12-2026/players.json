@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 8,
+  "totalRegistered": 9,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -123,6 +123,21 @@
       "createdAt": 1797451641824,
       "updatedAt": 1797451712530,
       "registeredAtDhaka": "17/12/2026 02:07:21"
+    },
+    "43ba5880d73afc5dc0b86eef": {
+      "id": "43ba5880d73afc5dc0b86eef",
+      "n": "Mustafizur Rahma",
+      "pn": 7256,
+      "u": "player7256",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797453623482,
+      "updatedAt": 1797453623482,
+      "registeredAtDhaka": "17/12/2026 02:40:23"
     }
   }
 }
