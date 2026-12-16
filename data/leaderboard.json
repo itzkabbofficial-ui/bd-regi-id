@@ -65,6 +65,15 @@
       "sp": 0
     },
     {
+      "n": "MD Masrur Saif",
+      "s": 30328,
+      "p": 68,
+      "a": "Haji Biriyani St",
+      "id": "7762e3f833",
+      "pn": 6271,
+      "sp": 0
+    },
+    {
       "n": "MD. Abrar Faiyaz",
       "s": 24163,
       "p": 41,
@@ -341,15 +350,6 @@
       "a": "Gulshan 1",
       "id": "5c760e1e9a",
       "pn": 1709,
-      "sp": 0
-    },
-    {
-      "n": "MD Masrur Saif",
-      "s": 9901,
-      "p": 36,
-      "a": "Chawkbazar",
-      "id": "7762e3f833",
-      "pn": 6271,
       "sp": 0
     },
     {
@@ -1750,12 +1750,12 @@
       "sp": 0
     },
     {
-      "n": "abir",
-      "s": 24199,
-      "p": 26,
-      "a": "Jajira End",
-      "id": "ed16c0a53f",
-      "pn": 4,
+      "n": "MD Masrur Saif",
+      "s": 30328,
+      "p": 68,
+      "a": "Haji Biriyani St",
+      "id": "7762e3f833",
+      "pn": 6271,
       "sp": 0
     }
   ]
