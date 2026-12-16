@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 1,
+  "totalRegistered": 2,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -18,6 +18,21 @@
       "createdAt": 1797444124298,
       "updatedAt": 1797444397339,
       "registeredAtDhaka": "17/12/2026 00:02:04"
+    },
+    "3ea825553be02ae28fecf43a": {
+      "id": "3ea825553be02ae28fecf43a",
+      "n": "Arafat Ali",
+      "pn": 7033,
+      "u": "player7033",
+      "best": 1490,
+      "coins": 11,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797445246058,
+      "updatedAt": 1797445246056,
+      "registeredAtDhaka": "17/12/2026 00:20:46"
     }
   }
 }
