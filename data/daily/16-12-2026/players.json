@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 11,
+  "totalRegistered": 12,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -168,6 +168,21 @@
       "createdAt": 1797396883850,
       "updatedAt": 1797397207280,
       "registeredAtDhaka": "16/12/2026 10:54:43"
+    },
+    "75ee7e9da5ea0736dd93f9f6": {
+      "id": "75ee7e9da5ea0736dd93f9f6",
+      "n": "Bnl Robiul",
+      "pn": 6194,
+      "u": "player6194",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797397331875,
+      "updatedAt": 1797397331875,
+      "registeredAtDhaka": "16/12/2026 11:02:11"
     }
   }
 }
