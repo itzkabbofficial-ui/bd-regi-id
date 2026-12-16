@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 69,
+  "totalRegistered": 70,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -1015,13 +1015,13 @@
       "pn": 6772,
       "u": "player6772",
       "best": 4526,
-      "coins": 84,
+      "coins": 104,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797438623732,
-      "updatedAt": 1797439302739,
+      "updatedAt": 1797439369660,
       "registeredAtDhaka": "16/12/2026 22:30:23"
     },
     "09f859c052c2e4fa22684dc9": {
@@ -1038,6 +1038,21 @@
       "createdAt": 1797439062173,
       "updatedAt": 1797439062173,
       "registeredAtDhaka": "16/12/2026 22:37:42"
+    },
+    "fc5ffe86ed21fc123c67b811": {
+      "id": "fc5ffe86ed21fc123c67b811",
+      "n": "Bhai Muhammad",
+      "pn": 6876,
+      "u": "player6876",
+      "best": 1025,
+      "coins": 17,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797440112555,
+      "updatedAt": 1797440112555,
+      "registeredAtDhaka": "16/12/2026 22:55:12"
     }
   }
 }
