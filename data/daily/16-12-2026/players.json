@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 13,
+  "totalRegistered": 14,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -189,15 +189,30 @@
       "n": "Rehan",
       "pn": 6157,
       "u": "player6157",
-      "best": 1195,
-      "coins": 29,
+      "best": 7595,
+      "coins": 99,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797397837785,
-      "updatedAt": 1797397953435,
+      "updatedAt": 1797398372646,
       "registeredAtDhaka": "16/12/2026 11:10:37"
+    },
+    "14a2e69b12f1a54d8961732c": {
+      "id": "14a2e69b12f1a54d8961732c",
+      "n": "$RAIHAN$",
+      "pn": 6158,
+      "u": "player6158",
+      "best": 4777,
+      "coins": 38,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797398806392,
+      "updatedAt": 1797398806392,
+      "registeredAtDhaka": "16/12/2026 11:26:46"
     }
   }
 }
