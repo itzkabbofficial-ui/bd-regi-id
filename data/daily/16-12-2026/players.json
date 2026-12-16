@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 21,
+  "totalRegistered": 22,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -318,6 +318,21 @@
       "createdAt": 1797404747137,
       "updatedAt": 1797404747137,
       "registeredAtDhaka": "16/12/2026 13:05:47"
+    },
+    "b156356957a323cf3ba3856f": {
+      "id": "b156356957a323cf3ba3856f",
+      "n": "MD Masrur Saif",
+      "pn": 6271,
+      "u": "player6271",
+      "best": 9901,
+      "coins": 36,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797404829235,
+      "updatedAt": 1797404829235,
+      "registeredAtDhaka": "16/12/2026 13:07:09"
     }
   }
 }
