@@ -119,6 +119,15 @@
       "sp": 0
     },
     {
+      "n": "KAYUOM",
+      "s": 21758,
+      "p": 80,
+      "a": "Dhanmondi 27",
+      "id": "ec333c0ce3",
+      "pn": 6956,
+      "sp": 0
+    },
+    {
       "n": "Sha Poran",
       "s": 20564,
       "p": 71,
@@ -1790,15 +1799,6 @@
       "a": "Shahbag",
       "id": "aecbb68fe3",
       "pn": 2991,
-      "sp": 0
-    },
-    {
-      "n": "Afjal",
-      "s": 655,
-      "p": 18,
-      "a": "Sadarghat",
-      "id": "7bfc112edd",
-      "pn": 70,
       "sp": 0
     }
   ],
