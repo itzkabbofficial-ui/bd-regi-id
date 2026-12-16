@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 26,
+  "totalRegistered": 27,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -393,6 +393,21 @@
       "createdAt": 1797407088776,
       "updatedAt": 1797407088776,
       "registeredAtDhaka": "16/12/2026 13:44:48"
+    },
+    "8615cccf99229eab88669dc1": {
+      "id": "8615cccf99229eab88669dc1",
+      "n": "Abubokkar bapery",
+      "pn": 6276,
+      "u": "player6276",
+      "best": 230,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797407117022,
+      "updatedAt": 1797407117022,
+      "registeredAtDhaka": "16/12/2026 13:45:17"
     }
   }
 }
