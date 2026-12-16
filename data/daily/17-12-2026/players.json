@@ -4,20 +4,20 @@
   "timezone": "Asia/Dhaka (UTC+6)",
   "totalRegistered": 1,
   "players": {
-    "6712dd3a9c1312bdc4a00f7f": {
-      "id": "6712dd3a9c1312bdc4a00f7f",
-      "n": "KAYUOM",
-      "pn": 6956,
-      "u": "player6956",
-      "best": 21758,
-      "coins": 80,
+    "3ea825553be02ae28fecf43a": {
+      "id": "3ea825553be02ae28fecf43a",
+      "n": "Arafat Ali",
+      "pn": 6881,
+      "u": "player6881",
+      "best": 2290,
+      "coins": 27,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797444124298,
-      "updatedAt": 1797444397339,
-      "registeredAtDhaka": "17/12/2026 00:02:04"
+      "createdAt": 1797444753614,
+      "updatedAt": 1797444886209,
+      "registeredAtDhaka": "17/12/2026 00:12:33"
     }
   }
 }
