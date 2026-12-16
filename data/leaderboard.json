@@ -1352,15 +1352,6 @@
       "sp": 0
     },
     {
-      "n": "Bhai Muhammad",
-      "s": 1980,
-      "p": 25,
-      "a": "Shahbag",
-      "id": "80df6c2fcf",
-      "pn": 6914,
-      "sp": 0
-    },
-    {
       "n": "TAWHID",
       "s": 1840,
       "p": 25,
@@ -1466,6 +1457,15 @@
       "a": "Katabon",
       "id": "77c7d3e799",
       "pn": 6118,
+      "sp": 0
+    },
+    {
+      "n": "MD.RIFAT HOSSAIN",
+      "s": 1495,
+      "p": 28,
+      "a": "Shahbag",
+      "id": "669b72612a",
+      "pn": 6840,
       "sp": 0
     },
     {
@@ -1586,15 +1586,6 @@
       "sp": 0
     },
     {
-      "n": "mrabiruzzamanabi",
-      "s": 1040,
-      "p": 17,
-      "a": "Gulistan",
-      "id": "3c1c5bba46",
-      "pn": 6917,
-      "sp": 0
-    },
-    {
       "n": "Abdullah",
       "s": 1000,
       "p": 17,
@@ -1700,6 +1691,15 @@
       "a": "Shahbag",
       "id": "78c152b075",
       "pn": 2198,
+      "sp": 0
+    },
+    {
+      "n": "Bhai Muhammad",
+      "s": 735,
+      "p": 14,
+      "a": "Shahbag",
+      "id": "80df6c2fcf",
+      "pn": 6838,
       "sp": 0
     },
     {
