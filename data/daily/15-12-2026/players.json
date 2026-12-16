@@ -819,14 +819,14 @@
       "n": "সাইম",
       "pn": 4096,
       "u": "player4096",
-      "best": 60,
+      "best": 550,
       "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797336606951,
-      "updatedAt": 1797392324490,
+      "updatedAt": 1797392366047,
       "registeredAtDhaka": "15/12/2026 18:10:06"
     },
     "7dbda5235d5591c7834269a8": {
@@ -985,13 +985,13 @@
       "pn": 4401,
       "u": "player4401",
       "best": 450,
-      "coins": 38,
+      "coins": 31,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797342937493,
-      "updatedAt": 1797390996242,
+      "updatedAt": 1797350746649,
       "registeredAtDhaka": "15/12/2026 19:55:37"
     },
     "e4b15febd05fce09cbc35122": {
