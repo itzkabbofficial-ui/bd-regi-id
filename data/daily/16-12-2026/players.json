@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 15,
+  "totalRegistered": 16,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -219,15 +219,30 @@
       "n": "Gulululiluluuulalaa",
       "pn": 6159,
       "u": "player6159",
-      "best": 1210,
-      "coins": 24,
+      "best": 2005,
+      "coins": 51,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797399954601,
-      "updatedAt": 1797399990117,
+      "updatedAt": 1797400079015,
       "registeredAtDhaka": "16/12/2026 11:45:54"
+    },
+    "04e9d98322c5ee64e7007cd6": {
+      "id": "04e9d98322c5ee64e7007cd6",
+      "n": "Fahhhhhhhh",
+      "pn": 6160,
+      "u": "player6160",
+      "best": 730,
+      "coins": 14,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797400150654,
+      "updatedAt": 1797400150654,
+      "registeredAtDhaka": "16/12/2026 11:49:10"
     }
   }
 }
