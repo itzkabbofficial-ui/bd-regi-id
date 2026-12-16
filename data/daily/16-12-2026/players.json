@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 64,
+  "totalRegistered": 65,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -963,6 +963,21 @@
       "createdAt": 1797432454510,
       "updatedAt": 1797432485605,
       "registeredAtDhaka": "16/12/2026 20:47:34"
+    },
+    "467fb44c1aa8da239c93f860": {
+      "id": "467fb44c1aa8da239c93f860",
+      "n": "Rayhan Khan Jibo",
+      "pn": 6693,
+      "u": "player6693",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797432924491,
+      "updatedAt": 1797432924491,
+      "registeredAtDhaka": "16/12/2026 20:55:24"
     }
   }
 }
