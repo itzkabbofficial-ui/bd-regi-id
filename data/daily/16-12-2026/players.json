@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 9,
+  "totalRegistered": 10,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -138,6 +138,21 @@
       "createdAt": 1797392796020,
       "updatedAt": 1797392998704,
       "registeredAtDhaka": "16/12/2026 09:46:36"
+    },
+    "b7b9ac38390db71ea209a94e": {
+      "id": "b7b9ac38390db71ea209a94e",
+      "n": "Nafu",
+      "pn": 6120,
+      "u": "player6120",
+      "best": 695,
+      "coins": 12,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797393525697,
+      "updatedAt": 1797393525696,
+      "registeredAtDhaka": "16/12/2026 09:58:45"
     }
   }
 }
