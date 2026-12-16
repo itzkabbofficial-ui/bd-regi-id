@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 41,
+  "totalRegistered": 42,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -618,6 +618,21 @@
       "createdAt": 1797416767121,
       "updatedAt": 1797416767121,
       "registeredAtDhaka": "16/12/2026 16:26:07"
+    },
+    "3ca75cae7863758d472b0559": {
+      "id": "3ca75cae7863758d472b0559",
+      "n": "অর্ঘ্য সরকার",
+      "pn": 6394,
+      "u": "player6394",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797416850210,
+      "updatedAt": 1797416850210,
+      "registeredAtDhaka": "16/12/2026 16:27:30"
     }
   }
 }
