@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 76,
+  "totalRegistered": 77,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -1134,15 +1134,30 @@
       "n": "Mahin",
       "pn": 6953,
       "u": "player6953",
-      "best": 290,
-      "coins": 7,
+      "best": 4343,
+      "coins": 63,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797443191415,
-      "updatedAt": 1797443234112,
+      "updatedAt": 1797443323963,
       "registeredAtDhaka": "16/12/2026 23:46:31"
+    },
+    "2da33504d05025e620be03c9": {
+      "id": "2da33504d05025e620be03c9",
+      "n": "Blitz",
+      "pn": 6954,
+      "u": "player6954",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797443354208,
+      "updatedAt": 1797443354208,
+      "registeredAtDhaka": "16/12/2026 23:49:14"
     }
   }
 }
