@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 5,
+  "totalRegistered": 6,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -78,6 +78,21 @@
       "createdAt": 1797448497349,
       "updatedAt": 1797448700188,
       "registeredAtDhaka": "17/12/2026 01:14:57"
+    },
+    "93c018104933efff1e34095c": {
+      "id": "93c018104933efff1e34095c",
+      "n": "Raju",
+      "pn": 7148,
+      "u": "player7148",
+      "best": 220,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797449659193,
+      "updatedAt": 1797449659193,
+      "registeredAtDhaka": "17/12/2026 01:34:19"
     }
   }
 }
