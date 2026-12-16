@@ -560,6 +560,15 @@
       "sp": 0
     },
     {
+      "n": "Joydev",
+      "s": 6500,
+      "p": 33,
+      "a": "New Market",
+      "id": "c2fea93a6c",
+      "pn": 6575,
+      "sp": 0
+    },
+    {
       "n": "Abubokkar bapery",
       "s": 6460,
       "p": 36,
@@ -1790,15 +1799,6 @@
       "a": "Mirpur 10",
       "id": "8abe4aaf98",
       "pn": 6155,
-      "sp": 0
-    },
-    {
-      "n": "abdullah",
-      "s": 330,
-      "p": 7,
-      "a": "Shahbag",
-      "id": "25ee2cfdbc",
-      "pn": 1967,
       "sp": 0
     }
   ],
