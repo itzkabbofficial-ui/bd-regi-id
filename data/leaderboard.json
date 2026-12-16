@@ -416,6 +416,15 @@
       "sp": 0
     },
     {
+      "n": "Yfhuddhudgyfjudg",
+      "s": 10425,
+      "p": 24,
+      "a": "New Market",
+      "id": "b85fcdd838",
+      "pn": 7072,
+      "sp": 0
+    },
+    {
       "n": "arif",
       "s": 10228,
       "p": 36,
@@ -1790,15 +1799,6 @@
       "a": "Sadarghat",
       "id": "7bfc112edd",
       "pn": 70,
-      "sp": 0
-    },
-    {
-      "n": "Sound",
-      "s": 640,
-      "p": 8,
-      "a": "Mirpur 10",
-      "id": "d71b74f8fb",
-      "pn": 1759,
       "sp": 0
     }
   ],
