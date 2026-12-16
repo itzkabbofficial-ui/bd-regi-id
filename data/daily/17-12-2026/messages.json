@@ -1,0 +1,28 @@
+{
+  "date": "17/12/2026",
+  "dateKey": "17-12-2026",
+  "timezone": "Asia/Dhaka (UTC+6)",
+  "totalMessages": 1,
+  "messages": [
+    {
+      "id": 40,
+      "uid": "6c10ec7740a79691d9e71c47",
+      "pn": 7522,
+      "u": "player7522",
+      "n": "SAYEM",
+      "av": "",
+      "t": "🙂🙂",
+      "ts": 1797461190,
+      "sentAtDhaka": "17/12/2026 04:46:30",
+      "sp": 0,
+      "replyTo": null,
+      "mentionUids": [],
+      "mentionNames": [],
+      "rx": {},
+      "ed": 0,
+      "editedAt": 0,
+      "deleted": 0,
+      "ver": 1797461190876
+    }
+  ]
+}
