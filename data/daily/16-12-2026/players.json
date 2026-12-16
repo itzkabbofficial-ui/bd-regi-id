@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 31,
+  "totalRegistered": 32,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -442,8 +442,8 @@
     "5af087b7f5ed7a983000f3cb": {
       "id": "5af087b7f5ed7a983000f3cb",
       "n": "Sami",
-      "pn": 6382,
-      "u": "player6382",
+      "pn": 6344,
+      "u": "player6344",
       "best": 1105,
       "coins": 30,
       "spent": 0,
@@ -454,20 +454,35 @@
       "updatedAt": 1797410066230,
       "registeredAtDhaka": "16/12/2026 14:30:16"
     },
-    "34c5d7d57aca248808206aa3": {
-      "id": "34c5d7d57aca248808206aa3",
-      "n": "Alif",
-      "pn": 6383,
-      "u": "player6383",
-      "best": 675,
-      "coins": 11,
+    "a3a0aa48f1631c1e984cdcf2": {
+      "id": "a3a0aa48f1631c1e984cdcf2",
+      "n": "Aniruddha Sarker",
+      "pn": 6345,
+      "u": "player6345",
+      "best": 27771,
+      "coins": 59,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797410677665,
-      "updatedAt": 1797410677664,
-      "registeredAtDhaka": "16/12/2026 14:44:37"
+      "createdAt": 1797410304403,
+      "updatedAt": 1797410304403,
+      "registeredAtDhaka": "16/12/2026 14:38:24"
+    },
+    "26bd4e6f8c52b3d928d4ee29": {
+      "id": "26bd4e6f8c52b3d928d4ee29",
+      "n": "Sk",
+      "pn": 6346,
+      "u": "player6346",
+      "best": 1085,
+      "coins": 18,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797410759716,
+      "updatedAt": 1797410759716,
+      "registeredAtDhaka": "16/12/2026 14:45:59"
     }
   }
 }
