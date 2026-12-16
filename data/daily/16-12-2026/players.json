@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 72,
+  "totalRegistered": 73,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -1083,6 +1083,21 @@
       "createdAt": 1797440793455,
       "updatedAt": 1797440793454,
       "registeredAtDhaka": "16/12/2026 23:06:33"
+    },
+    "1c38ce497c83d7cacc1ec4c3": {
+      "id": "1c38ce497c83d7cacc1ec4c3",
+      "n": "mrabiruzzamanabi",
+      "pn": 6917,
+      "u": "player6917",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797441202839,
+      "updatedAt": 1797441202839,
+      "registeredAtDhaka": "16/12/2026 23:13:22"
     }
   }
 }
