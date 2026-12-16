@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 9,
+  "totalRegistered": 10,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -127,8 +127,8 @@
     "43ba5880d73afc5dc0b86eef": {
       "id": "43ba5880d73afc5dc0b86eef",
       "n": "Mustafizur Rahma",
-      "pn": 7484,
-      "u": "player7484",
+      "pn": 7446,
+      "u": "player7446",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -138,6 +138,21 @@
       "createdAt": 1797453623482,
       "updatedAt": 1797453623482,
       "registeredAtDhaka": "17/12/2026 02:40:23"
+    },
+    "6c10ec7740a79691d9e71c47": {
+      "id": "6c10ec7740a79691d9e71c47",
+      "n": "SAYEM",
+      "pn": 7522,
+      "u": "player7522",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797460761980,
+      "updatedAt": 1797460761980,
+      "registeredAtDhaka": "17/12/2026 04:39:21"
     }
   }
 }
