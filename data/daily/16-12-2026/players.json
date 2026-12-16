@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 51,
+  "totalRegistered": 52,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -768,6 +768,21 @@
       "createdAt": 1797423876610,
       "updatedAt": 1797423876610,
       "registeredAtDhaka": "16/12/2026 18:24:36"
+    },
+    "cd5484e83403de158c348e5b": {
+      "id": "cd5484e83403de158c348e5b",
+      "n": "Farhan Mahmud Kh",
+      "pn": 6576,
+      "u": "player6576",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797423880226,
+      "updatedAt": 1797423880226,
+      "registeredAtDhaka": "16/12/2026 18:24:40"
     }
   }
 }
