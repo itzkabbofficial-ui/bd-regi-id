@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 45,
+  "totalRegistered": 46,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -678,6 +678,21 @@
       "createdAt": 1797418735518,
       "updatedAt": 1797418735518,
       "registeredAtDhaka": "16/12/2026 16:58:55"
+    },
+    "3a262e59c57c20001613d04b": {
+      "id": "3a262e59c57c20001613d04b",
+      "n": "Ibrahim",
+      "pn": 6496,
+      "u": "player6496",
+      "best": 4310,
+      "coins": 43,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797419139689,
+      "updatedAt": 1797419139688,
+      "registeredAtDhaka": "16/12/2026 17:05:39"
     }
   }
 }
