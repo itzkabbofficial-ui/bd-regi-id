@@ -722,15 +722,6 @@
       "sp": 0
     },
     {
-      "n": "Kuddus",
-      "s": 4066,
-      "p": 34,
-      "a": "Katabon",
-      "id": "2b8e93f4ac",
-      "pn": 6199,
-      "sp": 0
-    },
-    {
       "n": "Hshgdhdus",
       "s": 3970,
       "p": 49,
@@ -863,15 +854,6 @@
       "a": "Nilkhet",
       "id": "83beb992ce",
       "pn": 2197,
-      "sp": 0
-    },
-    {
-      "n": "SALAUDDIN Sk",
-      "s": 3150,
-      "p": 18,
-      "a": "Padma Bridge",
-      "id": "f28fbb7c86",
-      "pn": 6200,
       "sp": 0
     },
     {
@@ -1277,6 +1259,24 @@
       "a": "Shahbag",
       "id": "1ba0b46dc8",
       "pn": 3650,
+      "sp": 0
+    },
+    {
+      "n": "Shobuj mia",
+      "s": 1195,
+      "p": 16,
+      "a": "Sadarghat",
+      "id": "0f5c726063",
+      "pn": 15,
+      "sp": 0
+    },
+    {
+      "n": "Kuddus",
+      "s": 1165,
+      "p": 9,
+      "a": "Shahbag",
+      "id": "2b8e93f4ac",
+      "pn": 6199,
       "sp": 0
     },
     {
