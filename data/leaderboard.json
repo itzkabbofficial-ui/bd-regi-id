@@ -102,11 +102,11 @@
     },
     {
       "n": "MD. Abrar Faiyaz",
-      "s": 24163,
-      "p": 41,
-      "a": "Shewrapara",
+      "s": 25375,
+      "p": 38,
+      "a": "Kazipara",
       "id": "aca237bf43",
-      "pn": 3495,
+      "pn": 6657,
       "sp": 0
     },
     {
@@ -200,15 +200,6 @@
       "sp": 0
     },
     {
-      "n": "Xxx",
-      "s": 17566,
-      "p": 31,
-      "a": "Gulshan 2",
-      "id": "d95e83e391",
-      "pn": 6726,
-      "sp": 0
-    },
-    {
       "n": "Nabila",
       "s": 17256,
       "p": 35,
@@ -296,6 +287,15 @@
       "a": "New Market",
       "id": "8ff66ba968",
       "pn": 4095,
+      "sp": 0
+    },
+    {
+      "n": "Rayhan Khan Jibo",
+      "s": 12081,
+      "p": 62,
+      "a": "New Market",
+      "id": "2ca5af065a",
+      "pn": 6693,
       "sp": 0
     },
     {
@@ -398,6 +398,15 @@
       "sp": 0
     },
     {
+      "n": "Tanjila Tanna",
+      "s": 10890,
+      "p": 69,
+      "a": "Marine Drive",
+      "id": "65c6fa78e4",
+      "pn": 6669,
+      "sp": 0
+    },
+    {
       "n": "Samantha Neha",
       "s": 10816,
       "p": 23,
@@ -431,6 +440,15 @@
       "a": "Science Lab",
       "id": "c2fea93a6c",
       "pn": 6610,
+      "sp": 0
+    },
+    {
+      "n": "Alif",
+      "s": 9615,
+      "p": 7,
+      "a": "Science Lab",
+      "id": "a3bc77f5db",
+      "pn": 6421,
       "sp": 0
     },
     {
@@ -485,6 +503,15 @@
       "a": "Nilkhet",
       "id": "62d52d98c3",
       "pn": 4403,
+      "sp": 0
+    },
+    {
+      "n": "Rthitg",
+      "s": 8666,
+      "p": 39,
+      "a": "New Market",
+      "id": "6ec7e19342",
+      "pn": 6691,
       "sp": 0
     },
     {
@@ -578,15 +605,6 @@
       "sp": 0
     },
     {
-      "n": "Rafipr",
-      "s": 7073,
-      "p": 24,
-      "a": "Nilkhet",
-      "id": "67eba39a54",
-      "pn": 6611,
-      "sp": 0
-    },
-    {
       "n": "Murtaza Jahangir",
       "s": 7060,
       "p": 25,
@@ -614,12 +632,12 @@
       "sp": 0
     },
     {
-      "n": "ahnaf",
-      "s": 6578,
-      "p": 35,
-      "a": "Bhanga Circle",
-      "id": "a7e23daec9",
-      "pn": 6728,
+      "n": "Rafipr",
+      "s": 6735,
+      "p": 28,
+      "a": "Nilkhet",
+      "id": "67eba39a54",
+      "pn": 6611,
       "sp": 0
     },
     {
@@ -656,15 +674,6 @@
       "a": "Bhanga Circle",
       "id": "20d3f3c653",
       "pn": 1624,
-      "sp": 0
-    },
-    {
-      "n": "Tanjila Tanna",
-      "s": 6225,
-      "p": 59,
-      "a": "Bhanga Circle",
-      "id": "65c6fa78e4",
-      "pn": 6593,
       "sp": 0
     },
     {
@@ -794,6 +803,15 @@
       "sp": 0
     },
     {
+      "n": "Sjurje",
+      "s": 5165,
+      "p": 25,
+      "a": "Police Plaza",
+      "id": "98e8e984e7",
+      "pn": 6689,
+      "sp": 0
+    },
+    {
       "n": "Gou",
       "s": 5160,
       "p": 49,
@@ -893,12 +911,12 @@
       "sp": 0
     },
     {
-      "n": "TAFSIRBRO1234567",
-      "s": 4295,
-      "p": 34,
+      "n": "jaber",
+      "s": 4335,
+      "p": 35,
       "a": "Katabon",
-      "id": "9a3860bcdf",
-      "pn": 76,
+      "id": "263b4090a3",
+      "pn": 6686,
       "sp": 0
     },
     {
@@ -1073,6 +1091,15 @@
       "sp": 0
     },
     {
+      "n": "Jitu",
+      "s": 3175,
+      "p": 9,
+      "a": "Katabon",
+      "id": "58bd61f30f",
+      "pn": 6690,
+      "sp": 0
+    },
+    {
       "n": "tesla slapper ga",
       "s": 3140,
       "p": 36,
@@ -1088,6 +1115,15 @@
       "a": "Katabon",
       "id": "5cb0ac9cdd",
       "pn": 4170,
+      "sp": 0
+    },
+    {
+      "n": "Jawra",
+      "s": 3105,
+      "p": 23,
+      "a": "Hatirjheel",
+      "id": "ecf2b684d9",
+      "pn": 5097,
       "sp": 0
     },
     {
@@ -1190,15 +1226,6 @@
       "sp": 0
     },
     {
-      "n": "Sjurje",
-      "s": 2525,
-      "p": 25,
-      "a": "Shahbag",
-      "id": "98e8e984e7",
-      "pn": 5019,
-      "sp": 0
-    },
-    {
       "n": "Ghcjfcc",
       "s": 2520,
       "p": 24,
@@ -1268,6 +1295,15 @@
       "a": "Katabon",
       "id": "7f4e25ee62",
       "pn": 2084,
+      "sp": 0
+    },
+    {
+      "n": "Ikram",
+      "s": 2275,
+      "p": 22,
+      "a": "Katabon",
+      "id": "68fc5f11bc",
+      "pn": 6688,
       "sp": 0
     },
     {
@@ -1496,6 +1532,15 @@
       "sp": 0
     },
     {
+      "n": "ARAFAT",
+      "s": 1310,
+      "p": 18,
+      "a": "Shahbag",
+      "id": "26c8ba0dd7",
+      "pn": 11,
+      "sp": 0
+    },
+    {
       "n": "Alif",
       "s": 1255,
       "p": 15,
@@ -1538,15 +1583,6 @@
       "a": "Shahbag",
       "id": "2b8e93f4ac",
       "pn": 6199,
-      "sp": 0
-    },
-    {
-      "n": "Liman juju",
-      "s": 1160,
-      "p": 7,
-      "a": "National Parliament",
-      "id": "2c56d5c80d",
-      "pn": 6768,
       "sp": 0
     },
     {
@@ -1613,24 +1649,6 @@
       "sp": 0
     },
     {
-      "n": "Onik",
-      "s": 940,
-      "p": 17,
-      "a": "Shahbag",
-      "id": "4590cca955",
-      "pn": 6769,
-      "sp": 0
-    },
-    {
-      "n": "গগ",
-      "s": 900,
-      "p": 21,
-      "a": "Shahbag",
-      "id": "d1b9aadbc0",
-      "pn": 6767,
-      "sp": 0
-    },
-    {
       "n": "Rapsan",
       "s": 825,
       "p": 15,
@@ -1685,33 +1703,6 @@
       "sp": 0
     },
     {
-      "n": "Ikram",
-      "s": 695,
-      "p": 10,
-      "a": "Shahbag",
-      "id": "68fc5f11bc",
-      "pn": 6724,
-      "sp": 0
-    },
-    {
-      "n": "Ador",
-      "s": 695,
-      "p": 18,
-      "a": "Shahbag",
-      "id": "f4ad91dbfc",
-      "pn": 6770,
-      "sp": 0
-    },
-    {
-      "n": "Alif",
-      "s": 675,
-      "p": 11,
-      "a": "Shahbag",
-      "id": "a3bc77f5db",
-      "pn": 6383,
-      "sp": 0
-    },
-    {
       "n": "আকসি্র",
       "s": 655,
       "p": 10,
@@ -1757,21 +1748,21 @@
       "sp": 0
     },
     {
-      "n": "ashfaq uddin ahm",
-      "s": 605,
-      "p": 7,
-      "a": "Shahbag",
-      "id": "5e809e53c4",
-      "pn": 6274,
-      "sp": 0
-    },
-    {
       "n": "Farhana Easmin Taman",
       "s": 555,
       "p": 7,
       "a": "Shahbag",
       "id": "b95aa9fae6",
       "pn": 6389,
+      "sp": 0
+    },
+    {
+      "n": "ashfaq uddin ahm",
+      "s": 550,
+      "p": 13,
+      "a": "Shahbag",
+      "id": "5e809e53c4",
+      "pn": 6274,
       "sp": 0
     },
     {
@@ -1799,6 +1790,15 @@
       "a": "Sadarghat",
       "id": "a3d21f48ba",
       "pn": 1547,
+      "sp": 0
+    },
+    {
+      "n": "MD Naim",
+      "s": 465,
+      "p": 7,
+      "a": "Shahbag",
+      "id": "a69f9f4d32",
+      "pn": 979,
       "sp": 0
     }
   ],
