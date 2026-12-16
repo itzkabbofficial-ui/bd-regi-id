@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 30,
+  "totalRegistered": 31,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -453,6 +453,21 @@
       "createdAt": 1797408409320,
       "updatedAt": 1797408462520,
       "registeredAtDhaka": "16/12/2026 14:06:49"
+    },
+    "a3a0aa48f1631c1e984cdcf2": {
+      "id": "a3a0aa48f1631c1e984cdcf2",
+      "n": "Aniruddha Sarker",
+      "pn": 6280,
+      "u": "player6280",
+      "best": 2730,
+      "coins": 26,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797409618141,
+      "updatedAt": 1797409618141,
+      "registeredAtDhaka": "16/12/2026 14:26:58"
     }
   }
 }
