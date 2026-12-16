@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 12,
+  "totalRegistered": 13,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -183,6 +183,21 @@
       "createdAt": 1797397331875,
       "updatedAt": 1797397331875,
       "registeredAtDhaka": "16/12/2026 11:02:11"
+    },
+    "57ef113ccfe6c7b287c841ca": {
+      "id": "57ef113ccfe6c7b287c841ca",
+      "n": "Farhana Easmin Taman",
+      "pn": 6195,
+      "u": "player6195",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797397392240,
+      "updatedAt": 1797397392240,
+      "registeredAtDhaka": "16/12/2026 11:03:12"
     }
   }
 }
