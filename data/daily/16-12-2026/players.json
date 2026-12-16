@@ -385,13 +385,13 @@
       "pn": 6275,
       "u": "player6275",
       "best": 1990,
-      "coins": 66,
+      "coins": 86,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797407088776,
-      "updatedAt": 1797407273555,
+      "updatedAt": 1797407358826,
       "registeredAtDhaka": "16/12/2026 13:44:48"
     },
     "8615cccf99229eab88669dc1": {
@@ -430,13 +430,13 @@
       "pn": 6278,
       "u": "player6278",
       "best": 1680,
-      "coins": 52,
+      "coins": 32,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797407155765,
-      "updatedAt": 1797407352914,
+      "updatedAt": 1797407281424,
       "registeredAtDhaka": "16/12/2026 13:45:55"
     }
   }
