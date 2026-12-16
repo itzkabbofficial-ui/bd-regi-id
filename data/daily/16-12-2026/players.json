@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 22,
+  "totalRegistered": 23,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -333,6 +333,21 @@
       "createdAt": 1797406273905,
       "updatedAt": 1797406273905,
       "registeredAtDhaka": "16/12/2026 13:31:13"
+    },
+    "2f217bdedef506f2dbc79ea6": {
+      "id": "2f217bdedef506f2dbc79ea6",
+      "n": "SHAHARIA",
+      "pn": 6243,
+      "u": "player6243",
+      "best": 90,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797406397485,
+      "updatedAt": 1797406397485,
+      "registeredAtDhaka": "16/12/2026 13:33:17"
     }
   }
 }
