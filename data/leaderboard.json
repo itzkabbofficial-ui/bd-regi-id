@@ -614,6 +614,15 @@
       "sp": 0
     },
     {
+      "n": "ahnaf",
+      "s": 6578,
+      "p": 35,
+      "a": "Bhanga Circle",
+      "id": "a7e23daec9",
+      "pn": 6728,
+      "sp": 0
+    },
+    {
       "n": "Abubokkar bapery",
       "s": 6460,
       "p": 36,
@@ -1790,15 +1799,6 @@
       "a": "Mawa Ghat",
       "id": "d7d109cd63",
       "pn": 4094,
-      "sp": 0
-    },
-    {
-      "n": "Shafi",
-      "s": 415,
-      "p": 7,
-      "a": "Shahbag",
-      "id": "12e94097cb",
-      "pn": 4405,
       "sp": 0
     }
   ],
