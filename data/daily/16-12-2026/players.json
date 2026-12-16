@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 49,
+  "totalRegistered": 50,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -738,6 +738,21 @@
       "createdAt": 1797422596937,
       "updatedAt": 1797422736748,
       "registeredAtDhaka": "16/12/2026 18:03:16"
+    },
+    "144b702c502ad48e33bb5c51": {
+      "id": "144b702c502ad48e33bb5c51",
+      "n": "Fahim Ahmed",
+      "pn": 6536,
+      "u": "player6536",
+      "best": 6034,
+      "coins": 51,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797422768200,
+      "updatedAt": 1797422929108,
+      "registeredAtDhaka": "16/12/2026 18:06:08"
     }
   }
 }
