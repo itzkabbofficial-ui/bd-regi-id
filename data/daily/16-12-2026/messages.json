@@ -1,0 +1,28 @@
+{
+  "date": "16/12/2026",
+  "dateKey": "16-12-2026",
+  "timezone": "Asia/Dhaka (UTC+6)",
+  "totalMessages": 1,
+  "messages": [
+    {
+      "id": 37,
+      "uid": "12035946a9c745500f7af75f",
+      "pn": 6117,
+      "u": "player6117",
+      "n": "RAKIB",
+      "av": "",
+      "t": "Assalamualaikum",
+      "ts": 1797392133,
+      "sentAtDhaka": "16/12/2026 09:35:33",
+      "sp": 0,
+      "replyTo": null,
+      "mentionUids": [],
+      "mentionNames": [],
+      "rx": {},
+      "ed": 0,
+      "editedAt": 0,
+      "deleted": 0,
+      "ver": 1797392133435
+    }
+  ]
+}
