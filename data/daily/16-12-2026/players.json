@@ -2,7 +2,7 @@
   "date": "16/12/2026",
   "dateKey": "16-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 50,
+  "totalRegistered": 51,
   "players": {
     "6bae1c07a15e53492d06cfa7": {
       "id": "6bae1c07a15e53492d06cfa7",
@@ -753,6 +753,21 @@
       "createdAt": 1797422768200,
       "updatedAt": 1797423112762,
       "registeredAtDhaka": "16/12/2026 18:06:08"
+    },
+    "175d28372c82ea0c335d1b95": {
+      "id": "175d28372c82ea0c335d1b95",
+      "n": "Joydev",
+      "pn": 6575,
+      "u": "player6575",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797423876610,
+      "updatedAt": 1797423876610,
+      "registeredAtDhaka": "16/12/2026 18:24:36"
     }
   }
 }
