@@ -1739,6 +1739,15 @@
       "sp": 0
     },
     {
+      "n": "Liman juju",
+      "s": 600,
+      "p": 17,
+      "a": "Asad Gate",
+      "id": "2c56d5c80d",
+      "pn": 6768,
+      "sp": 0
+    },
+    {
       "n": "Farhana Easmin Taman",
       "s": 555,
       "p": 7,
@@ -1790,15 +1799,6 @@
       "a": "Katabon",
       "id": "02d7cd10dc",
       "pn": 2081,
-      "sp": 0
-    },
-    {
-      "n": "Dcg",
-      "s": 450,
-      "p": 7,
-      "a": "Shahbag",
-      "id": "83848cc2e9",
-      "pn": 6270,
       "sp": 0
     }
   ],
