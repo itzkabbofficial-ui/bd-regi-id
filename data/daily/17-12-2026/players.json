@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 4,
+  "totalRegistered": 5,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -63,6 +63,21 @@
       "createdAt": 1797446534260,
       "updatedAt": 1797446799149,
       "registeredAtDhaka": "17/12/2026 00:42:14"
+    },
+    "105980113cdfce3d97c84aa6": {
+      "id": "105980113cdfce3d97c84aa6",
+      "n": "Peguu",
+      "pn": 7074,
+      "u": "player7074",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797446960102,
+      "updatedAt": 1797446960102,
+      "registeredAtDhaka": "17/12/2026 00:49:20"
     }
   }
 }
