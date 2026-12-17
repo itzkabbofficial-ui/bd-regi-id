@@ -1372,6 +1372,24 @@
       "updatedAt": 1797511399060,
       "registeredAtDhaka": "17/12/2026 18:42:26"
     },
+    "f87687bb756529952b97cb93": {
+      "id": "f87687bb756529952b97cb93",
+      "n": "Tp king 👑 kobra",
+      "pn": 9351,
+      "u": "player9351",
+      "best": 3085,
+      "coins": 144,
+      "spent": 0,
+      "exp": 90,
+      "games": 9,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797512121668,
+      "updatedAt": 1797513374686,
+      "registeredAtDhaka": "17/12/2026 18:55:21"
+    },
     "59d551d91c33fc1d581338ab": {
       "id": "59d551d91c33fc1d581338ab",
       "n": "Tanvir",
@@ -1416,14 +1434,14 @@
       "best": 20940,
       "coins": 135,
       "spent": 0,
-      "exp": 60,
-      "games": 6,
+      "exp": 70,
+      "games": 7,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797512540233,
-      "updatedAt": 1797513334407,
+      "updatedAt": 1797513377030,
       "registeredAtDhaka": "17/12/2026 19:02:20"
     },
     "1ddb194da41a665910f3e206": {
@@ -1477,26 +1495,8 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797513165755,
-      "updatedAt": 1797513339728,
+      "updatedAt": 1797513375656,
       "registeredAtDhaka": "17/12/2026 19:12:45"
-    },
-    "f87687bb756529952b97cb93": {
-      "id": "f87687bb756529952b97cb93",
-      "n": "Tp king 👑 kobra",
-      "pn": 9428,
-      "u": "player9428",
-      "best": 3085,
-      "coins": 144,
-      "spent": 0,
-      "exp": 90,
-      "games": 9,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797512121668,
-      "updatedAt": 1797513148595,
-      "registeredAtDhaka": "17/12/2026 18:55:21"
     },
     "49a9a457ec32758ddc7541c4": {
       "id": "49a9a457ec32758ddc7541c4",
@@ -1513,7 +1513,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797513335799,
-      "updatedAt": 1797513339125,
+      "updatedAt": 1797513369416,
       "registeredAtDhaka": "17/12/2026 19:15:35"
     }
   }
