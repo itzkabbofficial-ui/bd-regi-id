@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 49,
+  "totalRegistered": 50,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -883,7 +883,25 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797498160461,
-      "updatedAt": 1797498160461,
+      "updatedAt": 1797498161075,
+      "registeredAtDhaka": "17/12/2026 15:02:40"
+    },
+    "25c50a07468f41d96f3f0581": {
+      "id": "25c50a07468f41d96f3f0581",
+      "n": "তাজিম হাসান ভাই",
+      "pn": 9122,
+      "u": "player9122",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797498160963,
+      "updatedAt": 1797498161169,
       "registeredAtDhaka": "17/12/2026 15:02:40"
     }
   }
