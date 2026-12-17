@@ -91,7 +91,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797448497349,
-      "updatedAt": 1797524341815,
+      "updatedAt": 1797524346211,
       "registeredAtDhaka": "17/12/2026 01:14:57"
     },
     "93c018104933efff1e34095c": {
@@ -2007,17 +2007,17 @@
       "n": "Ogdhvc",
       "pn": 9741,
       "u": "player9741",
-      "best": 0,
-      "coins": 0,
+      "best": 2520,
+      "coins": 24,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797524272255,
-      "updatedAt": 1797524341884,
+      "updatedAt": 1797524348472,
       "registeredAtDhaka": "17/12/2026 22:17:52"
     }
   }
