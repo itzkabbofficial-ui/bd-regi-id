@@ -1534,24 +1534,6 @@
       "updatedAt": 1797521755249,
       "registeredAtDhaka": "17/12/2026 21:31:45"
     },
-    "d901f6332a052a8d894d6cd4": {
-      "id": "d901f6332a052a8d894d6cd4",
-      "n": "Firoz",
-      "pn": 9668,
-      "u": "player9668",
-      "best": 1280,
-      "coins": 22,
-      "spent": 0,
-      "exp": 10,
-      "games": 1,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797522173787,
-      "updatedAt": 1797522449025,
-      "registeredAtDhaka": "17/12/2026 21:42:53"
-    },
     "57a4a510dbedd120b755cb6a": {
       "id": "57a4a510dbedd120b755cb6a",
       "n": "Nahid",
@@ -1947,6 +1929,24 @@
       "createdAt": 1797524024040,
       "updatedAt": 1797524024039,
       "registeredAtDhaka": "17/12/2026 22:13:44"
+    },
+    "d901f6332a052a8d894d6cd4": {
+      "id": "d901f6332a052a8d894d6cd4",
+      "n": "Firoz",
+      "pn": 9734,
+      "u": "player9734",
+      "best": 1280,
+      "coins": 22,
+      "spent": 0,
+      "exp": 10,
+      "games": 1,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797522173787,
+      "updatedAt": 1797522449025,
+      "registeredAtDhaka": "17/12/2026 21:42:53"
     }
   }
 }
