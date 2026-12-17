@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 3,
+  "totalRegistered": 4,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -55,8 +55,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797533068631,
-      "updatedAt": 1797533068631,
+      "updatedAt": 1797533111639,
       "registeredAtDhaka": "18/12/2026 00:44:28"
+    },
+    "07d49ca52b558d8a03cfc4ec": {
+      "id": "07d49ca52b558d8a03cfc4ec",
+      "n": "Mukta",
+      "pn": 9907,
+      "u": "player9907",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797533116125,
+      "updatedAt": 1797533116125,
+      "registeredAtDhaka": "18/12/2026 00:45:16"
     }
   }
 }
