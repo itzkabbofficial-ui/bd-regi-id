@@ -7,8 +7,8 @@
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
       "n": "loxicoexe",
-      "pn": 9980,
-      "u": "player9980",
+      "pn": 9942,
+      "u": "player9942",
       "best": 3840,
       "coins": 18,
       "spent": 0,
@@ -25,8 +25,8 @@
     "69646cb4eada59ee29aa3c45": {
       "id": "69646cb4eada59ee29aa3c45",
       "n": "Arfi rahat",
-      "pn": 9981,
-      "u": "player9981",
+      "pn": 9943,
+      "u": "player9943",
       "best": 1650,
       "coins": 18,
       "spent": 0,
@@ -43,8 +43,8 @@
     "289de423c1af2d39b8864dd2": {
       "id": "289de423c1af2d39b8864dd2",
       "n": "kudddusss",
-      "pn": 9982,
-      "u": "player9982",
+      "pn": 9944,
+      "u": "player9944",
       "best": 810,
       "coins": 7,
       "spent": 0,
@@ -61,8 +61,8 @@
     "07d49ca52b558d8a03cfc4ec": {
       "id": "07d49ca52b558d8a03cfc4ec",
       "n": "Mukta",
-      "pn": 9983,
-      "u": "player9983",
+      "pn": 9945,
+      "u": "player9945",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -84,14 +84,14 @@
       "best": 3155,
       "coins": 37,
       "spent": 0,
-      "exp": 30,
-      "games": 3,
+      "exp": 40,
+      "games": 4,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797534742641,
-      "updatedAt": 1797535027432,
+      "updatedAt": 1797535122793,
       "registeredAtDhaka": "18/12/2026 01:12:22"
     },
     "b4c96f0264cae060eea82465": {
@@ -109,7 +109,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797534907553,
-      "updatedAt": 1797535027312,
+      "updatedAt": 1797535120684,
       "registeredAtDhaka": "18/12/2026 01:15:07"
     }
   }
