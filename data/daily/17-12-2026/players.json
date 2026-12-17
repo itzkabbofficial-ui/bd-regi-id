@@ -1035,8 +1035,8 @@
       "n": "refat",
       "pn": 9175,
       "u": "player9175",
-      "best": 0,
-      "coins": 0,
+      "best": 1730,
+      "coins": 17,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -1045,7 +1045,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797501208933,
-      "updatedAt": 1797501228845,
+      "updatedAt": 1797501269447,
       "registeredAtDhaka": "17/12/2026 15:53:28"
     },
     "6f459997e597c6baf7fbb557": {
@@ -1063,7 +1063,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797501229605,
-      "updatedAt": 1797501229605,
+      "updatedAt": 1797501233058,
       "registeredAtDhaka": "17/12/2026 15:53:49"
     }
   }
