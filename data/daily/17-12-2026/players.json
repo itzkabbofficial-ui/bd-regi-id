@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 93,
+  "totalRegistered": 94,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -1372,6 +1372,24 @@
       "updatedAt": 1797515373850,
       "registeredAtDhaka": "17/12/2026 19:12:45"
     },
+    "49a9a457ec32758ddc7541c4": {
+      "id": "49a9a457ec32758ddc7541c4",
+      "n": "Saed",
+      "pn": 9429,
+      "u": "player9429",
+      "best": 7614,
+      "coins": 52,
+      "spent": 0,
+      "exp": 30,
+      "games": 3,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797513335799,
+      "updatedAt": 1797515731966,
+      "registeredAtDhaka": "17/12/2026 19:15:35"
+    },
     "c6135f9f31a5d66f9063e88e": {
       "id": "c6135f9f31a5d66f9063e88e",
       "n": "salman",
@@ -1650,33 +1668,33 @@
       "best": 2100,
       "coins": 30,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797516393922,
-      "updatedAt": 1797516627543,
-      "registeredAtDhaka": "17/12/2026 20:06:33"
-    },
-    "49a9a457ec32758ddc7541c4": {
-      "id": "49a9a457ec32758ddc7541c4",
-      "n": "Saed",
-      "pn": 9518,
-      "u": "player9518",
-      "best": 7614,
-      "coins": 52,
-      "spent": 0,
       "exp": 30,
       "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797513335799,
-      "updatedAt": 1797515731966,
-      "registeredAtDhaka": "17/12/2026 19:15:35"
+      "createdAt": 1797516393922,
+      "updatedAt": 1797516697515,
+      "registeredAtDhaka": "17/12/2026 20:06:33"
+    },
+    "be4091dc013739d6d4d19c80": {
+      "id": "be4091dc013739d6d4d19c80",
+      "n": "OVI",
+      "pn": 9519,
+      "u": "player9519",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797516698200,
+      "updatedAt": 1797516698200,
+      "registeredAtDhaka": "17/12/2026 20:11:38"
     }
   }
 }
