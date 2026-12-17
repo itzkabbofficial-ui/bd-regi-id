@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 41,
+  "totalRegistered": 42,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -37,7 +37,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797445246058,
-      "updatedAt": 1797496436517,
+      "updatedAt": 1797496557978,
       "registeredAtDhaka": "17/12/2026 00:20:46"
     },
     "47ebc067013f57334764b023": {
@@ -469,7 +469,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797494723319,
-      "updatedAt": 1797496436860,
+      "updatedAt": 1797496584261,
       "registeredAtDhaka": "17/12/2026 14:05:23"
     },
     "4054847f01e0b52801279c56": {
@@ -577,7 +577,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797496172509,
-      "updatedAt": 1797496522448,
+      "updatedAt": 1797496587407,
       "registeredAtDhaka": "17/12/2026 14:29:32"
     },
     "d35051d83e0a34d29ac6e93d": {
@@ -741,6 +741,24 @@
       "createdAt": 1797491672426,
       "updatedAt": 1797492298809,
       "registeredAtDhaka": "17/12/2026 13:14:32"
+    },
+    "525547ee8c3e3d287efa258d": {
+      "id": "525547ee8c3e3d287efa258d",
+      "n": "Tamim",
+      "pn": 9068,
+      "u": "player9068",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797496591425,
+      "updatedAt": 1797496591425,
+      "registeredAtDhaka": "17/12/2026 14:36:31"
     }
   }
 }
