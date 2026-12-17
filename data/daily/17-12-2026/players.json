@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 22,
+  "totalRegistered": 21,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -217,7 +217,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797469284189,
-      "updatedAt": 1797487415176,
+      "updatedAt": 1797487283707,
       "registeredAtDhaka": "17/12/2026 07:01:24"
     },
     "b225af8b8459fe8ae39bf53c": {
@@ -361,34 +361,16 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797486871280,
-      "updatedAt": 1797486871280,
+      "updatedAt": 1797487323495,
       "registeredAtDhaka": "17/12/2026 11:54:31"
     },
     "839e207c589eb35d7402af05": {
       "id": "839e207c589eb35d7402af05",
       "n": "tomar bou",
-      "pn": 8799,
-      "u": "player8799",
+      "pn": 8837,
+      "u": "player8837",
       "best": 0,
       "coins": 0,
-      "spent": 0,
-      "exp": 0,
-      "games": 0,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797487138307,
-      "updatedAt": 1797487434546,
-      "registeredAtDhaka": "17/12/2026 11:58:58"
-    },
-    "c3026360324eb29884f83d9a": {
-      "id": "c3026360324eb29884f83d9a",
-      "n": "WASI FARIQ",
-      "pn": 8800,
-      "u": "player8800",
-      "best": 1890,
-      "coins": 23,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -396,9 +378,9 @@
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797487377381,
-      "updatedAt": 1797487436781,
-      "registeredAtDhaka": "17/12/2026 12:02:57"
+      "createdAt": 1797487138307,
+      "updatedAt": 1797487336179,
+      "registeredAtDhaka": "17/12/2026 11:58:58"
     }
   }
 }
