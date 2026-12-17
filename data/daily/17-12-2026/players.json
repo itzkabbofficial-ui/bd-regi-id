@@ -577,7 +577,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797489779078,
-      "updatedAt": 1797498801285,
+      "updatedAt": 1797498822051,
       "registeredAtDhaka": "17/12/2026 12:42:59"
     },
     "116706eacc01cfb2613da4e5": {
@@ -739,7 +739,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797498049673,
-      "updatedAt": 1797498798944,
+      "updatedAt": 1797498820627,
       "registeredAtDhaka": "17/12/2026 15:00:49"
     },
     "6877122c9c0d17c57d927ee2": {
@@ -909,17 +909,17 @@
       "n": "jaber",
       "pn": 9159,
       "u": "player9159",
-      "best": 2045,
-      "coins": 40,
+      "best": 9179,
+      "coins": 79,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797498705248,
-      "updatedAt": 1797498795276,
+      "updatedAt": 1797498823881,
       "registeredAtDhaka": "17/12/2026 15:11:45"
     },
     "4054847f01e0b52801279c56": {
@@ -973,7 +973,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797498802424,
-      "updatedAt": 1797498802424,
+      "updatedAt": 1797498821221,
       "registeredAtDhaka": "17/12/2026 15:13:22"
     }
   }
