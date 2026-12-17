@@ -1243,7 +1243,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797507256063,
-      "updatedAt": 1797507335796,
+      "updatedAt": 1797507346205,
       "registeredAtDhaka": "17/12/2026 17:34:16"
     },
     "d6960cec3327137d5c06a88d": {
@@ -1269,17 +1269,17 @@
       "n": "তাকরিম",
       "pn": 9255,
       "u": "player9255",
-      "best": 0,
-      "coins": 0,
+      "best": 760,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797507311939,
-      "updatedAt": 1797507336152,
+      "updatedAt": 1797507346406,
       "registeredAtDhaka": "17/12/2026 17:35:11"
     }
   }
