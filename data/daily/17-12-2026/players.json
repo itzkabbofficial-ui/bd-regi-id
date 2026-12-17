@@ -1372,24 +1372,6 @@
       "updatedAt": 1797511399060,
       "registeredAtDhaka": "17/12/2026 18:42:26"
     },
-    "f87687bb756529952b97cb93": {
-      "id": "f87687bb756529952b97cb93",
-      "n": "Tp king 👑 kobra",
-      "pn": 9351,
-      "u": "player9351",
-      "best": 3085,
-      "coins": 144,
-      "spent": 0,
-      "exp": 90,
-      "games": 9,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797512121668,
-      "updatedAt": 1797513374686,
-      "registeredAtDhaka": "17/12/2026 18:55:21"
-    },
     "59d551d91c33fc1d581338ab": {
       "id": "59d551d91c33fc1d581338ab",
       "n": "Tanvir",
@@ -1513,8 +1495,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797513335799,
-      "updatedAt": 1797513369416,
+      "updatedAt": 1797513415157,
       "registeredAtDhaka": "17/12/2026 19:15:35"
+    },
+    "f87687bb756529952b97cb93": {
+      "id": "f87687bb756529952b97cb93",
+      "n": "Tp king 👑 kobra",
+      "pn": 9430,
+      "u": "player9430",
+      "best": 3085,
+      "coins": 144,
+      "spent": 0,
+      "exp": 100,
+      "games": 10,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797512121668,
+      "updatedAt": 1797513415955,
+      "registeredAtDhaka": "17/12/2026 18:55:21"
     }
   }
 }
