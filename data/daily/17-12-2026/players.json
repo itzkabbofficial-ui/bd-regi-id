@@ -1405,7 +1405,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797512511349,
-      "updatedAt": 1797513191817,
+      "updatedAt": 1797513201139,
       "registeredAtDhaka": "17/12/2026 19:01:51"
     },
     "8d591b4cb5c49020eec3f4aa": {
@@ -1441,7 +1441,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797512540233,
-      "updatedAt": 1797513188136,
+      "updatedAt": 1797513230503,
       "registeredAtDhaka": "17/12/2026 19:02:20"
     },
     "1ddb194da41a665910f3e206": {
@@ -1485,8 +1485,8 @@
       "n": "Md sunny",
       "pn": 9406,
       "u": "player9406",
-      "best": 0,
-      "coins": 0,
+      "best": 495,
+      "coins": 16,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -1495,7 +1495,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797513165755,
-      "updatedAt": 1797513184976,
+      "updatedAt": 1797513244961,
       "registeredAtDhaka": "17/12/2026 19:12:45"
     }
   }
