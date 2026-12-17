@@ -344,6 +344,15 @@
       "sp": 0
     },
     {
+      "n": "abir",
+      "s": 12840,
+      "p": 34,
+      "a": "Uttara South",
+      "id": "ed16c0a53f",
+      "pn": 4,
+      "sp": 0
+    },
+    {
       "n": "Refat665",
       "s": 12710,
       "p": 84,
@@ -1790,15 +1799,6 @@
       "a": "Shahbag",
       "id": "fafee6b8ef",
       "pn": 1627,
-      "sp": 0
-    },
-    {
-      "n": "Nazim,s gpx",
-      "s": 985,
-      "p": 14,
-      "a": "Shahbag",
-      "id": "cee4df9ad9",
-      "pn": 365,
       "sp": 0
     }
   ],
