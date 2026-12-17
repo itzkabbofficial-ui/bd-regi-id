@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 32,
+  "totalRegistered": 33,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -559,7 +559,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797491672426,
-      "updatedAt": 1797492013298,
+      "updatedAt": 1797492128596,
       "registeredAtDhaka": "17/12/2026 13:14:32"
     },
     "208d4be485893519ee5434ba": {
@@ -577,8 +577,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797491994108,
-      "updatedAt": 1797492005384,
+      "updatedAt": 1797492123512,
       "registeredAtDhaka": "17/12/2026 13:19:54"
+    },
+    "50c179ff93659506b0163d01": {
+      "id": "50c179ff93659506b0163d01",
+      "n": "MR.SLAPPER",
+      "pn": 8961,
+      "u": "player8961",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797492133485,
+      "updatedAt": 1797492133485,
+      "registeredAtDhaka": "17/12/2026 13:22:13"
     }
   }
 }
