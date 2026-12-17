@@ -2097,8 +2097,8 @@
       "n": "Rudra",
       "pn": 9845,
       "u": "player9845",
-      "best": 520,
-      "coins": 11,
+      "best": 1010,
+      "coins": 18,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -2107,7 +2107,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797529737738,
-      "updatedAt": 1797529786971,
+      "updatedAt": 1797529831514,
       "registeredAtDhaka": "17/12/2026 23:48:57"
     }
   }
