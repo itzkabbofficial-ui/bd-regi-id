@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 13,
+  "totalRegistered": 14,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -187,17 +187,32 @@
     "b225af8b8459fe8ae39bf53c": {
       "id": "b225af8b8459fe8ae39bf53c",
       "n": "Turjo",
-      "pn": 8056,
-      "u": "player8056",
-      "best": 3669,
-      "coins": 51,
+      "pn": 8018,
+      "u": "player8018",
+      "best": 1305,
+      "coins": 20,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797476928157,
-      "updatedAt": 1797477666588,
+      "updatedAt": 1797476928156,
       "registeredAtDhaka": "17/12/2026 09:08:48"
+    },
+    "2517932e461611756da4a8d8": {
+      "id": "2517932e461611756da4a8d8",
+      "n": "Cr7siuuuu",
+      "pn": 8019,
+      "u": "player8019",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797478195913,
+      "updatedAt": 1797478195913,
+      "registeredAtDhaka": "17/12/2026 09:29:55"
     }
   }
 }
