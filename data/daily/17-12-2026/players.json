@@ -181,7 +181,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797469284189,
-      "updatedAt": 1797485462978,
+      "updatedAt": 1797485704422,
       "registeredAtDhaka": "17/12/2026 07:01:24"
     },
     "b225af8b8459fe8ae39bf53c": {
@@ -249,21 +249,21 @@
       "n": "Azmayn",
       "pn": 8174,
       "u": "player8174",
-      "best": 0,
-      "coins": 0,
+      "best": 2810,
+      "coins": 30,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797485276820,
-      "updatedAt": 1797485671379,
+      "updatedAt": 1797485864687,
       "registeredAtDhaka": "17/12/2026 11:27:56"
     },
     "78b9d09f15fce8e5246555f7": {
       "id": "78b9d09f15fce8e5246555f7",
       "n": "Sher ali",
-      "pn": 8602,
-      "u": "player8602",
+      "pn": 8564,
+      "u": "player8564",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -277,8 +277,8 @@
     "b36c3c202cd1f9d56b22cc17": {
       "id": "b36c3c202cd1f9d56b22cc17",
       "n": "Oyazed",
-      "pn": 8603,
-      "u": "player8603",
+      "pn": 8565,
+      "u": "player8565",
       "best": 195,
       "coins": 7,
       "spent": 0,
@@ -286,7 +286,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797485650921,
-      "updatedAt": 1797485676573,
+      "updatedAt": 1797485856171,
       "registeredAtDhaka": "17/12/2026 11:34:10"
     }
   }
