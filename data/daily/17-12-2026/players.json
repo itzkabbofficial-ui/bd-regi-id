@@ -559,7 +559,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797491672426,
-      "updatedAt": 1797492285584,
+      "updatedAt": 1797492298809,
       "registeredAtDhaka": "17/12/2026 13:14:32"
     },
     "208d4be485893519ee5434ba": {
@@ -577,7 +577,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797491994108,
-      "updatedAt": 1797492256182,
+      "updatedAt": 1797492298762,
       "registeredAtDhaka": "17/12/2026 13:19:54"
     },
     "50c179ff93659506b0163d01": {
@@ -588,14 +588,14 @@
       "best": 525,
       "coins": 44,
       "spent": 0,
-      "exp": 30,
-      "games": 3,
+      "exp": 40,
+      "games": 4,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797492133485,
-      "updatedAt": 1797492270458,
+      "updatedAt": 1797492313973,
       "registeredAtDhaka": "17/12/2026 13:22:13"
     }
   }
