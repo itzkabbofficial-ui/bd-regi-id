@@ -559,7 +559,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797491672426,
-      "updatedAt": 1797492193168,
+      "updatedAt": 1797492207911,
       "registeredAtDhaka": "17/12/2026 13:14:32"
     },
     "208d4be485893519ee5434ba": {
@@ -577,7 +577,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797491994108,
-      "updatedAt": 1797492172479,
+      "updatedAt": 1797492213228,
       "registeredAtDhaka": "17/12/2026 13:19:54"
     },
     "50c179ff93659506b0163d01": {
@@ -585,17 +585,17 @@
       "n": "MR.SLAPPER",
       "pn": 8961,
       "u": "player8961",
-      "best": 0,
-      "coins": 0,
+      "best": 525,
+      "coins": 14,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797492133485,
-      "updatedAt": 1797492175120,
+      "updatedAt": 1797492215905,
       "registeredAtDhaka": "17/12/2026 13:22:13"
     }
   }
