@@ -829,7 +829,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797497899097,
-      "updatedAt": 1797498042355,
+      "updatedAt": 1797498078615,
       "registeredAtDhaka": "17/12/2026 14:58:19"
     },
     "77e3c76b2646fa5e23850dc4": {
@@ -837,17 +837,17 @@
       "n": "Tahmid",
       "pn": 9111,
       "u": "player9111",
-      "best": 0,
-      "coins": 0,
+      "best": 220,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797498049673,
-      "updatedAt": 1797498049673,
+      "updatedAt": 1797498085404,
       "registeredAtDhaka": "17/12/2026 15:00:49"
     }
   }
