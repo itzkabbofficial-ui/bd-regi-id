@@ -11,6 +11,15 @@
       "sp": 0
     },
     {
+      "n": "Kawua",
+      "s": 59123,
+      "p": 68,
+      "a": "Jajira End",
+      "id": "c68d9d3307",
+      "pn": 9166,
+      "sp": 0
+    },
+    {
       "n": "Tahtihal anhar t",
       "s": 51901,
       "p": 65,
@@ -35,15 +44,6 @@
       "a": "Marine Drive",
       "id": "78f53a9367",
       "pn": 4401,
-      "sp": 0
-    },
-    {
-      "n": "Kawua",
-      "s": 37976,
-      "p": 88,
-      "a": "Postogola Bridge",
-      "id": "c68d9d3307",
-      "pn": 9166,
       "sp": 0
     },
     {
@@ -1813,6 +1813,15 @@
       "sp": 0
     },
     {
+      "n": "Kawua",
+      "s": 59123,
+      "p": 68,
+      "a": "Jajira End",
+      "id": "c68d9d3307",
+      "pn": 9166,
+      "sp": 0
+    },
+    {
       "n": "Tahtihal anhar t",
       "s": 51901,
       "p": 65,
@@ -1855,15 +1864,6 @@
       "a": "Marine Drive",
       "id": "78f53a9367",
       "pn": 4401,
-      "sp": 0
-    },
-    {
-      "n": "Kawua",
-      "s": 37976,
-      "p": 88,
-      "a": "Postogola Bridge",
-      "id": "c68d9d3307",
-      "pn": 9166,
       "sp": 0
     },
     {
