@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 109,
+  "totalRegistered": 110,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -91,7 +91,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797448497349,
-      "updatedAt": 1797524026152,
+      "updatedAt": 1797524054960,
       "registeredAtDhaka": "17/12/2026 01:14:57"
     },
     "93c018104933efff1e34095c": {
@@ -1534,24 +1534,6 @@
       "updatedAt": 1797521755249,
       "registeredAtDhaka": "17/12/2026 21:31:45"
     },
-    "d901f6332a052a8d894d6cd4": {
-      "id": "d901f6332a052a8d894d6cd4",
-      "n": "Firoz",
-      "pn": 9668,
-      "u": "player9668",
-      "best": 1280,
-      "coins": 22,
-      "spent": 0,
-      "exp": 10,
-      "games": 1,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797522173787,
-      "updatedAt": 1797522449025,
-      "registeredAtDhaka": "17/12/2026 21:42:53"
-    },
     "57a4a510dbedd120b755cb6a": {
       "id": "57a4a510dbedd120b755cb6a",
       "n": "Nahid",
@@ -1945,7 +1927,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797524024040,
-      "updatedAt": 1797524026287,
+      "updatedAt": 1797524055762,
       "registeredAtDhaka": "17/12/2026 22:13:44"
     },
     "a3a0aa48f1631c1e984cdcf2": {
@@ -1963,8 +1945,44 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797524057105,
-      "updatedAt": 1797524057104,
+      "updatedAt": 1797524060658,
       "registeredAtDhaka": "17/12/2026 22:14:17"
+    },
+    "d901f6332a052a8d894d6cd4": {
+      "id": "d901f6332a052a8d894d6cd4",
+      "n": "Firoz",
+      "pn": 9735,
+      "u": "player9735",
+      "best": 1280,
+      "coins": 22,
+      "spent": 0,
+      "exp": 10,
+      "games": 1,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797522173787,
+      "updatedAt": 1797522449025,
+      "registeredAtDhaka": "17/12/2026 21:42:53"
+    },
+    "8a90d97c5af140f7f7c41401": {
+      "id": "8a90d97c5af140f7f7c41401",
+      "n": "Afnan",
+      "pn": 9736,
+      "u": "player9736",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797524063755,
+      "updatedAt": 1797524063755,
+      "registeredAtDhaka": "17/12/2026 22:14:23"
     }
   }
 }
