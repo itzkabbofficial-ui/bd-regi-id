@@ -855,8 +855,8 @@
       "n": "Aariz",
       "pn": 6534,
       "u": "player6534",
-      "best": 5554,
-      "coins": 64,
+      "best": 11637,
+      "coins": 109,
       "spent": 0,
       "exp": 30,
       "games": 3,
@@ -865,7 +865,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797422304698,
-      "updatedAt": 1797508409676,
+      "updatedAt": 1797508414824,
       "registeredAtDhaka": "16/12/2026 17:58:24"
     },
     "6b50b26a6ed0c6b10619e0a7": {
@@ -912,14 +912,14 @@
       "best": 8454,
       "coins": 97,
       "spent": 0,
-      "exp": 30,
-      "games": 3,
+      "exp": 40,
+      "games": 4,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797424248929,
-      "updatedAt": 1797508728592,
+      "updatedAt": 1797508788790,
       "registeredAtDhaka": "16/12/2026 18:30:48"
     },
     "175d28372c82ea0c335d1b95": {
