@@ -82,7 +82,7 @@
       "pn": 9984,
       "u": "player9984",
       "best": 8919,
-      "coins": 71,
+      "coins": 91,
       "spent": 0,
       "exp": 60,
       "games": 6,
@@ -91,7 +91,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797534742641,
-      "updatedAt": 1797535356783,
+      "updatedAt": 1797535437387,
       "registeredAtDhaka": "18/12/2026 01:12:22"
     },
     "b4c96f0264cae060eea82465": {
@@ -127,7 +127,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797535268365,
-      "updatedAt": 1797535362739,
+      "updatedAt": 1797535394107,
       "registeredAtDhaka": "18/12/2026 01:21:08"
     }
   }
