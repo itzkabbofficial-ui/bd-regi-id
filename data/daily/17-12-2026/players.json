@@ -477,17 +477,17 @@
       "n": "Tamim",
       "pn": 9068,
       "u": "player9068",
-      "best": 4055,
-      "coins": 55,
+      "best": 10186,
+      "coins": 97,
       "spent": 0,
-      "exp": 70,
-      "games": 7,
+      "exp": 80,
+      "games": 8,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797496591425,
-      "updatedAt": 1797513041292,
+      "updatedAt": 1797516058741,
       "registeredAtDhaka": "17/12/2026 14:36:31"
     },
     "80f368af2c76098308cc2fae": {
@@ -1657,7 +1657,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797513335799,
-      "updatedAt": 1797515724831,
+      "updatedAt": 1797515731966,
       "registeredAtDhaka": "17/12/2026 19:15:35"
     }
   }
