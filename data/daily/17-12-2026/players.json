@@ -37,7 +37,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797445246058,
-      "updatedAt": 1797496073290,
+      "updatedAt": 1797496194376,
       "registeredAtDhaka": "17/12/2026 00:20:46"
     },
     "47ebc067013f57334764b023": {
@@ -729,17 +729,17 @@
       "n": "hhcsubje",
       "pn": 9058,
       "u": "player9058",
-      "best": 0,
-      "coins": 0,
+      "best": 3235,
+      "coins": 25,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797496172509,
-      "updatedAt": 1797496172509,
+      "updatedAt": 1797496233145,
       "registeredAtDhaka": "17/12/2026 14:29:32"
     }
   }
