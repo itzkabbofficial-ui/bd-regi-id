@@ -45,17 +45,17 @@
       "n": "kudddusss",
       "pn": 9906,
       "u": "player9906",
-      "best": 0,
-      "coins": 0,
+      "best": 810,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797533068631,
-      "updatedAt": 1797533111639,
+      "updatedAt": 1797533179497,
       "registeredAtDhaka": "18/12/2026 00:44:28"
     },
     "07d49ca52b558d8a03cfc4ec": {
@@ -73,7 +73,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797533116125,
-      "updatedAt": 1797533116125,
+      "updatedAt": 1797533169345,
       "registeredAtDhaka": "18/12/2026 00:45:16"
     }
   }
