@@ -487,7 +487,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797496591425,
-      "updatedAt": 1797503568977,
+      "updatedAt": 1797503579516,
       "registeredAtDhaka": "17/12/2026 14:36:31"
     },
     "80f368af2c76098308cc2fae": {
@@ -1099,7 +1099,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797503136822,
-      "updatedAt": 1797503569016,
+      "updatedAt": 1797503579514,
       "registeredAtDhaka": "17/12/2026 16:25:36"
     },
     "4054847f01e0b52801279c56": {
@@ -1143,17 +1143,17 @@
       "n": "Haaland",
       "pn": 9201,
       "u": "player9201",
-      "best": 0,
-      "coins": 0,
+      "best": 1255,
+      "coins": 13,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797503477736,
-      "updatedAt": 1797503576052,
+      "updatedAt": 1797503586175,
       "registeredAtDhaka": "17/12/2026 16:31:17"
     },
     "43becbfc16f52ce8439478cf": {
@@ -1171,7 +1171,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797503490398,
-      "updatedAt": 1797503575736,
+      "updatedAt": 1797503580095,
       "registeredAtDhaka": "17/12/2026 16:31:30"
     }
   }
