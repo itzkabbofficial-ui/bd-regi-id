@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 1,
+  "totalRegistered": 2,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -21,6 +21,24 @@
       "createdAt": 1797531119520,
       "updatedAt": 1797531249505,
       "registeredAtDhaka": "18/12/2026 00:11:59"
+    },
+    "69646cb4eada59ee29aa3c45": {
+      "id": "69646cb4eada59ee29aa3c45",
+      "n": "Arfi rahat",
+      "pn": 9867,
+      "u": "player9867",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797531421339,
+      "updatedAt": 1797531421339,
+      "registeredAtDhaka": "18/12/2026 00:17:01"
     }
   }
 }
