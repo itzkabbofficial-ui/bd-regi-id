@@ -801,8 +801,8 @@
       "n": "Abdullah",
       "pn": 9093,
       "u": "player9093",
-      "best": 230,
-      "coins": 7,
+      "best": 455,
+      "coins": 19,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -811,7 +811,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797497288183,
-      "updatedAt": 1797497339204,
+      "updatedAt": 1797497387308,
       "registeredAtDhaka": "17/12/2026 14:48:08"
     }
   }
