@@ -423,8 +423,8 @@
       "n": "Fahim",
       "pn": 8853,
       "u": "player8853",
-      "best": 0,
-      "coins": 0,
+      "best": 250,
+      "coins": 7,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -433,7 +433,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797488715432,
-      "updatedAt": 1797488764393,
+      "updatedAt": 1797488795586,
       "registeredAtDhaka": "17/12/2026 12:25:15"
     },
     "54c56f3be709a8aba251ec83": {
@@ -451,7 +451,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797488735692,
-      "updatedAt": 1797488773821,
+      "updatedAt": 1797488787709,
       "registeredAtDhaka": "17/12/2026 12:25:35"
     }
   }
