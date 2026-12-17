@@ -400,42 +400,6 @@
       "updatedAt": 1797487876037,
       "registeredAtDhaka": "17/12/2026 12:02:57"
     },
-    "4054847f01e0b52801279c56": {
-      "id": "4054847f01e0b52801279c56",
-      "n": "Huckvk",
-      "pn": 8991,
-      "u": "player8991",
-      "best": 1180,
-      "coins": 50,
-      "spent": 0,
-      "exp": 30,
-      "games": 3,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797494977740,
-      "updatedAt": 1797495272705,
-      "registeredAtDhaka": "17/12/2026 14:09:37"
-    },
-    "e504dd8577eb19cfe85bf401": {
-      "id": "e504dd8577eb19cfe85bf401",
-      "n": "Arafat",
-      "pn": 8992,
-      "u": "player8992",
-      "best": 640,
-      "coins": 32,
-      "spent": 0,
-      "exp": 20,
-      "games": 2,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797495008633,
-      "updatedAt": 1797495308114,
-      "registeredAtDhaka": "17/12/2026 14:10:08"
-    },
     "979298b0aac4e00d5c7b2894": {
       "id": "979298b0aac4e00d5c7b2894",
       "n": "saad",
@@ -613,7 +577,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797489779078,
-      "updatedAt": 1797498428603,
+      "updatedAt": 1797498415124,
       "registeredAtDhaka": "17/12/2026 12:42:59"
     },
     "116706eacc01cfb2613da4e5": {
@@ -757,7 +721,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797497899097,
-      "updatedAt": 1797498369851,
+      "updatedAt": 1797498431760,
       "registeredAtDhaka": "17/12/2026 14:58:19"
     },
     "77e3c76b2646fa5e23850dc4": {
@@ -775,7 +739,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797498049673,
-      "updatedAt": 1797498427023,
+      "updatedAt": 1797498416230,
       "registeredAtDhaka": "17/12/2026 15:00:49"
     },
     "6877122c9c0d17c57d927ee2": {
@@ -793,7 +757,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797498109959,
-      "updatedAt": 1797498434148,
+      "updatedAt": 1797498412721,
       "registeredAtDhaka": "17/12/2026 15:01:49"
     },
     "4cf89b92492d2ede16470a22": {
@@ -829,7 +793,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797498160963,
-      "updatedAt": 1797498433845,
+      "updatedAt": 1797498413234,
       "registeredAtDhaka": "17/12/2026 15:02:40"
     },
     "208d4be485893519ee5434ba": {
@@ -910,17 +874,53 @@
       "pn": 9127,
       "u": "player9127",
       "best": 220,
-      "coins": 14,
+      "coins": 7,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797498360574,
-      "updatedAt": 1797498433712,
+      "updatedAt": 1797498433289,
       "registeredAtDhaka": "17/12/2026 15:06:00"
+    },
+    "4054847f01e0b52801279c56": {
+      "id": "4054847f01e0b52801279c56",
+      "n": "Huckvk",
+      "pn": 9132,
+      "u": "player9132",
+      "best": 1180,
+      "coins": 50,
+      "spent": 0,
+      "exp": 30,
+      "games": 3,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797494977740,
+      "updatedAt": 1797495272705,
+      "registeredAtDhaka": "17/12/2026 14:09:37"
+    },
+    "e504dd8577eb19cfe85bf401": {
+      "id": "e504dd8577eb19cfe85bf401",
+      "n": "Arafat",
+      "pn": 9133,
+      "u": "player9133",
+      "best": 640,
+      "coins": 32,
+      "spent": 0,
+      "exp": 20,
+      "games": 2,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797495008633,
+      "updatedAt": 1797495308114,
+      "registeredAtDhaka": "17/12/2026 14:10:08"
     }
   }
 }
