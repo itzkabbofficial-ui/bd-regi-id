@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 8,
+  "totalRegistered": 9,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -147,6 +147,24 @@
       "createdAt": 1797535876339,
       "updatedAt": 1797535876339,
       "registeredAtDhaka": "18/12/2026 01:31:16"
+    },
+    "2a893c2dd04644e8c8bdb697": {
+      "id": "2a893c2dd04644e8c8bdb697",
+      "n": "Safwan",
+      "pn": 10326,
+      "u": "player10326",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797546249894,
+      "updatedAt": 1797546249894,
+      "registeredAtDhaka": "18/12/2026 04:24:09"
     }
   }
 }
