@@ -477,17 +477,17 @@
       "n": "Tahsan",
       "pn": 8858,
       "u": "player8858",
-      "best": 0,
-      "coins": 0,
+      "best": 1505,
+      "coins": 29,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797490028270,
-      "updatedAt": 1797490126730,
+      "updatedAt": 1797490140175,
       "registeredAtDhaka": "17/12/2026 12:47:08"
     }
   }
