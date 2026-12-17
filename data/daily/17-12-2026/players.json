@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 15,
+  "totalRegistered": 14,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -187,47 +187,32 @@
     "b225af8b8459fe8ae39bf53c": {
       "id": "b225af8b8459fe8ae39bf53c",
       "n": "Turjo",
-      "pn": 8018,
-      "u": "player8018",
-      "best": 1305,
-      "coins": 20,
+      "pn": 8056,
+      "u": "player8056",
+      "best": 3669,
+      "coins": 63,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797476928157,
-      "updatedAt": 1797476928156,
+      "updatedAt": 1797477727118,
       "registeredAtDhaka": "17/12/2026 09:08:48"
     },
-    "2517932e461611756da4a8d8": {
-      "id": "2517932e461611756da4a8d8",
-      "n": "Cr7siuuuu",
-      "pn": 8019,
-      "u": "player8019",
-      "best": 195,
-      "coins": 8,
+    "def8a58a82e2ef67a264da74": {
+      "id": "def8a58a82e2ef67a264da74",
+      "n": "Nahian",
+      "pn": 8057,
+      "u": "player8057",
+      "best": 10794,
+      "coins": 58,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797478195913,
-      "updatedAt": 1797478278338,
-      "registeredAtDhaka": "17/12/2026 09:29:55"
-    },
-    "1992ab977a7815537738f4d9": {
-      "id": "1992ab977a7815537738f4d9",
-      "n": "সাববির",
-      "pn": 8020,
-      "u": "player8020",
-      "best": 755,
-      "coins": 10,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797479345462,
-      "updatedAt": 1797479389629,
-      "registeredAtDhaka": "17/12/2026 09:49:05"
+      "createdAt": 1797479447201,
+      "updatedAt": 1797479547468,
+      "registeredAtDhaka": "17/12/2026 09:50:47"
     }
   }
 }
