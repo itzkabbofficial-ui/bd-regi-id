@@ -1,0 +1,26 @@
+{
+  "date": "18/12/2026",
+  "dateKey": "18-12-2026",
+  "timezone": "Asia/Dhaka (UTC+6)",
+  "totalRegistered": 1,
+  "players": {
+    "6a89713e417e51dc19ce265d": {
+      "id": "6a89713e417e51dc19ce265d",
+      "n": "loxicoexe",
+      "pn": 9866,
+      "u": "player9866",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797531119520,
+      "updatedAt": 1797531119520,
+      "registeredAtDhaka": "18/12/2026 00:11:59"
+    }
+  }
+}
