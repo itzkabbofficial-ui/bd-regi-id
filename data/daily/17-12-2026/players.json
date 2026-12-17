@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 17,
+  "totalRegistered": 16,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -187,8 +187,8 @@
     "b225af8b8459fe8ae39bf53c": {
       "id": "b225af8b8459fe8ae39bf53c",
       "n": "Turjo",
-      "pn": 8094,
-      "u": "player8094",
+      "pn": 8132,
+      "u": "player8132",
       "best": 3669,
       "coins": 63,
       "spent": 0,
@@ -202,8 +202,8 @@
     "def8a58a82e2ef67a264da74": {
       "id": "def8a58a82e2ef67a264da74",
       "n": "Nahian",
-      "pn": 8095,
-      "u": "player8095",
+      "pn": 8133,
+      "u": "player8133",
       "best": 10794,
       "coins": 58,
       "spent": 0,
@@ -217,47 +217,32 @@
     "cb59f0f479e584ded9319efb": {
       "id": "cb59f0f479e584ded9319efb",
       "n": "Fghh good gjk",
-      "pn": 8096,
-      "u": "player8096",
-      "best": 11522,
-      "coins": 127,
+      "pn": 8134,
+      "u": "player8134",
+      "best": 4745,
+      "coins": 77,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797482091562,
-      "updatedAt": 1797482715328,
+      "updatedAt": 1797482539441,
       "registeredAtDhaka": "17/12/2026 10:34:51"
     },
-    "d138d970b7f5f7b4abdb9c58": {
-      "id": "d138d970b7f5f7b4abdb9c58",
-      "n": "Dibbo",
-      "pn": 8097,
-      "u": "player8097",
-      "best": 0,
-      "coins": 20,
+    "661ab3ee533681d0e9f4e83f": {
+      "id": "661ab3ee533681d0e9f4e83f",
+      "n": "Arnav",
+      "pn": 8135,
+      "u": "player8135",
+      "best": 13453,
+      "coins": 61,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797483408685,
-      "updatedAt": 1797483695658,
-      "registeredAtDhaka": "17/12/2026 10:56:48"
-    },
-    "ef2746dca1554c7b4c477915": {
-      "id": "ef2746dca1554c7b4c477915",
-      "n": "Nur Mohammad",
-      "pn": 8098,
-      "u": "player8098",
-      "best": 255,
-      "coins": 7,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797483493276,
-      "updatedAt": 1797483493276,
-      "registeredAtDhaka": "17/12/2026 10:58:13"
+      "createdAt": 1797483709821,
+      "updatedAt": 1797483709820,
+      "registeredAtDhaka": "17/12/2026 11:01:49"
     }
   }
 }
