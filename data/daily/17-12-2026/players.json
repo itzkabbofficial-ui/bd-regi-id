@@ -91,7 +91,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797448497349,
-      "updatedAt": 1797524271470,
+      "updatedAt": 1797524261211,
       "registeredAtDhaka": "17/12/2026 01:14:57"
     },
     "93c018104933efff1e34095c": {
@@ -1534,24 +1534,6 @@
       "updatedAt": 1797521755249,
       "registeredAtDhaka": "17/12/2026 21:31:45"
     },
-    "d901f6332a052a8d894d6cd4": {
-      "id": "d901f6332a052a8d894d6cd4",
-      "n": "Firoz",
-      "pn": 9668,
-      "u": "player9668",
-      "best": 1280,
-      "coins": 22,
-      "spent": 0,
-      "exp": 10,
-      "games": 1,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797522173787,
-      "updatedAt": 1797522449025,
-      "registeredAtDhaka": "17/12/2026 21:42:53"
-    },
     "57a4a510dbedd120b755cb6a": {
       "id": "57a4a510dbedd120b755cb6a",
       "n": "Nahid",
@@ -1963,7 +1945,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797524057105,
-      "updatedAt": 1797524270123,
+      "updatedAt": 1797524259791,
       "registeredAtDhaka": "17/12/2026 22:14:17"
     },
     "8a90d97c5af140f7f7c41401": {
@@ -1981,16 +1963,34 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797524063755,
-      "updatedAt": 1797524139308,
+      "updatedAt": 1797524154606,
       "registeredAtDhaka": "17/12/2026 22:14:23"
     },
-    "d5aa910627c7cbc18cafd166": {
-      "id": "d5aa910627c7cbc18cafd166",
-      "n": "Ogdhvc",
+    "d901f6332a052a8d894d6cd4": {
+      "id": "d901f6332a052a8d894d6cd4",
+      "n": "Firoz",
       "pn": 9738,
       "u": "player9738",
-      "best": 0,
-      "coins": 0,
+      "best": 1280,
+      "coins": 22,
+      "spent": 0,
+      "exp": 10,
+      "games": 1,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797522173787,
+      "updatedAt": 1797522449025,
+      "registeredAtDhaka": "17/12/2026 21:42:53"
+    },
+    "4deb5b3c9c08883e01907c4d": {
+      "id": "4deb5b3c9c08883e01907c4d",
+      "n": "Khalil bomblast",
+      "pn": 9739,
+      "u": "player9739",
+      "best": 1385,
+      "coins": 7,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -1998,9 +1998,9 @@
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797524272255,
-      "updatedAt": 1797524272255,
-      "registeredAtDhaka": "17/12/2026 22:17:52"
+      "createdAt": 1797524275495,
+      "updatedAt": 1797524275494,
+      "registeredAtDhaka": "17/12/2026 22:17:55"
     }
   }
 }
