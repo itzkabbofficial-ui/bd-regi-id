@@ -567,17 +567,17 @@
       "n": "Kansha gorom",
       "pn": 8960,
       "u": "player8960",
-      "best": 0,
-      "coins": 0,
+      "best": 15606,
+      "coins": 26,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797491994108,
-      "updatedAt": 1797492123512,
+      "updatedAt": 1797492134227,
       "registeredAtDhaka": "17/12/2026 13:19:54"
     },
     "50c179ff93659506b0163d01": {
@@ -595,7 +595,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797492133485,
-      "updatedAt": 1797492133485,
+      "updatedAt": 1797492134303,
       "registeredAtDhaka": "17/12/2026 13:22:13"
     }
   }
