@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 14,
+  "totalRegistered": 15,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -213,6 +213,21 @@
       "createdAt": 1797479447201,
       "updatedAt": 1797479547468,
       "registeredAtDhaka": "17/12/2026 09:50:47"
+    },
+    "cb59f0f479e584ded9319efb": {
+      "id": "cb59f0f479e584ded9319efb",
+      "n": "Fghh good gjk",
+      "pn": 8058,
+      "u": "player8058",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797482091562,
+      "updatedAt": 1797482091562,
+      "registeredAtDhaka": "17/12/2026 10:34:51"
     }
   }
 }
