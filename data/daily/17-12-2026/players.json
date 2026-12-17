@@ -549,17 +549,17 @@
       "n": "Kalo",
       "pn": 9081,
       "u": "player9081",
-      "best": 945,
-      "coins": 93,
+      "best": 8001,
+      "coins": 154,
       "spent": 0,
-      "exp": 50,
-      "games": 5,
+      "exp": 60,
+      "games": 6,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797488735692,
-      "updatedAt": 1797503212321,
+      "updatedAt": 1797503288169,
       "registeredAtDhaka": "17/12/2026 12:25:35"
     },
     "019560a2a610b75ee705164b": {
@@ -1099,7 +1099,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797503136822,
-      "updatedAt": 1797503194888,
+      "updatedAt": 1797503280117,
       "registeredAtDhaka": "17/12/2026 16:25:36"
     },
     "4054847f01e0b52801279c56": {
