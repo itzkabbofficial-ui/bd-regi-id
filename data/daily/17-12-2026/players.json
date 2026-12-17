@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 23,
+  "totalRegistered": 24,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -364,11 +364,29 @@
       "updatedAt": 1797487323495,
       "registeredAtDhaka": "17/12/2026 11:54:31"
     },
+    "d35051d83e0a34d29ac6e93d": {
+      "id": "d35051d83e0a34d29ac6e93d",
+      "n": "Shohag",
+      "pn": 8842,
+      "u": "player8842",
+      "best": 14335,
+      "coins": 68,
+      "spent": 0,
+      "exp": 20,
+      "games": 2,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797487707197,
+      "updatedAt": 1797488232897,
+      "registeredAtDhaka": "17/12/2026 12:08:27"
+    },
     "839e207c589eb35d7402af05": {
       "id": "839e207c589eb35d7402af05",
       "n": "tomar bou",
-      "pn": 8799,
-      "u": "player8799",
+      "pn": 8851,
+      "u": "player8851",
       "best": 7704,
       "coins": 71,
       "spent": 0,
@@ -385,8 +403,8 @@
     "c3026360324eb29884f83d9a": {
       "id": "c3026360324eb29884f83d9a",
       "n": "WASI FARIQ",
-      "pn": 8800,
-      "u": "player8800",
+      "pn": 8852,
+      "u": "player8852",
       "best": 2910,
       "coins": 64,
       "spent": 0,
@@ -397,26 +415,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797487377381,
-      "updatedAt": 1797487853704,
+      "updatedAt": 1797487876037,
       "registeredAtDhaka": "17/12/2026 12:02:57"
     },
-    "d35051d83e0a34d29ac6e93d": {
-      "id": "d35051d83e0a34d29ac6e93d",
-      "n": "Shohag",
-      "pn": 8842,
-      "u": "player8842",
-      "best": 2395,
-      "coins": 63,
+    "38c7e1478485e3b120572c90": {
+      "id": "38c7e1478485e3b120572c90",
+      "n": "Fahim",
+      "pn": 8853,
+      "u": "player8853",
+      "best": 0,
+      "coins": 0,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 0,
+      "games": 0,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797487707197,
-      "updatedAt": 1797488055253,
-      "registeredAtDhaka": "17/12/2026 12:08:27"
+      "createdAt": 1797488715432,
+      "updatedAt": 1797488715432,
+      "registeredAtDhaka": "17/12/2026 12:25:15"
     }
   }
 }
