@@ -1423,7 +1423,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797512540233,
-      "updatedAt": 1797512799594,
+      "updatedAt": 1797512812116,
       "registeredAtDhaka": "17/12/2026 19:02:20"
     },
     "1ddb194da41a665910f3e206": {
@@ -1431,8 +1431,8 @@
       "n": "Jonayed",
       "pn": 9380,
       "u": "player9380",
-      "best": 140,
-      "coins": 7,
+      "best": 1170,
+      "coins": 34,
       "spent": 0,
       "exp": 20,
       "games": 2,
@@ -1441,7 +1441,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797512635013,
-      "updatedAt": 1797512800423,
+      "updatedAt": 1797512811933,
       "registeredAtDhaka": "17/12/2026 19:03:55"
     },
     "8c0d2c9776c9ded3b6d9f900": {
@@ -1477,7 +1477,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797512121668,
-      "updatedAt": 1797512794877,
+      "updatedAt": 1797512805095,
       "registeredAtDhaka": "17/12/2026 18:55:21"
     }
   }
