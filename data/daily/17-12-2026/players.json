@@ -1395,17 +1395,17 @@
       "n": "Tanvir",
       "pn": 9377,
       "u": "player9377",
-      "best": 140,
-      "coins": 7,
+      "best": 200,
+      "coins": 14,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797512511349,
-      "updatedAt": 1797513157246,
+      "updatedAt": 1797513191817,
       "registeredAtDhaka": "17/12/2026 19:01:51"
     },
     "8d591b4cb5c49020eec3f4aa": {
@@ -1441,7 +1441,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797512540233,
-      "updatedAt": 1797513156794,
+      "updatedAt": 1797513188136,
       "registeredAtDhaka": "17/12/2026 19:02:20"
     },
     "1ddb194da41a665910f3e206": {
@@ -1495,7 +1495,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797513165755,
-      "updatedAt": 1797513165755,
+      "updatedAt": 1797513184976,
       "registeredAtDhaka": "17/12/2026 19:12:45"
     }
   }
