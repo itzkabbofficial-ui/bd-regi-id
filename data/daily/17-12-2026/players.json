@@ -1531,7 +1531,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797514037035,
-      "updatedAt": 1797514131427,
+      "updatedAt": 1797514157303,
       "registeredAtDhaka": "17/12/2026 19:27:17"
     },
     "da01c4053d2b48c9a3303d8f": {
@@ -1539,17 +1539,17 @@
       "n": "K.G.F AYAN",
       "pn": 9449,
       "u": "player9449",
-      "best": 0,
-      "coins": 0,
+      "best": 415,
+      "coins": 12,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797514088098,
-      "updatedAt": 1797514134969,
+      "updatedAt": 1797514162291,
       "registeredAtDhaka": "17/12/2026 19:28:08"
     }
   }
