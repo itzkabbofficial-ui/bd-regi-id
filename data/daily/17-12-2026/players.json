@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 42,
+  "totalRegistered": 43,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -595,7 +595,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797496591425,
-      "updatedAt": 1797496749527,
+      "updatedAt": 1797496759858,
       "registeredAtDhaka": "17/12/2026 14:36:31"
     },
     "d35051d83e0a34d29ac6e93d": {
@@ -759,6 +759,24 @@
       "createdAt": 1797491672426,
       "updatedAt": 1797492298809,
       "registeredAtDhaka": "17/12/2026 13:14:32"
+    },
+    "80f368af2c76098308cc2fae": {
+      "id": "80f368af2c76098308cc2fae",
+      "n": "Jon Abraham",
+      "pn": 9078,
+      "u": "player9078",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797496761092,
+      "updatedAt": 1797496761092,
+      "registeredAtDhaka": "17/12/2026 14:39:21"
     }
   }
 }
