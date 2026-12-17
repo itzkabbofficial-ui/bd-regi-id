@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 22,
+  "totalRegistered": 23,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -372,14 +372,14 @@
       "best": 7704,
       "coins": 71,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797487138307,
-      "updatedAt": 1797487705134,
+      "updatedAt": 1797487741230,
       "registeredAtDhaka": "17/12/2026 11:58:58"
     },
     "c3026360324eb29884f83d9a": {
@@ -390,15 +390,33 @@
       "best": 2910,
       "coins": 64,
       "spent": 0,
-      "exp": 40,
-      "games": 4,
+      "exp": 50,
+      "games": 5,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797487377381,
-      "updatedAt": 1797487703793,
+      "updatedAt": 1797487741720,
       "registeredAtDhaka": "17/12/2026 12:02:57"
+    },
+    "d35051d83e0a34d29ac6e93d": {
+      "id": "d35051d83e0a34d29ac6e93d",
+      "n": "Shohag",
+      "pn": 8846,
+      "u": "player8846",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797487707197,
+      "updatedAt": 1797487739969,
+      "registeredAtDhaka": "17/12/2026 12:08:27"
     }
   }
 }
