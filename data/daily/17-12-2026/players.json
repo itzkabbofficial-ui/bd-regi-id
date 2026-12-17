@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 110,
+  "totalRegistered": 111,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -91,7 +91,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797448497349,
-      "updatedAt": 1797524228885,
+      "updatedAt": 1797524271470,
       "registeredAtDhaka": "17/12/2026 01:14:57"
     },
     "93c018104933efff1e34095c": {
@@ -1963,7 +1963,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797524057105,
-      "updatedAt": 1797524228439,
+      "updatedAt": 1797524270123,
       "registeredAtDhaka": "17/12/2026 22:14:17"
     },
     "8a90d97c5af140f7f7c41401": {
@@ -1983,6 +1983,24 @@
       "createdAt": 1797524063755,
       "updatedAt": 1797524139308,
       "registeredAtDhaka": "17/12/2026 22:14:23"
+    },
+    "d5aa910627c7cbc18cafd166": {
+      "id": "d5aa910627c7cbc18cafd166",
+      "n": "Ogdhvc",
+      "pn": 9738,
+      "u": "player9738",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797524272255,
+      "updatedAt": 1797524272255,
+      "registeredAtDhaka": "17/12/2026 22:17:52"
     }
   }
 }
