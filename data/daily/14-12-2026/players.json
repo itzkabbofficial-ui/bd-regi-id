@@ -4,21 +4,6 @@
   "timezone": "Asia/Dhaka (UTC+6)",
   "totalRegistered": 87,
   "players": {
-    "834f37c3c3f9a36795e80e30": {
-      "id": "834f37c3c3f9a36795e80e30",
-      "n": "Labib",
-      "pn": 483,
-      "u": "player483",
-      "best": 3555,
-      "coins": 103,
-      "spent": 0,
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797186707075,
-      "updatedAt": 1797187106410,
-      "registeredAtDhaka": "14/12/2026 00:31:47"
-    },
     "ff2315e61ac68ed16e9a73cc": {
       "id": "ff2315e61ac68ed16e9a73cc",
       "n": "Erad",
@@ -1308,6 +1293,21 @@
       "createdAt": 1797185213391,
       "updatedAt": 1797185262066,
       "registeredAtDhaka": "14/12/2026 00:06:53"
+    },
+    "834f37c3c3f9a36795e80e30": {
+      "id": "834f37c3c3f9a36795e80e30",
+      "n": "Labib",
+      "pn": 7826,
+      "u": "player7826",
+      "best": 3555,
+      "coins": 103,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797186707075,
+      "updatedAt": 1797187106410,
+      "registeredAtDhaka": "14/12/2026 00:31:47"
     }
   }
 }
