@@ -82,7 +82,7 @@
       "pn": 7147,
       "u": "player7147",
       "best": 7595,
-      "coins": 204,
+      "coins": 224,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -91,7 +91,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797448497349,
-      "updatedAt": 1797524075437,
+      "updatedAt": 1797524098749,
       "registeredAtDhaka": "17/12/2026 01:14:57"
     },
     "93c018104933efff1e34095c": {
@@ -1534,6 +1534,24 @@
       "updatedAt": 1797521755249,
       "registeredAtDhaka": "17/12/2026 21:31:45"
     },
+    "d901f6332a052a8d894d6cd4": {
+      "id": "d901f6332a052a8d894d6cd4",
+      "n": "Firoz",
+      "pn": 9668,
+      "u": "player9668",
+      "best": 1280,
+      "coins": 22,
+      "spent": 0,
+      "exp": 10,
+      "games": 1,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797522173787,
+      "updatedAt": 1797522449025,
+      "registeredAtDhaka": "17/12/2026 21:42:53"
+    },
     "57a4a510dbedd120b755cb6a": {
       "id": "57a4a510dbedd120b755cb6a",
       "n": "Nahid",
@@ -1945,26 +1963,8 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797524057105,
-      "updatedAt": 1797524071319,
+      "updatedAt": 1797524091972,
       "registeredAtDhaka": "17/12/2026 22:14:17"
-    },
-    "d901f6332a052a8d894d6cd4": {
-      "id": "d901f6332a052a8d894d6cd4",
-      "n": "Firoz",
-      "pn": 9735,
-      "u": "player9735",
-      "best": 1280,
-      "coins": 22,
-      "spent": 0,
-      "exp": 10,
-      "games": 1,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797522173787,
-      "updatedAt": 1797522449025,
-      "registeredAtDhaka": "17/12/2026 21:42:53"
     },
     "8a90d97c5af140f7f7c41401": {
       "id": "8a90d97c5af140f7f7c41401",
@@ -1981,7 +1981,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797524063755,
-      "updatedAt": 1797524078532,
+      "updatedAt": 1797524099295,
       "registeredAtDhaka": "17/12/2026 22:14:23"
     }
   }
