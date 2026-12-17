@@ -91,7 +91,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797534742641,
-      "updatedAt": 1797535326533,
+      "updatedAt": 1797535356783,
       "registeredAtDhaka": "18/12/2026 01:12:22"
     },
     "b4c96f0264cae060eea82465": {
@@ -117,17 +117,17 @@
       "n": "জিসান হাওলাদার",
       "pn": 9986,
       "u": "player9986",
-      "best": 0,
-      "coins": 0,
+      "best": 3875,
+      "coins": 37,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797535268365,
-      "updatedAt": 1797535322591,
+      "updatedAt": 1797535362739,
       "registeredAtDhaka": "18/12/2026 01:21:08"
     }
   }
