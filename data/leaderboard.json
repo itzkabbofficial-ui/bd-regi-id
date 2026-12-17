@@ -632,6 +632,15 @@
       "sp": 0
     },
     {
+      "n": "Gsisgbskdsbs",
+      "s": 9874,
+      "p": 47,
+      "a": "New Market",
+      "id": "86db10daed",
+      "pn": 9485,
+      "sp": 0
+    },
+    {
       "n": "Joydev",
       "s": 9705,
       "p": 54,
@@ -1790,15 +1799,6 @@
       "a": "Police Plaza",
       "id": "eff684831f",
       "pn": 3575,
-      "sp": 0
-    },
-    {
-      "n": "Sajid",
-      "s": 2130,
-      "p": 22,
-      "a": "Katabon",
-      "id": "dcc1738879",
-      "pn": 4099,
       "sp": 0
     }
   ],
