@@ -871,7 +871,7 @@
       "p": 59,
       "a": "Bhanga Circle",
       "id": "65c6fa78e4",
-      "pn": 8934,
+      "pn": 6593,
       "sp": 0
     },
     {
@@ -1469,6 +1469,15 @@
       "sp": 0
     },
     {
+      "n": "Abrar",
+      "s": 2620,
+      "p": 31,
+      "a": "Haji Biriyani St",
+      "id": "50febf4b54",
+      "pn": 9106,
+      "sp": 0
+    },
+    {
       "n": "SK seyam",
       "s": 2575,
       "p": 30,
@@ -1790,15 +1799,6 @@
       "a": "Shahbag",
       "id": "d0465e34fb",
       "pn": 1362,
-      "sp": 0
-    },
-    {
-      "n": "MMmmmmmmmmmmmmmm",
-      "s": 1345,
-      "p": 26,
-      "a": "Shahbag",
-      "id": "7e183623b3",
-      "pn": 1894,
       "sp": 0
     }
   ],
