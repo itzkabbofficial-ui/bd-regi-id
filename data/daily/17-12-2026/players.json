@@ -487,7 +487,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797496591425,
-      "updatedAt": 1797516590467,
+      "updatedAt": 1797516600112,
       "registeredAtDhaka": "17/12/2026 14:36:31"
     },
     "80f368af2c76098308cc2fae": {
@@ -1647,8 +1647,8 @@
       "n": "Miraj",
       "pn": 9516,
       "u": "player9516",
-      "best": 1085,
-      "coins": 17,
+      "best": 2100,
+      "coins": 30,
       "spent": 0,
       "exp": 20,
       "games": 2,
@@ -1657,7 +1657,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797516393922,
-      "updatedAt": 1797516586350,
+      "updatedAt": 1797516627543,
       "registeredAtDhaka": "17/12/2026 20:06:33"
     },
     "49a9a457ec32758ddc7541c4": {
