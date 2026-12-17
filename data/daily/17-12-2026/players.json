@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 16,
+  "totalRegistered": 17,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -187,8 +187,8 @@
     "b225af8b8459fe8ae39bf53c": {
       "id": "b225af8b8459fe8ae39bf53c",
       "n": "Turjo",
-      "pn": 8208,
-      "u": "player8208",
+      "pn": 8170,
+      "u": "player8170",
       "best": 3669,
       "coins": 63,
       "spent": 0,
@@ -202,8 +202,8 @@
     "def8a58a82e2ef67a264da74": {
       "id": "def8a58a82e2ef67a264da74",
       "n": "Nahian",
-      "pn": 8209,
-      "u": "player8209",
+      "pn": 8171,
+      "u": "player8171",
       "best": 10794,
       "coins": 58,
       "spent": 0,
@@ -217,8 +217,8 @@
     "cb59f0f479e584ded9319efb": {
       "id": "cb59f0f479e584ded9319efb",
       "n": "Fghh good gjk",
-      "pn": 8210,
-      "u": "player8210",
+      "pn": 8172,
+      "u": "player8172",
       "best": 4745,
       "coins": 77,
       "spent": 0,
@@ -232,8 +232,8 @@
     "661ab3ee533681d0e9f4e83f": {
       "id": "661ab3ee533681d0e9f4e83f",
       "n": "Arnav",
-      "pn": 8211,
-      "u": "player8211",
+      "pn": 8173,
+      "u": "player8173",
       "best": 13453,
       "coins": 61,
       "spent": 0,
@@ -243,6 +243,21 @@
       "createdAt": 1797483709821,
       "updatedAt": 1797483709820,
       "registeredAtDhaka": "17/12/2026 11:01:49"
+    },
+    "ed3755b21145026aae0442b5": {
+      "id": "ed3755b21145026aae0442b5",
+      "n": "Azmayn",
+      "pn": 8174,
+      "u": "player8174",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797485276820,
+      "updatedAt": 1797485276820,
+      "registeredAtDhaka": "17/12/2026 11:27:56"
     }
   }
 }
