@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 76,
+  "totalRegistered": 77,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -1371,6 +1371,24 @@
       "createdAt": 1797511346752,
       "updatedAt": 1797511346752,
       "registeredAtDhaka": "17/12/2026 18:42:26"
+    },
+    "f87687bb756529952b97cb93": {
+      "id": "f87687bb756529952b97cb93",
+      "n": "Tp king 👑 kobra",
+      "pn": 9351,
+      "u": "player9351",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797512121668,
+      "updatedAt": 1797512121668,
+      "registeredAtDhaka": "17/12/2026 18:55:21"
     }
   }
 }
