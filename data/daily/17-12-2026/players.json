@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 99,
+  "totalRegistered": 100,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -1785,6 +1785,24 @@
       "createdAt": 1797514922172,
       "updatedAt": 1797515464109,
       "registeredAtDhaka": "17/12/2026 19:42:02"
+    },
+    "fad51ae0c24a64e10a85d5da": {
+      "id": "fad51ae0c24a64e10a85d5da",
+      "n": "Md Ibrahim rafsa",
+      "pn": 9614,
+      "u": "player9614",
+      "best": 1060,
+      "coins": 26,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797520658396,
+      "updatedAt": 1797520658395,
+      "registeredAtDhaka": "17/12/2026 21:17:38"
     }
   }
 }
