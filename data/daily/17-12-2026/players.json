@@ -822,14 +822,14 @@
       "best": 2620,
       "coins": 60,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797497899097,
-      "updatedAt": 1797498207880,
+      "updatedAt": 1797498228893,
       "registeredAtDhaka": "17/12/2026 14:58:19"
     },
     "77e3c76b2646fa5e23850dc4": {
@@ -838,16 +838,16 @@
       "pn": 9111,
       "u": "player9111",
       "best": 540,
-      "coins": 27,
+      "coins": 34,
       "spent": 0,
-      "exp": 40,
-      "games": 4,
+      "exp": 50,
+      "games": 5,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797498049673,
-      "updatedAt": 1797498207227,
+      "updatedAt": 1797498222610,
       "registeredAtDhaka": "17/12/2026 15:00:49"
     },
     "6877122c9c0d17c57d927ee2": {
@@ -865,7 +865,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797498109959,
-      "updatedAt": 1797498208794,
+      "updatedAt": 1797498219636,
       "registeredAtDhaka": "17/12/2026 15:01:49"
     },
     "4cf89b92492d2ede16470a22": {
@@ -873,8 +873,8 @@
       "n": "tuhin",
       "pn": 9121,
       "u": "player9121",
-      "best": 0,
-      "coins": 0,
+      "best": 830,
+      "coins": 17,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -883,7 +883,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797498160461,
-      "updatedAt": 1797498214744,
+      "updatedAt": 1797498227910,
       "registeredAtDhaka": "17/12/2026 15:02:40"
     },
     "25c50a07468f41d96f3f0581": {
@@ -901,7 +901,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797498160963,
-      "updatedAt": 1797498213292,
+      "updatedAt": 1797498226367,
       "registeredAtDhaka": "17/12/2026 15:02:40"
     }
   }
