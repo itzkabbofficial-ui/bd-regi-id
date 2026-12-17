@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 74,
+  "totalRegistered": 75,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -1207,7 +1207,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797498160963,
-      "updatedAt": 1797511197138,
+      "updatedAt": 1797511216738,
       "registeredAtDhaka": "17/12/2026 15:02:40"
     },
     "208d4be485893519ee5434ba": {
@@ -1335,6 +1335,24 @@
       "createdAt": 1797508716098,
       "updatedAt": 1797508793127,
       "registeredAtDhaka": "17/12/2026 17:58:36"
+    },
+    "167b4c3f94b5ed1e07c0ca3f": {
+      "id": "167b4c3f94b5ed1e07c0ca3f",
+      "n": "Ariyan Insta maker",
+      "pn": 9296,
+      "u": "player9296",
+      "best": 3175,
+      "coins": 40,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797511217928,
+      "updatedAt": 1797511217927,
+      "registeredAtDhaka": "17/12/2026 18:40:17"
     }
   }
 }
