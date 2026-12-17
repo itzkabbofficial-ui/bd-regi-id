@@ -1243,7 +1243,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797508625272,
-      "updatedAt": 1797508656976,
+      "updatedAt": 1797514541735,
       "registeredAtDhaka": "17/12/2026 17:57:05"
     },
     "f87687bb756529952b97cb93": {
@@ -1521,17 +1521,17 @@
       "n": "salman",
       "pn": 9448,
       "u": "player9448",
-      "best": 3720,
-      "coins": 56,
+      "best": 7756,
+      "coins": 96,
       "spent": 0,
-      "exp": 30,
-      "games": 3,
+      "exp": 40,
+      "games": 4,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797514037035,
-      "updatedAt": 1797514476560,
+      "updatedAt": 1797514547633,
       "registeredAtDhaka": "17/12/2026 19:27:17"
     },
     "da01c4053d2b48c9a3303d8f": {
@@ -1585,7 +1585,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797514402290,
-      "updatedAt": 1797514482982,
+      "updatedAt": 1797514540512,
       "registeredAtDhaka": "17/12/2026 19:33:22"
     }
   }
