@@ -631,7 +631,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797494723319,
-      "updatedAt": 1797495523968,
+      "updatedAt": 1797495650704,
       "registeredAtDhaka": "17/12/2026 14:05:23"
     },
     "4054847f01e0b52801279c56": {
@@ -685,7 +685,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797495378275,
-      "updatedAt": 1797495568052,
+      "updatedAt": 1797495662918,
       "registeredAtDhaka": "17/12/2026 14:16:18"
     },
     "4c79bcb1b7807608b2da87c5": {
@@ -693,17 +693,17 @@
       "n": "Gbb",
       "pn": 9038,
       "u": "player9038",
-      "best": 0,
-      "coins": 20,
+      "best": 11315,
+      "coins": 80,
       "spent": 0,
-      "exp": 60,
-      "games": 6,
+      "exp": 70,
+      "games": 7,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797495478118,
-      "updatedAt": 1797495574850,
+      "updatedAt": 1797495666330,
       "registeredAtDhaka": "17/12/2026 14:17:58"
     }
   }
