@@ -1380,14 +1380,14 @@
       "best": 3085,
       "coins": 144,
       "spent": 0,
-      "exp": 90,
-      "games": 9,
+      "exp": 100,
+      "games": 10,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797512121668,
-      "updatedAt": 1797513406343,
+      "updatedAt": 1797513418386,
       "registeredAtDhaka": "17/12/2026 18:55:21"
     },
     "59d551d91c33fc1d581338ab": {
@@ -1485,17 +1485,17 @@
       "n": "Md sunny",
       "pn": 9406,
       "u": "player9406",
-      "best": 495,
-      "coins": 36,
+      "best": 8543,
+      "coins": 78,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797513165755,
-      "updatedAt": 1797513407043,
+      "updatedAt": 1797513474884,
       "registeredAtDhaka": "17/12/2026 19:12:45"
     },
     "49a9a457ec32758ddc7541c4": {
@@ -1513,7 +1513,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797513335799,
-      "updatedAt": 1797513414832,
+      "updatedAt": 1797513476257,
       "registeredAtDhaka": "17/12/2026 19:15:35"
     }
   }
