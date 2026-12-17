@@ -38,6 +38,15 @@
       "sp": 0
     },
     {
+      "n": "Kawua",
+      "s": 37976,
+      "p": 88,
+      "a": "Postogola Bridge",
+      "id": "c68d9d3307",
+      "pn": 9166,
+      "sp": 0
+    },
+    {
       "n": "faaaaah",
       "s": 35747,
       "p": 46,
@@ -1791,15 +1800,6 @@
       "id": "7cfa23b1a1",
       "pn": 6269,
       "sp": 0
-    },
-    {
-      "n": "সাজিত মোল্লা",
-      "s": 1440,
-      "p": 20,
-      "a": "Asad Gate",
-      "id": "dceda2e6cb",
-      "pn": 3576,
-      "sp": 0
     }
   ],
   "all": [
@@ -1858,6 +1858,15 @@
       "sp": 0
     },
     {
+      "n": "Kawua",
+      "s": 37976,
+      "p": 88,
+      "a": "Postogola Bridge",
+      "id": "c68d9d3307",
+      "pn": 9166,
+      "sp": 0
+    },
+    {
       "n": "faaaaah",
       "s": 35747,
       "p": 46,
@@ -1882,15 +1891,6 @@
       "a": "National Parliament",
       "id": "6d2d6084eb",
       "pn": 598,
-      "sp": 0
-    },
-    {
-      "n": "Adnan...vai",
-      "s": 31729,
-      "p": 71,
-      "a": "Uttara Center",
-      "id": "d7fde5d556",
-      "pn": 46,
       "sp": 0
     }
   ]
