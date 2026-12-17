@@ -1233,17 +1233,17 @@
       "n": "ABDULLAH",
       "pn": 9253,
       "u": "player9253",
-      "best": 0,
-      "coins": 0,
+      "best": 1035,
+      "coins": 28,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797507256063,
-      "updatedAt": 1797507346205,
+      "updatedAt": 1797507355414,
       "registeredAtDhaka": "17/12/2026 17:34:16"
     },
     "d6960cec3327137d5c06a88d": {
@@ -1261,7 +1261,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797507286748,
-      "updatedAt": 1797507344299,
+      "updatedAt": 1797507353377,
       "registeredAtDhaka": "17/12/2026 17:34:46"
     },
     "f07ac6e54901217fefef7a67": {
@@ -1279,7 +1279,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797507311939,
-      "updatedAt": 1797507346406,
+      "updatedAt": 1797507348711,
       "registeredAtDhaka": "17/12/2026 17:35:11"
     }
   }
