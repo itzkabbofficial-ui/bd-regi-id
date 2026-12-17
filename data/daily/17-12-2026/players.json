@@ -1423,7 +1423,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797512540233,
-      "updatedAt": 1797513574902,
+      "updatedAt": 1797513608191,
       "registeredAtDhaka": "17/12/2026 19:02:20"
     },
     "1ddb194da41a665910f3e206": {
@@ -1503,17 +1503,17 @@
       "n": "Tp king 👑 kobra",
       "pn": 9431,
       "u": "player9431",
-      "best": 3085,
-      "coins": 174,
+      "best": 11964,
+      "coins": 227,
       "spent": 0,
-      "exp": 100,
-      "games": 10,
+      "exp": 110,
+      "games": 11,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797512121668,
-      "updatedAt": 1797513566061,
+      "updatedAt": 1797513617424,
       "registeredAtDhaka": "17/12/2026 18:55:21"
     }
   }
