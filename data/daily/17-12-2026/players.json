@@ -256,7 +256,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797485276820,
-      "updatedAt": 1797485580355,
+      "updatedAt": 1797485671379,
       "registeredAtDhaka": "17/12/2026 11:27:56"
     },
     "78b9d09f15fce8e5246555f7": {
@@ -279,14 +279,14 @@
       "n": "Oyazed",
       "pn": 8565,
       "u": "player8565",
-      "best": 0,
-      "coins": 0,
+      "best": 195,
+      "coins": 7,
       "spent": 0,
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797485650921,
-      "updatedAt": 1797485650921,
+      "updatedAt": 1797485676573,
       "registeredAtDhaka": "17/12/2026 11:34:10"
     }
   }
