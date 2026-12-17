@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 16,
+  "totalRegistered": 17,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -243,6 +243,21 @@
       "createdAt": 1797483408685,
       "updatedAt": 1797483408685,
       "registeredAtDhaka": "17/12/2026 10:56:48"
+    },
+    "ef2746dca1554c7b4c477915": {
+      "id": "ef2746dca1554c7b4c477915",
+      "n": "Nur Mohammad",
+      "pn": 8098,
+      "u": "player8098",
+      "best": 255,
+      "coins": 7,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797483493276,
+      "updatedAt": 1797483493276,
+      "registeredAtDhaka": "17/12/2026 10:58:13"
     }
   }
 }
