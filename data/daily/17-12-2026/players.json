@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 12,
+  "totalRegistered": 13,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -183,6 +183,21 @@
       "createdAt": 1797469284189,
       "updatedAt": 1797469284189,
       "registeredAtDhaka": "17/12/2026 07:01:24"
+    },
+    "b225af8b8459fe8ae39bf53c": {
+      "id": "b225af8b8459fe8ae39bf53c",
+      "n": "Turjo",
+      "pn": 8018,
+      "u": "player8018",
+      "best": 1305,
+      "coins": 20,
+      "spent": 0,
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797476928157,
+      "updatedAt": 1797476928156,
+      "registeredAtDhaka": "17/12/2026 09:08:48"
     }
   }
 }
