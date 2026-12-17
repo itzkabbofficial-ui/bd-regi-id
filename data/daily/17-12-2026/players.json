@@ -364,29 +364,11 @@
       "updatedAt": 1797487323495,
       "registeredAtDhaka": "17/12/2026 11:54:31"
     },
-    "d35051d83e0a34d29ac6e93d": {
-      "id": "d35051d83e0a34d29ac6e93d",
-      "n": "Shohag",
-      "pn": 8842,
-      "u": "player8842",
-      "best": 14335,
-      "coins": 68,
-      "spent": 0,
-      "exp": 10,
-      "games": 1,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797487707197,
-      "updatedAt": 1797488055875,
-      "registeredAtDhaka": "17/12/2026 12:08:27"
-    },
     "839e207c589eb35d7402af05": {
       "id": "839e207c589eb35d7402af05",
       "n": "tomar bou",
-      "pn": 8849,
-      "u": "player8849",
+      "pn": 8799,
+      "u": "player8799",
       "best": 7704,
       "coins": 71,
       "spent": 0,
@@ -403,8 +385,8 @@
     "c3026360324eb29884f83d9a": {
       "id": "c3026360324eb29884f83d9a",
       "n": "WASI FARIQ",
-      "pn": 8850,
-      "u": "player8850",
+      "pn": 8800,
+      "u": "player8800",
       "best": 2910,
       "coins": 64,
       "spent": 0,
@@ -415,8 +397,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797487377381,
-      "updatedAt": 1797487876037,
+      "updatedAt": 1797487853704,
       "registeredAtDhaka": "17/12/2026 12:02:57"
+    },
+    "d35051d83e0a34d29ac6e93d": {
+      "id": "d35051d83e0a34d29ac6e93d",
+      "n": "Shohag",
+      "pn": 8842,
+      "u": "player8842",
+      "best": 2395,
+      "coins": 63,
+      "spent": 0,
+      "exp": 20,
+      "games": 2,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797487707197,
+      "updatedAt": 1797488055253,
+      "registeredAtDhaka": "17/12/2026 12:08:27"
     }
   }
 }
