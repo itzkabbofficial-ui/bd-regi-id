@@ -784,7 +784,7 @@
       "pn": 9120,
       "u": "player9120",
       "best": 0,
-      "coins": 0,
+      "coins": 20,
       "spent": 0,
       "exp": 20,
       "games": 2,
@@ -793,7 +793,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797498109959,
-      "updatedAt": 1797498370188,
+      "updatedAt": 1797498394915,
       "registeredAtDhaka": "17/12/2026 15:01:49"
     },
     "4cf89b92492d2ede16470a22": {
@@ -919,7 +919,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797498360574,
-      "updatedAt": 1797498392758,
+      "updatedAt": 1797498395277,
       "registeredAtDhaka": "17/12/2026 15:06:00"
     }
   }
