@@ -2,7 +2,7 @@
   "date": "17/12/2026",
   "dateKey": "17-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 21,
+  "totalRegistered": 22,
   "players": {
     "6712dd3a9c1312bdc4a00f7f": {
       "id": "6712dd3a9c1312bdc4a00f7f",
@@ -217,7 +217,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797469284189,
-      "updatedAt": 1797487283707,
+      "updatedAt": 1797487415176,
       "registeredAtDhaka": "17/12/2026 07:01:24"
     },
     "b225af8b8459fe8ae39bf53c": {
@@ -379,8 +379,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797487138307,
-      "updatedAt": 1797487336179,
+      "updatedAt": 1797487517669,
       "registeredAtDhaka": "17/12/2026 11:58:58"
+    },
+    "c3026360324eb29884f83d9a": {
+      "id": "c3026360324eb29884f83d9a",
+      "n": "WASI FARIQ",
+      "pn": 8839,
+      "u": "player8839",
+      "best": 1890,
+      "coins": 23,
+      "spent": 0,
+      "exp": 20,
+      "games": 2,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797487377381,
+      "updatedAt": 1797487517949,
+      "registeredAtDhaka": "17/12/2026 12:02:57"
     }
   }
 }
