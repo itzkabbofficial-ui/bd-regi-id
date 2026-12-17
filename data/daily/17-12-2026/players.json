@@ -1963,7 +1963,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797524057105,
-      "updatedAt": 1797524801066,
+      "updatedAt": 1797524832602,
       "registeredAtDhaka": "17/12/2026 22:14:17"
     },
     "8a90d97c5af140f7f7c41401": {
@@ -2043,17 +2043,17 @@
       "n": "Na na pore lekhb",
       "pn": 9744,
       "u": "player9744",
-      "best": 0,
-      "coins": 0,
+      "best": 110,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797524807325,
-      "updatedAt": 1797524807325,
+      "updatedAt": 1797524839274,
       "registeredAtDhaka": "17/12/2026 22:26:47"
     }
   }
