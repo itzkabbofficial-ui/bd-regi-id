@@ -631,7 +631,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797494723319,
-      "updatedAt": 1797495482483,
+      "updatedAt": 1797495523968,
       "registeredAtDhaka": "17/12/2026 14:05:23"
     },
     "4054847f01e0b52801279c56": {
@@ -675,8 +675,8 @@
       "n": "saad",
       "pn": 9037,
       "u": "player9037",
-      "best": 0,
-      "coins": 0,
+      "best": 5689,
+      "coins": 34,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -685,7 +685,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797495378275,
-      "updatedAt": 1797495503636,
+      "updatedAt": 1797495568052,
       "registeredAtDhaka": "17/12/2026 14:16:18"
     },
     "4c79bcb1b7807608b2da87c5": {
@@ -694,7 +694,7 @@
       "pn": 9038,
       "u": "player9038",
       "best": 0,
-      "coins": 0,
+      "coins": 20,
       "spent": 0,
       "exp": 60,
       "games": 6,
@@ -703,7 +703,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797495478118,
-      "updatedAt": 1797495496512,
+      "updatedAt": 1797495574850,
       "registeredAtDhaka": "17/12/2026 14:17:58"
     }
   }
