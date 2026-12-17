@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 9,
+  "totalRegistered": 10,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -165,6 +165,24 @@
       "createdAt": 1797546249894,
       "updatedAt": 1797546470026,
       "registeredAtDhaka": "18/12/2026 04:24:09"
+    },
+    "35b34658132a22509dc4b727": {
+      "id": "35b34658132a22509dc4b727",
+      "n": "barkath ullah",
+      "pn": 10395,
+      "u": "player10395",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797549638594,
+      "updatedAt": 1797549638594,
+      "registeredAtDhaka": "18/12/2026 05:20:38"
     }
   }
 }
