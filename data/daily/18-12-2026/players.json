@@ -1881,17 +1881,17 @@
       "n": "Mr. Sheru Sher",
       "pn": 11930,
       "u": "player11930",
-      "best": 0,
-      "coins": 0,
+      "best": 800,
+      "coins": 9,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797616679856,
-      "updatedAt": 1797616679856,
+      "updatedAt": 1797616802948,
       "registeredAtDhaka": "18/12/2026 23:57:59"
     }
   }
