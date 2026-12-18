@@ -1000,7 +1000,7 @@
       "pn": 11669,
       "u": "player11669",
       "best": 5650,
-      "coins": 51,
+      "coins": 71,
       "spent": 0,
       "exp": 80,
       "games": 8,
@@ -1009,7 +1009,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797588564069,
-      "updatedAt": 1797607746219,
+      "updatedAt": 1797607776166,
       "registeredAtDhaka": "18/12/2026 16:09:24"
     },
     "4ea7d4a3f3b17b1a434e5173": {
@@ -1603,7 +1603,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797606105215,
-      "updatedAt": 1797607754591,
+      "updatedAt": 1797607775260,
       "registeredAtDhaka": "18/12/2026 21:01:45"
     },
     "afe42fd52bbd41de151c5347": {
@@ -1683,17 +1683,17 @@
       "n": "gop gop",
       "pn": 11768,
       "u": "player11768",
-      "best": 0,
-      "coins": 20,
+      "best": 3345,
+      "coins": 42,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797607451585,
-      "updatedAt": 1797607751710,
+      "updatedAt": 1797607762100,
       "registeredAtDhaka": "18/12/2026 21:24:11"
     },
     "3be24778b0a02c0cb6a4932c": {
@@ -1719,8 +1719,8 @@
       "n": "dkjflsn",
       "pn": 11770,
       "u": "player11770",
-      "best": 0,
-      "coins": 0,
+      "best": 3420,
+      "coins": 20,
       "spent": 0,
       "exp": 20,
       "games": 2,
@@ -1729,7 +1729,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797607676650,
-      "updatedAt": 1797607754642,
+      "updatedAt": 1797607767290,
       "registeredAtDhaka": "18/12/2026 21:27:56"
     }
   }
