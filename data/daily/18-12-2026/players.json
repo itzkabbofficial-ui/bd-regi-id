@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 73,
+  "totalRegistered": 74,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -289,7 +289,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797573011964,
-      "updatedAt": 1797597848222,
+      "updatedAt": 1797597849862,
       "registeredAtDhaka": "18/12/2026 11:50:11"
     },
     "4cb58c4054023bf6d35a9fb9": {
@@ -1317,6 +1317,24 @@
       "createdAt": 1797597285821,
       "updatedAt": 1797597344168,
       "registeredAtDhaka": "18/12/2026 18:34:45"
+    },
+    "fd047217ad14aa8c92d09cea": {
+      "id": "fd047217ad14aa8c92d09cea",
+      "n": "Bd teslaslapper",
+      "pn": 11589,
+      "u": "player11589",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797597851231,
+      "updatedAt": 1797597851231,
+      "registeredAtDhaka": "18/12/2026 18:44:11"
     }
   }
 }
