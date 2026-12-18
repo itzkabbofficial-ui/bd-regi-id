@@ -848,6 +848,15 @@
       "sp": 0
     },
     {
+      "n": "Muhammad shorif",
+      "s": 9587,
+      "p": 48,
+      "a": "Nawabpur",
+      "id": "0d988e7315",
+      "pn": 11681,
+      "sp": 0
+    },
+    {
       "n": "Kalo balok",
       "s": 9445,
       "p": 43,
@@ -1790,15 +1799,6 @@
       "a": "Kuril Flyover",
       "id": "81a8a9e11d",
       "pn": 1359,
-      "sp": 0
-    },
-    {
-      "n": "SOWROV",
-      "s": 3795,
-      "p": 32,
-      "a": "Jajira End",
-      "id": "acd00722a0",
-      "pn": 1753,
       "sp": 0
     }
   ],
