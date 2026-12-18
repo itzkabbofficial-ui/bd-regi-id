@@ -1009,7 +1009,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797588564069,
-      "updatedAt": 1797607572647,
+      "updatedAt": 1797607614388,
       "registeredAtDhaka": "18/12/2026 16:09:24"
     },
     "4ea7d4a3f3b17b1a434e5173": {
@@ -1603,7 +1603,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797606105215,
-      "updatedAt": 1797607567877,
+      "updatedAt": 1797607608699,
       "registeredAtDhaka": "18/12/2026 21:01:45"
     },
     "afe42fd52bbd41de151c5347": {
@@ -1693,7 +1693,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797607451585,
-      "updatedAt": 1797607574521,
+      "updatedAt": 1797607619043,
       "registeredAtDhaka": "18/12/2026 21:24:11"
     },
     "3be24778b0a02c0cb6a4932c": {
@@ -1701,17 +1701,17 @@
       "n": "Farabi",
       "pn": 11769,
       "u": "player11769",
-      "best": 0,
-      "coins": 0,
+      "best": 4905,
+      "coins": 11,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797607513793,
-      "updatedAt": 1797607571300,
+      "updatedAt": 1797607621356,
       "registeredAtDhaka": "18/12/2026 21:25:13"
     }
   }
