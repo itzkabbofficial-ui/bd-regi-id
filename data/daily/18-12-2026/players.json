@@ -415,7 +415,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797573477304,
-      "updatedAt": 1797574741881,
+      "updatedAt": 1797574775442,
       "registeredAtDhaka": "18/12/2026 11:57:57"
     },
     "59c6a04fa09e1d2e52d41af2": {
@@ -469,7 +469,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797574617224,
-      "updatedAt": 1797574748210,
+      "updatedAt": 1797574752246,
       "registeredAtDhaka": "18/12/2026 12:16:57"
     },
     "a95dbd9fa2df9ab9c365c81b": {
@@ -477,17 +477,17 @@
       "n": "ইব্রাহিম",
       "pn": 11083,
       "u": "player11083",
-      "best": 0,
-      "coins": 0,
+      "best": 190,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797574747094,
-      "updatedAt": 1797574748512,
+      "updatedAt": 1797574784841,
       "registeredAtDhaka": "18/12/2026 12:19:07"
     }
   }
