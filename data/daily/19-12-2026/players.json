@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 1,
+  "totalRegistered": 2,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -21,6 +21,24 @@
       "createdAt": 1797617039755,
       "updatedAt": 1797617194419,
       "registeredAtDhaka": "19/12/2026 00:03:59"
+    },
+    "0537ba8658695fa7738e8a8f": {
+      "id": "0537ba8658695fa7738e8a8f",
+      "n": "Liman",
+      "pn": 12108,
+      "u": "player12108",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797620048024,
+      "updatedAt": 1797620048024,
+      "registeredAtDhaka": "19/12/2026 00:54:08"
     }
   }
 }
