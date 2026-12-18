@@ -253,7 +253,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797572743278,
-      "updatedAt": 1797582051718,
+      "updatedAt": 1797582113050,
       "registeredAtDhaka": "18/12/2026 11:45:43"
     },
     "eb78b1df3fbe8aa04aca650a": {
@@ -721,7 +721,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797582079997,
-      "updatedAt": 1797582085907,
+      "updatedAt": 1797582113617,
       "registeredAtDhaka": "18/12/2026 14:21:19"
     },
     "35a7299accf5804c7476a50e": {
@@ -729,17 +729,17 @@
       "n": "Bike",
       "pn": 11226,
       "u": "player11226",
-      "best": 0,
-      "coins": 0,
+      "best": 210,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797582087442,
-      "updatedAt": 1797582087442,
+      "updatedAt": 1797582120379,
       "registeredAtDhaka": "18/12/2026 14:21:27"
     }
   }
