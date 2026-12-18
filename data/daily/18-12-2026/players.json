@@ -721,7 +721,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797580544278,
-      "updatedAt": 1797600978891,
+      "updatedAt": 1797601042061,
       "registeredAtDhaka": "18/12/2026 13:55:44"
     },
     "c5f495599c2d985361438361": {
@@ -1387,7 +1387,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797600538045,
-      "updatedAt": 1797600975337,
+      "updatedAt": 1797600991737,
       "registeredAtDhaka": "18/12/2026 19:28:58"
     },
     "e91fc39d042519359cde86f1": {
@@ -1449,17 +1449,17 @@
       "n": "Mahtab Ferdous",
       "pn": 11706,
       "u": "player11706",
-      "best": 0,
-      "coins": 0,
+      "best": 1340,
+      "coins": 25,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797600957876,
-      "updatedAt": 1797600978946,
+      "updatedAt": 1797601048864,
       "registeredAtDhaka": "18/12/2026 19:35:57"
     }
   }
