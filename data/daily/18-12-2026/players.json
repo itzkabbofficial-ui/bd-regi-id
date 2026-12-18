@@ -253,7 +253,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797573477304,
-      "updatedAt": 1797574330683,
+      "updatedAt": 1797574343414,
       "registeredAtDhaka": "18/12/2026 11:57:57"
     },
     "59c6a04fa09e1d2e52d41af2": {
@@ -271,7 +271,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797574233617,
-      "updatedAt": 1797574321831,
+      "updatedAt": 1797574343240,
       "registeredAtDhaka": "18/12/2026 12:10:33"
     },
     "09988ff5357ceb0e41cea426": {
@@ -325,7 +325,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797573011964,
-      "updatedAt": 1797574327813,
+      "updatedAt": 1797574348130,
       "registeredAtDhaka": "18/12/2026 11:50:11"
     },
     "4cb58c4054023bf6d35a9fb9": {
@@ -441,17 +441,17 @@
       "n": "Tashrif",
       "pn": 11079,
       "u": "player11079",
-      "best": 0,
-      "coins": 0,
+      "best": 180,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797574294515,
-      "updatedAt": 1797574326383,
+      "updatedAt": 1797574351652,
       "registeredAtDhaka": "18/12/2026 12:11:34"
     }
   }
