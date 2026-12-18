@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 10,
+  "totalRegistered": 11,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -183,6 +183,24 @@
       "createdAt": 1797549638594,
       "updatedAt": 1797549755507,
       "registeredAtDhaka": "18/12/2026 05:20:38"
+    },
+    "33c96fd5633a50da34ce1aa1": {
+      "id": "33c96fd5633a50da34ce1aa1",
+      "n": "সিয়াম",
+      "pn": 10548,
+      "u": "player10548",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797556582037,
+      "updatedAt": 1797556582037,
+      "registeredAtDhaka": "18/12/2026 07:16:22"
     }
   }
 }
