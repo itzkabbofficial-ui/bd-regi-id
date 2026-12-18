@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 64,
+  "totalRegistered": 65,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -1153,8 +1153,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797590559512,
-      "updatedAt": 1797590842098,
+      "updatedAt": 1797591060878,
       "registeredAtDhaka": "18/12/2026 16:42:39"
+    },
+    "4da6643ef0414727e7c75774": {
+      "id": "4da6643ef0414727e7c75774",
+      "n": "Jisan",
+      "pn": 11425,
+      "u": "player11425",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797591063304,
+      "updatedAt": 1797591063304,
+      "registeredAtDhaka": "18/12/2026 16:51:03"
     }
   }
 }
