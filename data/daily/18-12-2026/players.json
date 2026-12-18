@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 104,
+  "totalRegistered": 105,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -253,7 +253,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797572743278,
-      "updatedAt": 1797583784276,
+      "updatedAt": 1797616147227,
       "registeredAtDhaka": "18/12/2026 11:45:43"
     },
     "eb78b1df3fbe8aa04aca650a": {
@@ -1609,8 +1609,8 @@
     "31a50a8f6482df45bd4b4e78": {
       "id": "31a50a8f6482df45bd4b4e78",
       "n": "সাহিল",
-      "pn": 11915,
-      "u": "player11915",
+      "pn": 11877,
+      "u": "player11877",
       "best": 2080,
       "coins": 30,
       "spent": 0,
@@ -1627,8 +1627,8 @@
     "202a410409c3e59fe75e3ebd": {
       "id": "202a410409c3e59fe75e3ebd",
       "n": "কায়সার",
-      "pn": 11916,
-      "u": "player11916",
+      "pn": 11878,
+      "u": "player11878",
       "best": 5925,
       "coins": 48,
       "spent": 0,
@@ -1645,8 +1645,8 @@
     "39511474c034e5c524867827": {
       "id": "39511474c034e5c524867827",
       "n": "abul",
-      "pn": 11917,
-      "u": "player11917",
+      "pn": 11879,
+      "u": "player11879",
       "best": 615,
       "coins": 23,
       "spent": 0,
@@ -1663,8 +1663,8 @@
     "d63458064e0142dc8f3c0cff": {
       "id": "d63458064e0142dc8f3c0cff",
       "n": "Yoyo",
-      "pn": 11918,
-      "u": "player11918",
+      "pn": 11880,
+      "u": "player11880",
       "best": 1425,
       "coins": 28,
       "spent": 0,
@@ -1681,8 +1681,8 @@
     "4f55f9eaadf9b49a705b4ad0": {
       "id": "4f55f9eaadf9b49a705b4ad0",
       "n": "Hfhfhf",
-      "pn": 11919,
-      "u": "player11919",
+      "pn": 11881,
+      "u": "player11881",
       "best": 3350,
       "coins": 93,
       "spent": 0,
@@ -1699,8 +1699,8 @@
     "9033e69528824a560985cad4": {
       "id": "9033e69528824a560985cad4",
       "n": "সামসু মিয়া",
-      "pn": 11920,
-      "u": "player11920",
+      "pn": 11882,
+      "u": "player11882",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -1717,8 +1717,8 @@
     "2904fa933609e7d9d4256ae7": {
       "id": "2904fa933609e7d9d4256ae7",
       "n": "Joni",
-      "pn": 11921,
-      "u": "player11921",
+      "pn": 11883,
+      "u": "player11883",
       "best": 0,
       "coins": 20,
       "spent": 0,
@@ -1735,8 +1735,8 @@
     "63aeae14000a035f5a9e9e2e": {
       "id": "63aeae14000a035f5a9e9e2e",
       "n": "siddikaki",
-      "pn": 11922,
-      "u": "player11922",
+      "pn": 11884,
+      "u": "player11884",
       "best": 1805,
       "coins": 158,
       "spent": 0,
@@ -1753,8 +1753,8 @@
     "457061d422f46ca9bb78f74e": {
       "id": "457061d422f46ca9bb78f74e",
       "n": "Mahtab Ferdous",
-      "pn": 11923,
-      "u": "player11923",
+      "pn": 11885,
+      "u": "player11885",
       "best": 1340,
       "coins": 25,
       "spent": 0,
@@ -1771,8 +1771,8 @@
     "f1a06d0f84b12a89311b9bf1": {
       "id": "f1a06d0f84b12a89311b9bf1",
       "n": "Faysal",
-      "pn": 11924,
-      "u": "player11924",
+      "pn": 11886,
+      "u": "player11886",
       "best": 2030,
       "coins": 30,
       "spent": 0,
@@ -1789,8 +1789,8 @@
     "079e36587f34c9715e5a4f05": {
       "id": "079e36587f34c9715e5a4f05",
       "n": "Kala pasa",
-      "pn": 11925,
-      "u": "player11925",
+      "pn": 11887,
+      "u": "player11887",
       "best": 0,
       "coins": 50,
       "spent": 0,
@@ -1807,8 +1807,8 @@
     "14a5f0f399e80d97f633f41e": {
       "id": "14a5f0f399e80d97f633f41e",
       "n": "H M SALMAN",
-      "pn": 11926,
-      "u": "player11926",
+      "pn": 11888,
+      "u": "player11888",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -1825,8 +1825,8 @@
     "d8dd13feaeb4c374a1b18163": {
       "id": "d8dd13feaeb4c374a1b18163",
       "n": "Turjo",
-      "pn": 11927,
-      "u": "player11927",
+      "pn": 11889,
+      "u": "player11889",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -1843,8 +1843,8 @@
     "e8363d61ed8e8d14ae76944d": {
       "id": "e8363d61ed8e8d14ae76944d",
       "n": "মানকির পোলা",
-      "pn": 11928,
-      "u": "player11928",
+      "pn": 11890,
+      "u": "player11890",
       "best": 0,
       "coins": 20,
       "spent": 0,
@@ -1875,6 +1875,24 @@
       "createdAt": 1797616327841,
       "updatedAt": 1797616399038,
       "registeredAtDhaka": "18/12/2026 23:52:07"
+    },
+    "7178411f8449d901f73fd671": {
+      "id": "7178411f8449d901f73fd671",
+      "n": "Mr. Sheru Sher",
+      "pn": 11930,
+      "u": "player11930",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797616679856,
+      "updatedAt": 1797616679856,
+      "registeredAtDhaka": "18/12/2026 23:57:59"
     }
   }
 }
