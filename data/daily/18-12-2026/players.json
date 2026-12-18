@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 17,
+  "totalRegistered": 18,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -298,7 +298,7 @@
       "pn": 10972,
       "u": "player10972",
       "best": 1020,
-      "coins": 85,
+      "coins": 135,
       "spent": 0,
       "exp": 90,
       "games": 9,
@@ -307,8 +307,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797567886210,
-      "updatedAt": 1797568986509,
+      "updatedAt": 1797568993393,
       "registeredAtDhaka": "18/12/2026 10:24:46"
+    },
+    "48e1ebd0c4c97e63c96e5d37": {
+      "id": "48e1ebd0c4c97e63c96e5d37",
+      "n": "Junaid Hasan",
+      "pn": 10983,
+      "u": "player10983",
+      "best": 0,
+      "coins": 50,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "34a3a42dfa2d8a46dcb59809",
+      "createdAt": 1797568993393,
+      "updatedAt": 1797568993393,
+      "registeredAtDhaka": "18/12/2026 10:43:13"
     }
   }
 }
