@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 55,
+  "totalRegistered": 56,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -541,7 +541,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797584553489,
-      "updatedAt": 1797585723489,
+      "updatedAt": 1797588275462,
       "registeredAtDhaka": "18/12/2026 15:02:33"
     },
     "555f256cb930861c61d1dc6b": {
@@ -937,7 +937,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797587987380,
-      "updatedAt": 1797588201549,
+      "updatedAt": 1797588252012,
       "registeredAtDhaka": "18/12/2026 15:59:47"
     },
     "4d821afbcfe311530515c7b6": {
@@ -993,6 +993,24 @@
       "createdAt": 1797582087442,
       "updatedAt": 1797582253636,
       "registeredAtDhaka": "18/12/2026 14:21:27"
+    },
+    "f5d62c63652dd37bc8023f2b": {
+      "id": "f5d62c63652dd37bc8023f2b",
+      "n": "H!chm viv hhfgnv",
+      "pn": 11386,
+      "u": "player11386",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797588278212,
+      "updatedAt": 1797588278212,
+      "registeredAtDhaka": "18/12/2026 16:04:38"
     }
   }
 }
