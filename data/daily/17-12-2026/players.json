@@ -1972,7 +1972,7 @@
       "pn": 9775,
       "u": "player9775",
       "best": 1385,
-      "coins": 37,
+      "coins": 57,
       "spent": 0,
       "exp": 20,
       "games": 2,
@@ -1981,7 +1981,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797524275495,
-      "updatedAt": 1797609581338,
+      "updatedAt": 1797609654343,
       "registeredAtDhaka": "17/12/2026 22:17:55"
     },
     "54203e8c70a1bdd40bd11728": {
@@ -2077,8 +2077,8 @@
     "c3026360324eb29884f83d9a": {
       "id": "c3026360324eb29884f83d9a",
       "n": "WASI FARIQ",
-      "pn": 11763,
-      "u": "player11763",
+      "pn": 11725,
+      "u": "player11725",
       "best": 2910,
       "coins": 64,
       "spent": 0,
@@ -2095,8 +2095,8 @@
     "839e207c589eb35d7402af05": {
       "id": "839e207c589eb35d7402af05",
       "n": "tomar bou",
-      "pn": 11764,
-      "u": "player11764",
+      "pn": 11726,
+      "u": "player11726",
       "best": 7704,
       "coins": 71,
       "spent": 0,
