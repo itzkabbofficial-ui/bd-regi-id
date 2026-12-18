@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 27,
+  "totalRegistered": 28,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -487,8 +487,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797574747094,
-      "updatedAt": 1797575162035,
+      "updatedAt": 1797575171015,
       "registeredAtDhaka": "18/12/2026 12:19:07"
+    },
+    "ad84e596a313d127a8982167": {
+      "id": "ad84e596a313d127a8982167",
+      "n": "ganja",
+      "pn": 11084,
+      "u": "player11084",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797575320190,
+      "updatedAt": 1797575320190,
+      "registeredAtDhaka": "18/12/2026 12:28:40"
     }
   }
 }
