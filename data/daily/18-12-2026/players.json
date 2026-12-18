@@ -91,7 +91,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797534742641,
-      "updatedAt": 1797567127721,
+      "updatedAt": 1797567184878,
       "registeredAtDhaka": "18/12/2026 01:12:22"
     },
     "b4c96f0264cae060eea82465": {
@@ -241,8 +241,8 @@
     "3d26a78e235189150beb28ed": {
       "id": "3d26a78e235189150beb28ed",
       "n": "ছজেগু",
-      "pn": 10967,
-      "u": "player10967",
+      "pn": 10927,
+      "u": "player10927",
       "best": 4170,
       "coins": 57,
       "spent": 0,
@@ -259,8 +259,8 @@
     "181b452fa600fc7f166c63d8": {
       "id": "181b452fa600fc7f166c63d8",
       "n": "Kako8877",
-      "pn": 10968,
-      "u": "player10968",
+      "pn": 10928,
+      "u": "player10928",
       "best": 24446,
       "coins": 146,
       "spent": 0,
@@ -279,17 +279,17 @@
       "n": "Dream gamer",
       "pn": 10969,
       "u": "player10969",
-      "best": 0,
-      "coins": 0,
+      "best": 2525,
+      "coins": 25,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797567130390,
-      "updatedAt": 1797567130390,
+      "updatedAt": 1797567196841,
       "registeredAtDhaka": "18/12/2026 10:12:10"
     }
   }
