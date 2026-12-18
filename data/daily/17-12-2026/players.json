@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797491672426,
-      "updatedAt": 1797492298809,
+      "updatedAt": 1797575491648,
       "registeredAtDhaka": "17/12/2026 13:14:32"
     },
     "3aea0f2cbcfd6fb2f1f67645": {
@@ -1539,17 +1539,17 @@
       "n": "Firoz",
       "pn": 9668,
       "u": "player9668",
-      "best": 1280,
-      "coins": 67,
+      "best": 24573,
+      "coins": 150,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797522173787,
-      "updatedAt": 1797575408858,
+      "updatedAt": 1797575640284,
       "registeredAtDhaka": "17/12/2026 21:42:53"
     },
     "57a4a510dbedd120b755cb6a": {
