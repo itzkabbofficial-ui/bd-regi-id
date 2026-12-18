@@ -238,29 +238,11 @@
       "updatedAt": 1797562107915,
       "registeredAtDhaka": "18/12/2026 08:45:08"
     },
-    "09988ff5357ceb0e41cea426": {
-      "id": "09988ff5357ceb0e41cea426",
-      "n": "KM ismail",
-      "pn": 11009,
-      "u": "player11009",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "exp": 10,
-      "games": 1,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797572743278,
-      "updatedAt": 1797572805787,
-      "registeredAtDhaka": "18/12/2026 11:45:43"
-    },
     "4cb58c4054023bf6d35a9fb9": {
       "id": "4cb58c4054023bf6d35a9fb9",
       "n": "Dream gamer",
-      "pn": 11010,
-      "u": "player11010",
+      "pn": 10969,
+      "u": "player10969",
       "best": 2525,
       "coins": 49,
       "spent": 0,
@@ -277,8 +259,8 @@
     "34a3a42dfa2d8a46dcb59809": {
       "id": "34a3a42dfa2d8a46dcb59809",
       "n": "RAJ",
-      "pn": 11011,
-      "u": "player11011",
+      "pn": 10972,
+      "u": "player10972",
       "best": 37881,
       "coins": 294,
       "spent": 0,
@@ -295,8 +277,8 @@
     "48e1ebd0c4c97e63c96e5d37": {
       "id": "48e1ebd0c4c97e63c96e5d37",
       "n": "Junaid Hasan",
-      "pn": 11012,
-      "u": "player11012",
+      "pn": 10983,
+      "u": "player10983",
       "best": 0,
       "coins": 95,
       "spent": 0,
@@ -313,8 +295,8 @@
     "3d26a78e235189150beb28ed": {
       "id": "3d26a78e235189150beb28ed",
       "n": "ছজেগু",
-      "pn": 11013,
-      "u": "player11013",
+      "pn": 10991,
+      "u": "player10991",
       "best": 4170,
       "coins": 57,
       "spent": 0,
@@ -331,8 +313,8 @@
     "181b452fa600fc7f166c63d8": {
       "id": "181b452fa600fc7f166c63d8",
       "n": "Kako8877",
-      "pn": 11014,
-      "u": "player11014",
+      "pn": 10992,
+      "u": "player10992",
       "best": 24446,
       "coins": 146,
       "spent": 0,
@@ -349,8 +331,8 @@
     "518e7a6e7efb6885745abbd9": {
       "id": "518e7a6e7efb6885745abbd9",
       "n": "JAMI",
-      "pn": 11015,
-      "u": "player11015",
+      "pn": 10993,
+      "u": "player10993",
       "best": 2195,
       "coins": 20,
       "spent": 0,
@@ -363,6 +345,24 @@
       "createdAt": 1797570184457,
       "updatedAt": 1797570273040,
       "registeredAtDhaka": "18/12/2026 11:03:04"
+    },
+    "09988ff5357ceb0e41cea426": {
+      "id": "09988ff5357ceb0e41cea426",
+      "n": "KM ismail",
+      "pn": 11009,
+      "u": "player11009",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 20,
+      "games": 2,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797572743278,
+      "updatedAt": 1797572891200,
+      "registeredAtDhaka": "18/12/2026 11:45:43"
     },
     "eb78b1df3fbe8aa04aca650a": {
       "id": "eb78b1df3fbe8aa04aca650a",
@@ -379,7 +379,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797572802618,
-      "updatedAt": 1797572803902,
+      "updatedAt": 1797572889430,
       "registeredAtDhaka": "18/12/2026 11:46:42"
     }
   }
