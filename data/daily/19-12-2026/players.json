@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 3,
+  "totalRegistered": 4,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -57,6 +57,24 @@
       "createdAt": 1797625024713,
       "updatedAt": 1797625102044,
       "registeredAtDhaka": "19/12/2026 02:17:04"
+    },
+    "88b345b64b8cf4386413ec80": {
+      "id": "88b345b64b8cf4386413ec80",
+      "n": "Faiaz Mahabub",
+      "pn": 12371,
+      "u": "player12371",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797628518820,
+      "updatedAt": 1797628518820,
+      "registeredAtDhaka": "19/12/2026 03:15:18"
     }
   }
 }
