@@ -1035,8 +1035,8 @@
       "n": "fcxbfd",
       "pn": 11671,
       "u": "player11671",
-      "best": 2975,
-      "coins": 76,
+      "best": 16979,
+      "coins": 104,
       "spent": 0,
       "exp": 90,
       "games": 9,
@@ -1045,7 +1045,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797589218142,
-      "updatedAt": 1797603234027,
+      "updatedAt": 1797603307090,
       "registeredAtDhaka": "18/12/2026 16:20:18"
     },
     "b3d862ed89c0bd7b429656dc": {
@@ -1470,14 +1470,14 @@
       "best": 6658,
       "coins": 88,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "63aeae14000a035f5a9e9e2e",
       "createdAt": 1797602925174,
-      "updatedAt": 1797603233576,
+      "updatedAt": 1797603311931,
       "registeredAtDhaka": "18/12/2026 20:08:45"
     },
     "e91fc39d042519359cde86f1": {
