@@ -531,17 +531,17 @@
       "n": "তায়েফ",
       "pn": 11095,
       "u": "player11095",
-      "best": 0,
-      "coins": 0,
+      "best": 1095,
+      "coins": 18,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797576468416,
-      "updatedAt": 1797576487466,
+      "updatedAt": 1797576534059,
       "registeredAtDhaka": "18/12/2026 12:47:48"
     }
   }
