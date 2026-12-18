@@ -4,29 +4,11 @@
   "timezone": "Asia/Dhaka (UTC+6)",
   "totalRegistered": 2,
   "players": {
-    "0537ba8658695fa7738e8a8f": {
-      "id": "0537ba8658695fa7738e8a8f",
-      "n": "Liman",
-      "pn": 12108,
-      "u": "player12108",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "exp": 40,
-      "games": 4,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797620048024,
-      "updatedAt": 1797620241575,
-      "registeredAtDhaka": "19/12/2026 00:54:08"
-    },
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
       "n": "Sh",
-      "pn": 12109,
-      "u": "player12109",
+      "pn": 12069,
+      "u": "player12069",
       "best": 240,
       "coins": 27,
       "spent": 0,
@@ -39,6 +21,24 @@
       "createdAt": 1797617039755,
       "updatedAt": 1797617194419,
       "registeredAtDhaka": "19/12/2026 00:03:59"
+    },
+    "0537ba8658695fa7738e8a8f": {
+      "id": "0537ba8658695fa7738e8a8f",
+      "n": "Liman",
+      "pn": 12108,
+      "u": "player12108",
+      "best": 795,
+      "coins": 19,
+      "spent": 0,
+      "exp": 40,
+      "games": 4,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797620048024,
+      "updatedAt": 1797620274556,
+      "registeredAtDhaka": "19/12/2026 00:54:08"
     }
   }
 }
