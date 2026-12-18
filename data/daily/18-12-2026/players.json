@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 81,
+  "totalRegistered": 82,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -1027,7 +1027,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797589197288,
-      "updatedAt": 1797602067442,
+      "updatedAt": 1797602120614,
       "registeredAtDhaka": "18/12/2026 16:19:57"
     },
     "bcd2bbf722c92cb3cb13819e": {
@@ -1461,6 +1461,24 @@
       "createdAt": 1797596920009,
       "updatedAt": 1797597017675,
       "registeredAtDhaka": "18/12/2026 18:28:40"
+    },
+    "f1a06d0f84b12a89311b9bf1": {
+      "id": "f1a06d0f84b12a89311b9bf1",
+      "n": "Faysal",
+      "pn": 11713,
+      "u": "player11713",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797602125148,
+      "updatedAt": 1797602125148,
+      "registeredAtDhaka": "18/12/2026 19:55:25"
     }
   }
 }
