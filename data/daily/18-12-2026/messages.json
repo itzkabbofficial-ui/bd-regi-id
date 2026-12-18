@@ -1,0 +1,28 @@
+{
+  "date": "18/12/2026",
+  "dateKey": "18-12-2026",
+  "timezone": "Asia/Dhaka (UTC+6)",
+  "totalMessages": 1,
+  "messages": [
+    {
+      "id": 59,
+      "uid": "9181da6fd72b222b6257eeaa",
+      "pn": 11090,
+      "u": "player11090",
+      "n": "K M ismail",
+      "av": "",
+      "t": "🔥😍",
+      "ts": 1797575590,
+      "sentAtDhaka": "18/12/2026 12:33:10",
+      "sp": 0,
+      "replyTo": null,
+      "mentionUids": [],
+      "mentionNames": [],
+      "rx": {},
+      "ed": 0,
+      "editedAt": 0,
+      "deleted": 0,
+      "ver": 1797575590119
+    }
+  ]
+}
