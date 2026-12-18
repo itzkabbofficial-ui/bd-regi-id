@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 71,
+  "totalRegistered": 72,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797581847117,
-      "updatedAt": 1797596895391,
+      "updatedAt": 1797596909883,
       "registeredAtDhaka": "18/12/2026 14:17:27"
     },
     "388109b7752596fd00bd116c": {
@@ -829,7 +829,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797596054059,
-      "updatedAt": 1797596897593,
+      "updatedAt": 1797596913244,
       "registeredAtDhaka": "18/12/2026 18:14:14"
     },
     "bc4ef60b29e64d8cf9dfaaad": {
@@ -1279,8 +1279,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797596887289,
-      "updatedAt": 1797596895671,
+      "updatedAt": 1797596916073,
       "registeredAtDhaka": "18/12/2026 18:28:07"
+    },
+    "4711fda78701222e18013b0c": {
+      "id": "4711fda78701222e18013b0c",
+      "n": "Mahedi",
+      "pn": 11492,
+      "u": "player11492",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797596920009,
+      "updatedAt": 1797596920009,
+      "registeredAtDhaka": "18/12/2026 18:28:40"
     }
   }
 }
