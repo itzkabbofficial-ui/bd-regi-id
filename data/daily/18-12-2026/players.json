@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 42,
+  "totalRegistered": 43,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -253,7 +253,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797572743278,
-      "updatedAt": 1797582544624,
+      "updatedAt": 1797582585595,
       "registeredAtDhaka": "18/12/2026 11:45:43"
     },
     "eb78b1df3fbe8aa04aca650a": {
@@ -721,7 +721,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797582079997,
-      "updatedAt": 1797582480060,
+      "updatedAt": 1797582582771,
       "registeredAtDhaka": "18/12/2026 14:21:19"
     },
     "35a7299accf5804c7476a50e": {
@@ -757,8 +757,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797582304298,
-      "updatedAt": 1797582554728,
+      "updatedAt": 1797582565228,
       "registeredAtDhaka": "18/12/2026 14:25:04"
+    },
+    "9e969f960b427439f7bc1ea5": {
+      "id": "9e969f960b427439f7bc1ea5",
+      "n": "ইমরান",
+      "pn": 11236,
+      "u": "player11236",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797582586813,
+      "updatedAt": 1797582586813,
+      "registeredAtDhaka": "18/12/2026 14:29:46"
     }
   }
 }
