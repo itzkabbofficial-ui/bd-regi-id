@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 40,
+  "totalRegistered": 41,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -721,8 +721,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797582079997,
-      "updatedAt": 1797582084255,
+      "updatedAt": 1797582085907,
       "registeredAtDhaka": "18/12/2026 14:21:19"
+    },
+    "35a7299accf5804c7476a50e": {
+      "id": "35a7299accf5804c7476a50e",
+      "n": "Bike",
+      "pn": 11226,
+      "u": "player11226",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797582087442,
+      "updatedAt": 1797582087442,
+      "registeredAtDhaka": "18/12/2026 14:21:27"
     }
   }
 }
