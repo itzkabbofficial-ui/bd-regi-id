@@ -1882,16 +1882,16 @@
       "pn": 11930,
       "u": "player11930",
       "best": 800,
-      "coins": 9,
+      "coins": 16,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797616679856,
-      "updatedAt": 1797616802948,
+      "updatedAt": 1797616840967,
       "registeredAtDhaka": "18/12/2026 23:57:59"
     }
   }
