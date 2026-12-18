@@ -1017,17 +1017,17 @@
       "n": "HHMJHU",
       "pn": 11387,
       "u": "player11387",
-      "best": 0,
-      "coins": 0,
+      "best": 5650,
+      "coins": 30,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797588564069,
-      "updatedAt": 1797588564069,
+      "updatedAt": 1797588799005,
       "registeredAtDhaka": "18/12/2026 16:09:24"
     }
   }
