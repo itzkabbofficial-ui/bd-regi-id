@@ -1009,7 +1009,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797588564069,
-      "updatedAt": 1797607725464,
+      "updatedAt": 1797607756575,
       "registeredAtDhaka": "18/12/2026 16:09:24"
     },
     "4ea7d4a3f3b17b1a434e5173": {
@@ -1719,8 +1719,8 @@
       "n": "dkjflsn",
       "pn": 11770,
       "u": "player11770",
-      "best": 0,
-      "coins": 0,
+      "best": 3420,
+      "coins": 20,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -1729,7 +1729,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797607676650,
-      "updatedAt": 1797607729223,
+      "updatedAt": 1797607756946,
       "registeredAtDhaka": "18/12/2026 21:27:56"
     }
   }
