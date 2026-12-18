@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 70,
+  "totalRegistered": 71,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797581847117,
-      "updatedAt": 1797594959028,
+      "updatedAt": 1797596893603,
       "registeredAtDhaka": "18/12/2026 14:17:27"
     },
     "388109b7752596fd00bd116c": {
@@ -829,7 +829,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797596054059,
-      "updatedAt": 1797596805704,
+      "updatedAt": 1797596892348,
       "registeredAtDhaka": "18/12/2026 18:14:14"
     },
     "bc4ef60b29e64d8cf9dfaaad": {
@@ -1263,6 +1263,24 @@
       "createdAt": 1797587987380,
       "updatedAt": 1797588450194,
       "registeredAtDhaka": "18/12/2026 15:59:47"
+    },
+    "f0264b357252377a6549bc24": {
+      "id": "f0264b357252377a6549bc24",
+      "n": "Dnd",
+      "pn": 11491,
+      "u": "player11491",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797596887289,
+      "updatedAt": 1797596890246,
+      "registeredAtDhaka": "18/12/2026 18:28:07"
     }
   }
 }
