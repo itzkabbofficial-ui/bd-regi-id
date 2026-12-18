@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalReferrals": 1,
+  "totalReferrals": 2,
   "referrals": [
     {
       "referrerPid": "34a3a42dfa2d8a46dcb59809",
@@ -12,6 +12,15 @@
       "referredNumber": 10983,
       "rewardCoins": 50,
       "createdAt": 1797568993393
+    },
+    {
+      "referrerPid": "63aeae14000a035f5a9e9e2e",
+      "referrerPn": 11699,
+      "referredPid": "079e36587f34c9715e5a4f05",
+      "referredName": "Kala pasa",
+      "referredNumber": 11714,
+      "rewardCoins": 50,
+      "createdAt": 1797602183721
     }
   ]
 }
