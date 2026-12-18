@@ -45,17 +45,17 @@
       "n": "মন্টু মিয়া",
       "pn": 12298,
       "u": "player12298",
-      "best": 0,
-      "coins": 0,
+      "best": 255,
+      "coins": 7,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797625024713,
-      "updatedAt": 1797625078743,
+      "updatedAt": 1797625102044,
       "registeredAtDhaka": "19/12/2026 02:17:04"
     }
   }
