@@ -909,17 +909,17 @@
       "n": "Nayem Bin Sarwar",
       "pn": 11362,
       "u": "player11362",
-      "best": 510,
-      "coins": 27,
+      "best": 11790,
+      "coins": 79,
       "spent": 0,
-      "exp": 30,
-      "games": 3,
+      "exp": 40,
+      "games": 4,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797586796054,
-      "updatedAt": 1797587266189,
+      "updatedAt": 1797587355967,
       "registeredAtDhaka": "18/12/2026 15:39:56"
     },
     "61c44a97606a9a8b48f1103e": {
@@ -973,7 +973,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797587275711,
-      "updatedAt": 1797587275711,
+      "updatedAt": 1797587347628,
       "registeredAtDhaka": "18/12/2026 15:47:55"
     }
   }
