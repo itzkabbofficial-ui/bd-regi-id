@@ -253,7 +253,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797572743278,
-      "updatedAt": 1797582339101,
+      "updatedAt": 1797582400080,
       "registeredAtDhaka": "18/12/2026 11:45:43"
     },
     "eb78b1df3fbe8aa04aca650a": {
@@ -721,7 +721,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797582079997,
-      "updatedAt": 1797582337476,
+      "updatedAt": 1797582398767,
       "registeredAtDhaka": "18/12/2026 14:21:19"
     },
     "35a7299accf5804c7476a50e": {
@@ -747,17 +747,17 @@
       "n": "মোহাম্মদ রিফাত খ",
       "pn": 11235,
       "u": "player11235",
-      "best": 140,
-      "coins": 7,
+      "best": 1705,
+      "coins": 43,
       "spent": 0,
-      "exp": 30,
-      "games": 3,
+      "exp": 40,
+      "games": 4,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797582304298,
-      "updatedAt": 1797582341313,
+      "updatedAt": 1797582416104,
       "registeredAtDhaka": "18/12/2026 14:25:04"
     }
   }
