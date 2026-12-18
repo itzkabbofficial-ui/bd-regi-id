@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 91,
+  "totalRegistered": 92,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -958,6 +958,24 @@
       "updatedAt": 1797597017675,
       "registeredAtDhaka": "18/12/2026 18:28:40"
     },
+    "afe42fd52bbd41de151c5347": {
+      "id": "afe42fd52bbd41de151c5347",
+      "n": "শহীদ হাসান",
+      "pn": 11569,
+      "u": "player11569",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 20,
+      "games": 2,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797597285821,
+      "updatedAt": 1797597344168,
+      "registeredAtDhaka": "18/12/2026 18:34:45"
+    },
     "fd047217ad14aa8c92d09cea": {
       "id": "fd047217ad14aa8c92d09cea",
       "n": "Bd teslaslapper",
@@ -1063,7 +1081,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797589197288,
-      "updatedAt": 1797605906407,
+      "updatedAt": 1797605991397,
       "registeredAtDhaka": "18/12/2026 16:19:57"
     },
     "bcd2bbf722c92cb3cb13819e": {
@@ -1576,16 +1594,16 @@
       "pn": 11750,
       "u": "player11750",
       "best": 3300,
-      "coins": 130,
+      "coins": 167,
       "spent": 0,
-      "exp": 60,
-      "games": 6,
+      "exp": 70,
+      "games": 7,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797604363302,
-      "updatedAt": 1797605929793,
+      "updatedAt": 1797606098411,
       "registeredAtDhaka": "18/12/2026 20:32:43"
     },
     "8b5fbdbfeb0d551fb126e2c9": {
@@ -1614,33 +1632,33 @@
       "best": 825,
       "coins": 14,
       "spent": 0,
+      "exp": 10,
+      "games": 1,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797605846901,
+      "updatedAt": 1797605938898,
+      "registeredAtDhaka": "18/12/2026 20:57:26"
+    },
+    "20d5bf70377ada57f0fbc174": {
+      "id": "20d5bf70377ada57f0fbc174",
+      "n": "ANAMUL",
+      "pn": 11757,
+      "u": "player11757",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
       "exp": 0,
       "games": 0,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797605846901,
-      "updatedAt": 1797605933919,
-      "registeredAtDhaka": "18/12/2026 20:57:26"
-    },
-    "afe42fd52bbd41de151c5347": {
-      "id": "afe42fd52bbd41de151c5347",
-      "n": "শহীদ হাসান",
-      "pn": 11756,
-      "u": "player11756",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "exp": 20,
-      "games": 2,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797597285821,
-      "updatedAt": 1797597344168,
-      "registeredAtDhaka": "18/12/2026 18:34:45"
+      "createdAt": 1797606105215,
+      "updatedAt": 1797606105215,
+      "registeredAtDhaka": "18/12/2026 21:01:45"
     }
   }
 }
