@@ -1000,7 +1000,7 @@
       "pn": 11435,
       "u": "player11435",
       "best": 0,
-      "coins": 0,
+      "coins": 20,
       "spent": 0,
       "exp": 20,
       "games": 2,
@@ -1009,7 +1009,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797581847117,
-      "updatedAt": 1797582046455,
+      "updatedAt": 1797594892929,
       "registeredAtDhaka": "18/12/2026 14:17:27"
     },
     "388109b7752596fd00bd116c": {
@@ -1243,7 +1243,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797594678339,
-      "updatedAt": 1797594764958,
+      "updatedAt": 1797594891623,
       "registeredAtDhaka": "18/12/2026 17:51:18"
     }
   }
