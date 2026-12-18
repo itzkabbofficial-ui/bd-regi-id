@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 90,
+  "totalRegistered": 91,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -1063,7 +1063,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797589197288,
-      "updatedAt": 1797605796577,
+      "updatedAt": 1797605840460,
       "registeredAtDhaka": "18/12/2026 16:19:57"
     },
     "bcd2bbf722c92cb3cb13819e": {
@@ -1585,7 +1585,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797604363302,
-      "updatedAt": 1797605802676,
+      "updatedAt": 1797605842584,
       "registeredAtDhaka": "18/12/2026 20:32:43"
     },
     "8b5fbdbfeb0d551fb126e2c9": {
@@ -1603,7 +1603,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797604864748,
-      "updatedAt": 1797605787645,
+      "updatedAt": 1797605821292,
       "registeredAtDhaka": "18/12/2026 20:41:04"
     },
     "afe42fd52bbd41de151c5347": {
@@ -1623,6 +1623,24 @@
       "createdAt": 1797597285821,
       "updatedAt": 1797597344168,
       "registeredAtDhaka": "18/12/2026 18:34:45"
+    },
+    "90a535b6a186bcb5fafc1af5": {
+      "id": "90a535b6a186bcb5fafc1af5",
+      "n": "taplu",
+      "pn": 11755,
+      "u": "player11755",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797605846901,
+      "updatedAt": 1797605846901,
+      "registeredAtDhaka": "18/12/2026 20:57:26"
     }
   }
 }
