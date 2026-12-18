@@ -1323,17 +1323,17 @@
       "n": "Hfhfhf",
       "pn": 11690,
       "u": "player11690",
-      "best": 2745,
-      "coins": 33,
+      "best": 3350,
+      "coins": 56,
       "spent": 0,
-      "exp": 30,
-      "games": 3,
+      "exp": 40,
+      "games": 4,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797599587011,
-      "updatedAt": 1797600465042,
+      "updatedAt": 1797600497962,
       "registeredAtDhaka": "18/12/2026 19:13:07"
     },
     "9033e69528824a560985cad4": {
@@ -1423,7 +1423,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797600469862,
-      "updatedAt": 1797600469862,
+      "updatedAt": 1797600495150,
       "registeredAtDhaka": "18/12/2026 19:27:49"
     }
   }
