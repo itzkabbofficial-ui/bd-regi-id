@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 94,
+  "totalRegistered": 95,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -1695,6 +1695,24 @@
       "createdAt": 1797607451585,
       "updatedAt": 1797607512664,
       "registeredAtDhaka": "18/12/2026 21:24:11"
+    },
+    "3be24778b0a02c0cb6a4932c": {
+      "id": "3be24778b0a02c0cb6a4932c",
+      "n": "Farabi",
+      "pn": 11769,
+      "u": "player11769",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797607513793,
+      "updatedAt": 1797607514603,
+      "registeredAtDhaka": "18/12/2026 21:25:13"
     }
   }
 }
