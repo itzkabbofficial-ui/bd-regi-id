@@ -1,0 +1,17 @@
+{
+  "date": "18/12/2026",
+  "dateKey": "18-12-2026",
+  "timezone": "Asia/Dhaka (UTC+6)",
+  "totalReferrals": 1,
+  "referrals": [
+    {
+      "referrerPid": "34a3a42dfa2d8a46dcb59809",
+      "referrerPn": 10972,
+      "referredPid": "48e1ebd0c4c97e63c96e5d37",
+      "referredName": "Junaid Hasan",
+      "referredNumber": 10983,
+      "rewardCoins": 50,
+      "createdAt": 1797568993393
+    }
+  ]
+}
