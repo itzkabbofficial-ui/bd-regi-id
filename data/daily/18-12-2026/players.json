@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 80,
+  "totalRegistered": 81,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -711,17 +711,17 @@
       "n": "Samucha",
       "pn": 11353,
       "u": "player11353",
-      "best": 0,
-      "coins": 0,
+      "best": 4633,
+      "coins": 27,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797580544278,
-      "updatedAt": 1797600792792,
+      "updatedAt": 1797600978891,
       "registeredAtDhaka": "18/12/2026 13:55:44"
     },
     "c5f495599c2d985361438361": {
@@ -1369,7 +1369,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797600469862,
-      "updatedAt": 1797600757398,
+      "updatedAt": 1797600826909,
       "registeredAtDhaka": "18/12/2026 19:27:49"
     },
     "63aeae14000a035f5a9e9e2e": {
@@ -1377,8 +1377,8 @@
       "n": "siddikaki",
       "pn": 11699,
       "u": "player11699",
-      "best": 0,
-      "coins": 0,
+      "best": 1805,
+      "coins": 8,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -1387,7 +1387,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797600538045,
-      "updatedAt": 1797600930944,
+      "updatedAt": 1797600975337,
       "registeredAtDhaka": "18/12/2026 19:28:58"
     },
     "e91fc39d042519359cde86f1": {
@@ -1443,6 +1443,24 @@
       "createdAt": 1797596920009,
       "updatedAt": 1797597017675,
       "registeredAtDhaka": "18/12/2026 18:28:40"
+    },
+    "457061d422f46ca9bb78f74e": {
+      "id": "457061d422f46ca9bb78f74e",
+      "n": "Mahtab Ferdous",
+      "pn": 11706,
+      "u": "player11706",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 10,
+      "games": 1,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797600957876,
+      "updatedAt": 1797600978946,
+      "registeredAtDhaka": "18/12/2026 19:35:57"
     }
   }
 }
