@@ -495,8 +495,8 @@
       "n": "Sahol",
       "pn": 6277,
       "u": "player6277",
-      "best": 270,
-      "coins": 7,
+      "best": 0,
+      "coins": 0,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -505,7 +505,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797407149830,
-      "updatedAt": 1797572666084,
+      "updatedAt": 1797572697642,
       "registeredAtDhaka": "16/12/2026 13:45:49"
     },
     "21a82dcb60ad453501bf4143": {
@@ -1027,7 +1027,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797428873967,
-      "updatedAt": 1797569777334,
+      "updatedAt": 1797569786352,
       "registeredAtDhaka": "16/12/2026 19:47:53"
     },
     "438169cd130ebec773ac293a": {
