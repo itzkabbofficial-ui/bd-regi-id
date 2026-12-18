@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 68,
+  "totalRegistered": 69,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -1027,7 +1027,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797582079997,
-      "updatedAt": 1797594538054,
+      "updatedAt": 1797594626705,
       "registeredAtDhaka": "18/12/2026 14:21:19"
     },
     "35a7299accf5804c7476a50e": {
@@ -1227,6 +1227,24 @@
       "createdAt": 1797574294515,
       "updatedAt": 1797574446790,
       "registeredAtDhaka": "18/12/2026 12:11:34"
+    },
+    "63b4fd6b8edffed95dd07b1a": {
+      "id": "63b4fd6b8edffed95dd07b1a",
+      "n": "Taskin",
+      "pn": 11455,
+      "u": "player11455",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797594678339,
+      "updatedAt": 1797594678339,
+      "registeredAtDhaka": "18/12/2026 17:51:18"
     }
   }
 }
