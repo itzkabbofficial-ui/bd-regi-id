@@ -91,7 +91,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797534742641,
-      "updatedAt": 1797573466078,
+      "updatedAt": 1797573487504,
       "registeredAtDhaka": "18/12/2026 01:12:22"
     },
     "b4c96f0264cae060eea82465": {
@@ -289,7 +289,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797573011964,
-      "updatedAt": 1797573473549,
+      "updatedAt": 1797573514818,
       "registeredAtDhaka": "18/12/2026 11:50:11"
     },
     "4cb58c4054023bf6d35a9fb9": {
@@ -405,17 +405,17 @@
       "n": "shah alam",
       "pn": 11050,
       "u": "player11050",
-      "best": 265,
-      "coins": 7,
+      "best": 750,
+      "coins": 21,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797573477304,
-      "updatedAt": 1797573477303,
+      "updatedAt": 1797573528771,
       "registeredAtDhaka": "18/12/2026 11:57:57"
     }
   }
