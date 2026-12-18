@@ -958,6 +958,24 @@
       "updatedAt": 1797597017675,
       "registeredAtDhaka": "18/12/2026 18:28:40"
     },
+    "afe42fd52bbd41de151c5347": {
+      "id": "afe42fd52bbd41de151c5347",
+      "n": "শহীদ হাসান",
+      "pn": 11569,
+      "u": "player11569",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 20,
+      "games": 2,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797597285821,
+      "updatedAt": 1797597344168,
+      "registeredAtDhaka": "18/12/2026 18:34:45"
+    },
     "fd047217ad14aa8c92d09cea": {
       "id": "fd047217ad14aa8c92d09cea",
       "n": "Bd teslaslapper",
@@ -1056,14 +1074,14 @@
       "best": 14693,
       "coins": 369,
       "spent": 0,
-      "exp": 70,
-      "games": 7,
+      "exp": 80,
+      "games": 8,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797589197288,
-      "updatedAt": 1797605840460,
+      "updatedAt": 1797605881925,
       "registeredAtDhaka": "18/12/2026 16:19:57"
     },
     "bcd2bbf722c92cb3cb13819e": {
@@ -1585,7 +1603,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797604363302,
-      "updatedAt": 1797605842584,
+      "updatedAt": 1797605873439,
       "registeredAtDhaka": "18/12/2026 20:32:43"
     },
     "8b5fbdbfeb0d551fb126e2c9": {
@@ -1606,24 +1624,6 @@
       "updatedAt": 1797605821292,
       "registeredAtDhaka": "18/12/2026 20:41:04"
     },
-    "afe42fd52bbd41de151c5347": {
-      "id": "afe42fd52bbd41de151c5347",
-      "n": "শহীদ হাসান",
-      "pn": 11754,
-      "u": "player11754",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "exp": 20,
-      "games": 2,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797597285821,
-      "updatedAt": 1797597344168,
-      "registeredAtDhaka": "18/12/2026 18:34:45"
-    },
     "90a535b6a186bcb5fafc1af5": {
       "id": "90a535b6a186bcb5fafc1af5",
       "n": "taplu",
@@ -1639,7 +1639,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797605846901,
-      "updatedAt": 1797605846901,
+      "updatedAt": 1797605881693,
       "registeredAtDhaka": "18/12/2026 20:57:26"
     }
   }
