@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 31,
+  "totalRegistered": 32,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -400,6 +400,42 @@
       "updatedAt": 1797570273040,
       "registeredAtDhaka": "18/12/2026 11:03:04"
     },
+    "0e731aa504ddd7a9f73c79e0": {
+      "id": "0e731aa504ddd7a9f73c79e0",
+      "n": "shah alam",
+      "pn": 11050,
+      "u": "player11050",
+      "best": 13371,
+      "coins": 226,
+      "spent": 0,
+      "exp": 110,
+      "games": 11,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797573477304,
+      "updatedAt": 1797574786631,
+      "registeredAtDhaka": "18/12/2026 11:57:57"
+    },
+    "59c6a04fa09e1d2e52d41af2": {
+      "id": "59c6a04fa09e1d2e52d41af2",
+      "n": "Nabil",
+      "pn": 11069,
+      "u": "player11069",
+      "best": 0,
+      "coins": 20,
+      "spent": 0,
+      "exp": 10,
+      "games": 1,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797574233617,
+      "updatedAt": 1797574395223,
+      "registeredAtDhaka": "18/12/2026 12:10:33"
+    },
     "eeed5baabec0ce7672ed9154": {
       "id": "eeed5baabec0ce7672ed9154",
       "n": "Tashrif",
@@ -487,44 +523,8 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797575569963,
-      "updatedAt": 1797575822669,
+      "updatedAt": 1797575836086,
       "registeredAtDhaka": "18/12/2026 12:32:49"
-    },
-    "0e731aa504ddd7a9f73c79e0": {
-      "id": "0e731aa504ddd7a9f73c79e0",
-      "n": "shah alam",
-      "pn": 11093,
-      "u": "player11093",
-      "best": 13371,
-      "coins": 226,
-      "spent": 0,
-      "exp": 110,
-      "games": 11,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797573477304,
-      "updatedAt": 1797574786631,
-      "registeredAtDhaka": "18/12/2026 11:57:57"
-    },
-    "59c6a04fa09e1d2e52d41af2": {
-      "id": "59c6a04fa09e1d2e52d41af2",
-      "n": "Nabil",
-      "pn": 11094,
-      "u": "player11094",
-      "best": 0,
-      "coins": 20,
-      "spent": 0,
-      "exp": 10,
-      "games": 1,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797574233617,
-      "updatedAt": 1797574395223,
-      "registeredAtDhaka": "18/12/2026 12:10:33"
     },
     "c24ff25edce3e5471229e6cc": {
       "id": "c24ff25edce3e5471229e6cc",
@@ -541,7 +541,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797576468416,
-      "updatedAt": 1797577033395,
+      "updatedAt": 1797577144189,
       "registeredAtDhaka": "18/12/2026 12:47:48"
     },
     "cf9be440a97bbee610946f5a": {
@@ -561,6 +561,24 @@
       "createdAt": 1797576960334,
       "updatedAt": 1797577008749,
       "registeredAtDhaka": "18/12/2026 12:56:00"
+    },
+    "973fc152543527c732d327a3": {
+      "id": "973fc152543527c732d327a3",
+      "n": "Mahatab",
+      "pn": 11097,
+      "u": "player11097",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797577293117,
+      "updatedAt": 1797577293117,
+      "registeredAtDhaka": "18/12/2026 13:01:33"
     }
   }
 }
