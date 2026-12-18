@@ -223,8 +223,8 @@
     "0a0aa9bd81bfc746798468e3": {
       "id": "0a0aa9bd81bfc746798468e3",
       "n": "tamim",
-      "pn": 10889,
-      "u": "player10889",
+      "pn": 10851,
+      "u": "player10851",
       "best": 3025,
       "coins": 74,
       "spent": 0,
@@ -244,7 +244,7 @@
       "pn": 10890,
       "u": "player10890",
       "best": 0,
-      "coins": 0,
+      "coins": 20,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -253,7 +253,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797564852686,
-      "updatedAt": 1797564852686,
+      "updatedAt": 1797564950820,
       "registeredAtDhaka": "18/12/2026 09:34:12"
     }
   }
