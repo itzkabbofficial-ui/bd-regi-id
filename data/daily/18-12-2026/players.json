@@ -1585,7 +1585,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797604363302,
-      "updatedAt": 1797606181126,
+      "updatedAt": 1797606196511,
       "registeredAtDhaka": "18/12/2026 20:32:43"
     },
     "8b5fbdbfeb0d551fb126e2c9": {
@@ -1629,17 +1629,17 @@
       "n": "ANAMUL",
       "pn": 11757,
       "u": "player11757",
-      "best": 0,
-      "coins": 0,
+      "best": 170,
+      "coins": 7,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797606105215,
-      "updatedAt": 1797606185280,
+      "updatedAt": 1797606225452,
       "registeredAtDhaka": "18/12/2026 21:01:45"
     },
     "afe42fd52bbd41de151c5347": {
