@@ -1657,7 +1657,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797611356760,
-      "updatedAt": 1797614742276,
+      "updatedAt": 1797614783624,
       "registeredAtDhaka": "18/12/2026 22:29:16"
     },
     "202a410409c3e59fe75e3ebd": {
@@ -1683,17 +1683,17 @@
       "n": "abul",
       "pn": 11848,
       "u": "player11848",
-      "best": 0,
-      "coins": 0,
+      "best": 200,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797614747230,
-      "updatedAt": 1797614747230,
+      "updatedAt": 1797614797198,
       "registeredAtDhaka": "18/12/2026 23:25:47"
     },
     "afe42fd52bbd41de151c5347": {
