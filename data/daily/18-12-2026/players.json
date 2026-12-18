@@ -1279,7 +1279,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797591617751,
-      "updatedAt": 1797604241662,
+      "updatedAt": 1797604250553,
       "registeredAtDhaka": "18/12/2026 17:00:17"
     },
     "a72a6d0359148085a2fd4b47": {
@@ -1557,17 +1557,17 @@
       "n": "zaeem14",
       "pn": 11748,
       "u": "player11748",
-      "best": 2510,
-      "coins": 53,
+      "best": 2835,
+      "coins": 68,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797604176386,
-      "updatedAt": 1797604242064,
+      "updatedAt": 1797604280558,
       "registeredAtDhaka": "18/12/2026 20:29:36"
     },
     "6a51b372a3c2e45d922d44fd": {
@@ -1585,7 +1585,7 @@
       "sp": 0,
       "referredBy": "63aeae14000a035f5a9e9e2e",
       "createdAt": 1797604196951,
-      "updatedAt": 1797604234774,
+      "updatedAt": 1797604276119,
       "registeredAtDhaka": "18/12/2026 20:29:56"
     }
   }
