@@ -1038,14 +1038,14 @@
       "best": 16979,
       "coins": 124,
       "spent": 0,
-      "exp": 90,
-      "games": 9,
+      "exp": 100,
+      "games": 10,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797589218142,
-      "updatedAt": 1797603337354,
+      "updatedAt": 1797603345537,
       "registeredAtDhaka": "18/12/2026 16:20:18"
     },
     "b3d862ed89c0bd7b429656dc": {
@@ -1477,7 +1477,7 @@
       "sp": 0,
       "referredBy": "63aeae14000a035f5a9e9e2e",
       "createdAt": 1797602925174,
-      "updatedAt": 1797603341060,
+      "updatedAt": 1797603345343,
       "registeredAtDhaka": "18/12/2026 20:08:45"
     },
     "e91fc39d042519359cde86f1": {
