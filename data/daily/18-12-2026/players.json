@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 80,
+  "totalRegistered": 81,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -711,17 +711,17 @@
       "n": "Samucha",
       "pn": 11353,
       "u": "player11353",
-      "best": 0,
-      "coins": 0,
+      "best": 4633,
+      "coins": 27,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797580544278,
-      "updatedAt": 1797600927963,
+      "updatedAt": 1797600957674,
       "registeredAtDhaka": "18/12/2026 13:55:44"
     },
     "c5f495599c2d985361438361": {
@@ -1441,8 +1441,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797600538045,
-      "updatedAt": 1797600930946,
+      "updatedAt": 1797600953985,
       "registeredAtDhaka": "18/12/2026 19:28:58"
+    },
+    "457061d422f46ca9bb78f74e": {
+      "id": "457061d422f46ca9bb78f74e",
+      "n": "Mahtab Ferdous",
+      "pn": 11706,
+      "u": "player11706",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797600957876,
+      "updatedAt": 1797600957876,
+      "registeredAtDhaka": "18/12/2026 19:35:57"
     }
   }
 }
