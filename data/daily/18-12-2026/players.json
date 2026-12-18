@@ -91,7 +91,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797534742641,
-      "updatedAt": 1797567205914,
+      "updatedAt": 1797570245190,
       "registeredAtDhaka": "18/12/2026 01:12:22"
     },
     "b4c96f0264cae060eea82465": {
@@ -333,17 +333,17 @@
       "n": "JAMI",
       "pn": 10993,
       "u": "player10993",
-      "best": 0,
-      "coins": 0,
+      "best": 2195,
+      "coins": 20,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797570184457,
-      "updatedAt": 1797570184457,
+      "updatedAt": 1797570270547,
       "registeredAtDhaka": "18/12/2026 11:03:04"
     }
   }
