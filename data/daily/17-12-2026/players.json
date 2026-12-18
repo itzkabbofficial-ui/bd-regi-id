@@ -207,17 +207,17 @@
       "n": "Sabbir",
       "pn": 7676,
       "u": "player7676",
-      "best": 0,
-      "coins": 0,
+      "best": 15435,
+      "coins": 23,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797469284189,
-      "updatedAt": 1797487415176,
+      "updatedAt": 1797596597188,
       "registeredAtDhaka": "17/12/2026 07:01:24"
     },
     "b225af8b8459fe8ae39bf53c": {
@@ -1405,7 +1405,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797514037035,
-      "updatedAt": 1797595949253,
+      "updatedAt": 1797596014914,
       "registeredAtDhaka": "17/12/2026 19:27:17"
     },
     "da01c4053d2b48c9a3303d8f": {
