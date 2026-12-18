@@ -958,6 +958,24 @@
       "updatedAt": 1797597017675,
       "registeredAtDhaka": "18/12/2026 18:28:40"
     },
+    "afe42fd52bbd41de151c5347": {
+      "id": "afe42fd52bbd41de151c5347",
+      "n": "শহীদ হাসান",
+      "pn": 11569,
+      "u": "player11569",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 20,
+      "games": 2,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797597285821,
+      "updatedAt": 1797597344168,
+      "registeredAtDhaka": "18/12/2026 18:34:45"
+    },
     "fd047217ad14aa8c92d09cea": {
       "id": "fd047217ad14aa8c92d09cea",
       "n": "Bd teslaslapper",
@@ -1593,26 +1611,8 @@
       "n": "রেহান",
       "pn": 11751,
       "u": "player11751",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "exp": 0,
-      "games": 0,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797604864748,
-      "updatedAt": 1797604864748,
-      "registeredAtDhaka": "18/12/2026 20:41:04"
-    },
-    "afe42fd52bbd41de151c5347": {
-      "id": "afe42fd52bbd41de151c5347",
-      "n": "শহীদ হাসান",
-      "pn": 11752,
-      "u": "player11752",
-      "best": 0,
-      "coins": 0,
+      "best": 2530,
+      "coins": 22,
       "spent": 0,
       "exp": 20,
       "games": 2,
@@ -1620,9 +1620,9 @@
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797597285821,
-      "updatedAt": 1797597344168,
-      "registeredAtDhaka": "18/12/2026 18:34:45"
+      "createdAt": 1797604864748,
+      "updatedAt": 1797605130456,
+      "registeredAtDhaka": "18/12/2026 20:41:04"
     }
   }
 }
