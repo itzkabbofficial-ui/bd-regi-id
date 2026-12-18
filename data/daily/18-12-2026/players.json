@@ -1431,17 +1431,17 @@
       "n": "রেহান",
       "pn": 11751,
       "u": "player11751",
-      "best": 2530,
-      "coins": 89,
+      "best": 2680,
+      "coins": 116,
       "spent": 0,
-      "exp": 60,
-      "games": 6,
+      "exp": 70,
+      "games": 7,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797604864748,
-      "updatedAt": 1797605898689,
+      "updatedAt": 1797612442692,
       "registeredAtDhaka": "18/12/2026 20:41:04"
     },
     "90a535b6a186bcb5fafc1af5": {
@@ -1783,7 +1783,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797611356760,
-      "updatedAt": 1797611961491,
+      "updatedAt": 1797612440356,
       "registeredAtDhaka": "18/12/2026 22:29:16"
     },
     "202a410409c3e59fe75e3ebd": {
@@ -1801,7 +1801,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797611828365,
-      "updatedAt": 1797611979654,
+      "updatedAt": 1797612085415,
       "registeredAtDhaka": "18/12/2026 22:37:08"
     }
   }
