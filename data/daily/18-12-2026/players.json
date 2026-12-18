@@ -958,6 +958,24 @@
       "updatedAt": 1797597017675,
       "registeredAtDhaka": "18/12/2026 18:28:40"
     },
+    "afe42fd52bbd41de151c5347": {
+      "id": "afe42fd52bbd41de151c5347",
+      "n": "শহীদ হাসান",
+      "pn": 11569,
+      "u": "player11569",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 20,
+      "games": 2,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797597285821,
+      "updatedAt": 1797597344168,
+      "registeredAtDhaka": "18/12/2026 18:34:45"
+    },
     "fd047217ad14aa8c92d09cea": {
       "id": "fd047217ad14aa8c92d09cea",
       "n": "Bd teslaslapper",
@@ -1585,7 +1603,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797604363302,
-      "updatedAt": 1797606139772,
+      "updatedAt": 1797606150080,
       "registeredAtDhaka": "18/12/2026 20:32:43"
     },
     "8b5fbdbfeb0d551fb126e2c9": {
@@ -1629,8 +1647,8 @@
       "n": "ANAMUL",
       "pn": 11757,
       "u": "player11757",
-      "best": 0,
-      "coins": 0,
+      "best": 170,
+      "coins": 7,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -1639,26 +1657,8 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797606105215,
-      "updatedAt": 1797606144539,
+      "updatedAt": 1797606185820,
       "registeredAtDhaka": "18/12/2026 21:01:45"
-    },
-    "afe42fd52bbd41de151c5347": {
-      "id": "afe42fd52bbd41de151c5347",
-      "n": "শহীদ হাসান",
-      "pn": 11758,
-      "u": "player11758",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "exp": 20,
-      "games": 2,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797597285821,
-      "updatedAt": 1797597344168,
-      "registeredAtDhaka": "18/12/2026 18:34:45"
     }
   }
 }
