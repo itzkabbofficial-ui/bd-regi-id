@@ -919,7 +919,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797586796054,
-      "updatedAt": 1797587045552,
+      "updatedAt": 1797587055877,
       "registeredAtDhaka": "18/12/2026 15:39:56"
     },
     "61c44a97606a9a8b48f1103e": {
@@ -927,8 +927,8 @@
       "n": "Emon",
       "pn": 11363,
       "u": "player11363",
-      "best": 0,
-      "coins": 0,
+      "best": 9870,
+      "coins": 29,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -937,7 +937,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797586956844,
-      "updatedAt": 1797587045536,
+      "updatedAt": 1797587100664,
       "registeredAtDhaka": "18/12/2026 15:42:36"
     },
     "3de316563d2176168af50222": {
@@ -955,7 +955,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797587047422,
-      "updatedAt": 1797587047422,
+      "updatedAt": 1797587055214,
       "registeredAtDhaka": "18/12/2026 15:44:07"
     }
   }
