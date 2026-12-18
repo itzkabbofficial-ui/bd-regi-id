@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 57,
+  "totalRegistered": 58,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -1027,8 +1027,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797588564069,
-      "updatedAt": 1797588799005,
+      "updatedAt": 1797589194212,
       "registeredAtDhaka": "18/12/2026 16:09:24"
+    },
+    "4ea7d4a3f3b17b1a434e5173": {
+      "id": "4ea7d4a3f3b17b1a434e5173",
+      "n": "MD Rahat Sadik",
+      "pn": 11388,
+      "u": "player11388",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797589197288,
+      "updatedAt": 1797589197288,
+      "registeredAtDhaka": "18/12/2026 16:19:57"
     }
   }
 }
