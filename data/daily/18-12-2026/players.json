@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 32,
+  "totalRegistered": 33,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -253,7 +253,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797572743278,
-      "updatedAt": 1797577702915,
+      "updatedAt": 1797580395185,
       "registeredAtDhaka": "18/12/2026 11:45:43"
     },
     "eb78b1df3fbe8aa04aca650a": {
@@ -439,8 +439,8 @@
     "eeed5baabec0ce7672ed9154": {
       "id": "eeed5baabec0ce7672ed9154",
       "n": "Tashrif",
-      "pn": 11155,
-      "u": "player11155",
+      "pn": 11117,
+      "u": "player11117",
       "best": 180,
       "coins": 7,
       "spent": 0,
@@ -457,8 +457,8 @@
     "5d759c9be862522c20e5d235": {
       "id": "5d759c9be862522c20e5d235",
       "n": "Djjdhdjdghdgdjyr",
-      "pn": 11156,
-      "u": "player11156",
+      "pn": 11118,
+      "u": "player11118",
       "best": 4445,
       "coins": 33,
       "spent": 0,
@@ -475,8 +475,8 @@
     "a95dbd9fa2df9ab9c365c81b": {
       "id": "a95dbd9fa2df9ab9c365c81b",
       "n": "ইব্রাহিম",
-      "pn": 11157,
-      "u": "player11157",
+      "pn": 11119,
+      "u": "player11119",
       "best": 2500,
       "coins": 75,
       "spent": 0,
@@ -493,8 +493,8 @@
     "ad84e596a313d127a8982167": {
       "id": "ad84e596a313d127a8982167",
       "n": "ganja",
-      "pn": 11158,
-      "u": "player11158",
+      "pn": 11120,
+      "u": "player11120",
       "best": 330,
       "coins": 31,
       "spent": 0,
@@ -511,8 +511,8 @@
     "9181da6fd72b222b6257eeaa": {
       "id": "9181da6fd72b222b6257eeaa",
       "n": "K M ismail",
-      "pn": 11159,
-      "u": "player11159",
+      "pn": 11121,
+      "u": "player11121",
       "best": 5338,
       "coins": 84,
       "spent": 0,
@@ -529,8 +529,8 @@
     "c24ff25edce3e5471229e6cc": {
       "id": "c24ff25edce3e5471229e6cc",
       "n": "তায়েফ",
-      "pn": 11160,
-      "u": "player11160",
+      "pn": 11122,
+      "u": "player11122",
       "best": 41660,
       "coins": 231,
       "spent": 0,
@@ -547,8 +547,8 @@
     "cf9be440a97bbee610946f5a": {
       "id": "cf9be440a97bbee610946f5a",
       "n": "Kafi",
-      "pn": 11161,
-      "u": "player11161",
+      "pn": 11123,
+      "u": "player11123",
       "best": 1200,
       "coins": 17,
       "spent": 0,
@@ -565,8 +565,8 @@
     "973fc152543527c732d327a3": {
       "id": "973fc152543527c732d327a3",
       "n": "Mahatab",
-      "pn": 11162,
-      "u": "player11162",
+      "pn": 11124,
+      "u": "player11124",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -579,6 +579,24 @@
       "createdAt": 1797577293117,
       "updatedAt": 1797577314495,
       "registeredAtDhaka": "18/12/2026 13:01:33"
+    },
+    "40a17c5e0a0edc1587d12270": {
+      "id": "40a17c5e0a0edc1587d12270",
+      "n": "Samucha",
+      "pn": 11163,
+      "u": "player11163",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797580544278,
+      "updatedAt": 1797580544278,
+      "registeredAtDhaka": "18/12/2026 13:55:44"
     }
   }
 }
