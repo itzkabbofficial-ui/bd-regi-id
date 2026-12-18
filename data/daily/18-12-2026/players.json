@@ -1269,17 +1269,17 @@
       "n": "Muhammad shorif",
       "pn": 11681,
       "u": "player11681",
-      "best": 3040,
-      "coins": 79,
+      "best": 9587,
+      "coins": 127,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797591617751,
-      "updatedAt": 1797604189821,
+      "updatedAt": 1797604241662,
       "registeredAtDhaka": "18/12/2026 17:00:17"
     },
     "a72a6d0359148085a2fd4b47": {
@@ -1558,7 +1558,7 @@
       "pn": 11748,
       "u": "player11748",
       "best": 2510,
-      "coins": 33,
+      "coins": 53,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -1567,7 +1567,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797604176386,
-      "updatedAt": 1797604200576,
+      "updatedAt": 1797604242064,
       "registeredAtDhaka": "18/12/2026 20:29:36"
     },
     "6a51b372a3c2e45d922d44fd": {
@@ -1585,7 +1585,7 @@
       "sp": 0,
       "referredBy": "63aeae14000a035f5a9e9e2e",
       "createdAt": 1797604196951,
-      "updatedAt": 1797604198267,
+      "updatedAt": 1797604234774,
       "registeredAtDhaka": "18/12/2026 20:29:56"
     }
   }
