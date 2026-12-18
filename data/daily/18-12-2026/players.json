@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 93,
+  "totalRegistered": 94,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -1596,14 +1596,14 @@
       "best": 5330,
       "coins": 172,
       "spent": 90,
-      "exp": 100,
-      "games": 10,
+      "exp": 110,
+      "games": 11,
       "char": "rider",
       "av": "https://i.ibb.co.com/s9h4wHsR/game-over-glitch-logo-png-seeklogo-544497.png",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797606105215,
-      "updatedAt": 1797607328578,
+      "updatedAt": 1797607445906,
       "registeredAtDhaka": "18/12/2026 21:01:45"
     },
     "afe42fd52bbd41de151c5347": {
@@ -1677,6 +1677,24 @@
       "createdAt": 1797598165419,
       "updatedAt": 1797598384949,
       "registeredAtDhaka": "18/12/2026 18:49:25"
+    },
+    "e026001d07ea0e37020ff476": {
+      "id": "e026001d07ea0e37020ff476",
+      "n": "gop gop",
+      "pn": 11768,
+      "u": "player11768",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797607451585,
+      "updatedAt": 1797607451585,
+      "registeredAtDhaka": "18/12/2026 21:24:11"
     }
   }
 }
