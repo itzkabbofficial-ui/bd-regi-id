@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 61,
+  "totalRegistered": 62,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -1027,7 +1027,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797588564069,
-      "updatedAt": 1797590180696,
+      "updatedAt": 1797590264621,
       "registeredAtDhaka": "18/12/2026 16:09:24"
     },
     "4ea7d4a3f3b17b1a434e5173": {
@@ -1099,8 +1099,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797589974793,
-      "updatedAt": 1797590179959,
+      "updatedAt": 1797590261204,
       "registeredAtDhaka": "18/12/2026 16:32:54"
+    },
+    "258fccf74e46a354b1b32e4f": {
+      "id": "258fccf74e46a354b1b32e4f",
+      "n": "Durjoy saha",
+      "pn": 11404,
+      "u": "player11404",
+      "best": 610,
+      "coins": 7,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797590265205,
+      "updatedAt": 1797590265205,
+      "registeredAtDhaka": "18/12/2026 16:37:45"
     }
   }
 }
