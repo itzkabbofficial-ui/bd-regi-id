@@ -958,24 +958,6 @@
       "updatedAt": 1797597017675,
       "registeredAtDhaka": "18/12/2026 18:28:40"
     },
-    "fd047217ad14aa8c92d09cea": {
-      "id": "fd047217ad14aa8c92d09cea",
-      "n": "Bd teslaslapper",
-      "pn": 11589,
-      "u": "player11589",
-      "best": 12063,
-      "coins": 70,
-      "spent": 0,
-      "exp": 40,
-      "games": 4,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797597851231,
-      "updatedAt": 1797598417987,
-      "registeredAtDhaka": "18/12/2026 18:44:11"
-    },
     "c4c1de8640c6537c962296fd": {
       "id": "c4c1de8640c6537c962296fd",
       "n": "Dhssohsgvd",
@@ -1677,6 +1659,24 @@
       "createdAt": 1797607097945,
       "updatedAt": 1797607097945,
       "registeredAtDhaka": "18/12/2026 21:18:17"
+    },
+    "fd047217ad14aa8c92d09cea": {
+      "id": "fd047217ad14aa8c92d09cea",
+      "n": "Bd teslaslapper",
+      "pn": 11766,
+      "u": "player11766",
+      "best": 12063,
+      "coins": 70,
+      "spent": 0,
+      "exp": 40,
+      "games": 4,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797597851231,
+      "updatedAt": 1797598417987,
+      "registeredAtDhaka": "18/12/2026 18:44:11"
     }
   }
 }
