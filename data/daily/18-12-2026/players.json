@@ -1567,7 +1567,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797604176386,
-      "updatedAt": 1797604370497,
+      "updatedAt": 1797604370968,
       "registeredAtDhaka": "18/12/2026 20:29:36"
     },
     "6a51b372a3c2e45d922d44fd": {
@@ -1593,8 +1593,8 @@
       "n": "fahad",
       "pn": 11750,
       "u": "player11750",
-      "best": 0,
-      "coins": 0,
+      "best": 900,
+      "coins": 25,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -1603,7 +1603,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797604363302,
-      "updatedAt": 1797604369735,
+      "updatedAt": 1797604430448,
       "registeredAtDhaka": "18/12/2026 20:32:43"
     }
   }
