@@ -1090,16 +1090,16 @@
       "pn": 11435,
       "u": "player11435",
       "best": 4828,
-      "coins": 47,
+      "coins": 73,
       "spent": 0,
-      "exp": 30,
-      "games": 3,
+      "exp": 40,
+      "games": 4,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797581847117,
-      "updatedAt": 1797596941227,
+      "updatedAt": 1797596982902,
       "registeredAtDhaka": "18/12/2026 14:17:27"
     },
     "388109b7752596fd00bd116c": {
@@ -1254,14 +1254,14 @@
       "best": 8518,
       "coins": 111,
       "spent": 0,
-      "exp": 50,
-      "games": 5,
+      "exp": 60,
+      "games": 6,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797596054059,
-      "updatedAt": 1797596945753,
+      "updatedAt": 1797596989557,
       "registeredAtDhaka": "18/12/2026 18:14:14"
     },
     "f0264b357252377a6549bc24": {
@@ -1269,8 +1269,8 @@
       "n": "Dnd",
       "pn": 11491,
       "u": "player11491",
-      "best": 0,
-      "coins": 0,
+      "best": 5220,
+      "coins": 27,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -1279,7 +1279,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797596887289,
-      "updatedAt": 1797596960556,
+      "updatedAt": 1797596965333,
       "registeredAtDhaka": "18/12/2026 18:28:07"
     },
     "4711fda78701222e18013b0c": {
@@ -1297,7 +1297,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797596920009,
-      "updatedAt": 1797596959673,
+      "updatedAt": 1797596986638,
       "registeredAtDhaka": "18/12/2026 18:28:40"
     }
   }
