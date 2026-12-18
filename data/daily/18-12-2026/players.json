@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 11,
+  "totalRegistered": 12,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -201,6 +201,24 @@
       "createdAt": 1797556582037,
       "updatedAt": 1797556670822,
       "registeredAtDhaka": "18/12/2026 07:16:22"
+    },
+    "52998ce6578821ae1eecbb12": {
+      "id": "52998ce6578821ae1eecbb12",
+      "n": "DS sujoy",
+      "pn": 10587,
+      "u": "player10587",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797558229974,
+      "updatedAt": 1797558229974,
+      "registeredAtDhaka": "18/12/2026 07:43:49"
     }
   }
 }
