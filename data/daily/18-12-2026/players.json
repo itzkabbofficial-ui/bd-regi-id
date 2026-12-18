@@ -1045,7 +1045,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797589218142,
-      "updatedAt": 1797603401315,
+      "updatedAt": 1797603438214,
       "registeredAtDhaka": "18/12/2026 16:20:18"
     },
     "b3d862ed89c0bd7b429656dc": {
@@ -1539,17 +1539,17 @@
       "n": "রোহান",
       "pn": 11747,
       "u": "player11747",
-      "best": 0,
-      "coins": 0,
+      "best": 3705,
+      "coins": 27,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797603365699,
-      "updatedAt": 1797603400835,
+      "updatedAt": 1797603447145,
       "registeredAtDhaka": "18/12/2026 20:16:05"
     }
   }
