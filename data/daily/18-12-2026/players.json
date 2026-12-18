@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 102,
+  "totalRegistered": 103,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -1837,8 +1837,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797615801447,
-      "updatedAt": 1797615801447,
+      "updatedAt": 1797615891586,
       "registeredAtDhaka": "18/12/2026 23:43:21"
+    },
+    "e8363d61ed8e8d14ae76944d": {
+      "id": "e8363d61ed8e8d14ae76944d",
+      "n": "মানকির পোলা",
+      "pn": 11890,
+      "u": "player11890",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797615963849,
+      "updatedAt": 1797615963849,
+      "registeredAtDhaka": "18/12/2026 23:46:03"
     }
   }
 }
