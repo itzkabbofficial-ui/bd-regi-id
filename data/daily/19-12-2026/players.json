@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 2,
+  "totalRegistered": 3,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -39,6 +39,24 @@
       "createdAt": 1797620048024,
       "updatedAt": 1797620347793,
       "registeredAtDhaka": "19/12/2026 00:54:08"
+    },
+    "27ed15ed4b9e1ba83a5f7968": {
+      "id": "27ed15ed4b9e1ba83a5f7968",
+      "n": "মন্টু মিয়া",
+      "pn": 12260,
+      "u": "player12260",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797625024713,
+      "updatedAt": 1797625024713,
+      "registeredAtDhaka": "19/12/2026 02:17:04"
     }
   }
 }
