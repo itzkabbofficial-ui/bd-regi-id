@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 44,
+  "totalRegistered": 45,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -795,6 +795,24 @@
       "createdAt": 1797584041611,
       "updatedAt": 1797584109700,
       "registeredAtDhaka": "18/12/2026 14:54:01"
+    },
+    "b1434146d823d67ba344719e": {
+      "id": "b1434146d823d67ba344719e",
+      "n": "Shawon",
+      "pn": 11285,
+      "u": "player11285",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797584154158,
+      "updatedAt": 1797584154158,
+      "registeredAtDhaka": "18/12/2026 14:55:54"
     }
   }
 }
