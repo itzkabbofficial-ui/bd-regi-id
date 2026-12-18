@@ -478,16 +478,16 @@
       "pn": 11083,
       "u": "player11083",
       "best": 2500,
-      "coins": 59,
+      "coins": 75,
       "spent": 0,
-      "exp": 40,
-      "games": 4,
+      "exp": 50,
+      "games": 5,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797574747094,
-      "updatedAt": 1797575085505,
+      "updatedAt": 1797575162035,
       "registeredAtDhaka": "18/12/2026 12:19:07"
     }
   }
