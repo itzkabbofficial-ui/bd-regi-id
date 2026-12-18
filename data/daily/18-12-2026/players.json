@@ -225,17 +225,17 @@
       "n": "tamim",
       "pn": 10775,
       "u": "player10775",
-      "best": 0,
-      "coins": 20,
+      "best": 3025,
+      "coins": 50,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797561908910,
-      "updatedAt": 1797562010051,
+      "updatedAt": 1797562022519,
       "registeredAtDhaka": "18/12/2026 08:45:08"
     }
   }
