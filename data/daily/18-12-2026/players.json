@@ -2,7 +2,7 @@
   "date": "18/12/2026",
   "dateKey": "18-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 33,
+  "totalRegistered": 34,
   "players": {
     "6a89713e417e51dc19ce265d": {
       "id": "6a89713e417e51dc19ce265d",
@@ -595,8 +595,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797580544278,
-      "updatedAt": 1797580544278,
+      "updatedAt": 1797580572427,
       "registeredAtDhaka": "18/12/2026 13:55:44"
+    },
+    "c5f495599c2d985361438361": {
+      "id": "c5f495599c2d985361438361",
+      "n": "kabbi",
+      "pn": 11164,
+      "u": "player11164",
+      "best": 1495,
+      "coins": 20,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797580578586,
+      "updatedAt": 1797580578585,
+      "registeredAtDhaka": "18/12/2026 13:56:18"
     }
   }
 }
