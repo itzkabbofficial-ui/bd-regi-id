@@ -534,14 +534,14 @@
       "best": 0,
       "coins": 0,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797576468416,
-      "updatedAt": 1797576468416,
+      "updatedAt": 1797576487466,
       "registeredAtDhaka": "18/12/2026 12:47:48"
     }
   }
