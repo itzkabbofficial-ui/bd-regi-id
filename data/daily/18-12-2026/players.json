@@ -783,17 +783,17 @@
       "n": "Omar",
       "pn": 11284,
       "u": "player11284",
-      "best": 660,
-      "coins": 11,
+      "best": 2490,
+      "coins": 35,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797584041611,
-      "updatedAt": 1797584041610,
+      "updatedAt": 1797584109700,
       "registeredAtDhaka": "18/12/2026 14:54:01"
     }
   }
