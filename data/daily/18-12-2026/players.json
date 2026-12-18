@@ -91,7 +91,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797534742641,
-      "updatedAt": 1797573231332,
+      "updatedAt": 1797573252688,
       "registeredAtDhaka": "18/12/2026 01:12:22"
     },
     "b4c96f0264cae060eea82465": {
@@ -261,17 +261,17 @@
       "n": "মাহামুদ",
       "pn": 11016,
       "u": "player11016",
-      "best": 0,
-      "coins": 40,
+      "best": 1245,
+      "coins": 47,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797572802618,
-      "updatedAt": 1797573230732,
+      "updatedAt": 1797573259524,
       "registeredAtDhaka": "18/12/2026 11:46:42"
     },
     "2b1104cc2e4070e8fd196369": {
@@ -289,7 +289,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797573011964,
-      "updatedAt": 1797573221594,
+      "updatedAt": 1797573242126,
       "registeredAtDhaka": "18/12/2026 11:50:11"
     },
     "4cb58c4054023bf6d35a9fb9": {
