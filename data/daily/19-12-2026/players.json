@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797688404132,
+      "updatedAt": 1797688424532,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1081,7 +1081,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797685174377,
-      "updatedAt": 1797688412358,
+      "updatedAt": 1797688422773,
       "registeredAtDhaka": "19/12/2026 18:59:34"
     },
     "b8c717d8bf5de790b7862af2": {
@@ -1261,7 +1261,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797687943843,
-      "updatedAt": 1797688412672,
+      "updatedAt": 1797688425293,
       "registeredAtDhaka": "19/12/2026 19:45:43"
     },
     "28dc60ada4db38582c30b910": {
@@ -1269,17 +1269,17 @@
       "n": "Koron",
       "pn": 13723,
       "u": "player13723",
-      "best": 0,
-      "coins": 0,
+      "best": 10381,
+      "coins": 31,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797688294762,
-      "updatedAt": 1797688409664,
+      "updatedAt": 1797688428747,
       "registeredAtDhaka": "19/12/2026 19:51:34"
     }
   }
