@@ -920,6 +920,15 @@
       "sp": 0
     },
     {
+      "n": "Salam",
+      "s": 9635,
+      "p": 67,
+      "a": "New Market",
+      "id": "4e5eca7d73",
+      "pn": 13547,
+      "sp": 0
+    },
+    {
       "n": "Muhammad shorif",
       "s": 9587,
       "p": 48,
@@ -1790,15 +1799,6 @@
       "a": "Nilkhet",
       "id": "83bb0c25ac",
       "pn": 1666,
-      "sp": 0
-    },
-    {
-      "n": "Snigdha Meem",
-      "s": 4583,
-      "p": 34,
-      "a": "Nilkhet",
-      "id": "45a8ef632b",
-      "pn": 5017,
       "sp": 0
     }
   ],
