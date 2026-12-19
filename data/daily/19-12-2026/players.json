@@ -945,17 +945,17 @@
       "n": "Mahfuj",
       "pn": 13629,
       "u": "player13629",
-      "best": 0,
-      "coins": 20,
+      "best": 2695,
+      "coins": 51,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797681867710,
-      "updatedAt": 1797689949199,
+      "updatedAt": 1797689961338,
       "registeredAtDhaka": "19/12/2026 18:04:27"
     },
     "0c8a84f08afb7611db8e9cc6": {
@@ -1351,7 +1351,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797689774716,
-      "updatedAt": 1797689949563,
+      "updatedAt": 1797689962103,
       "registeredAtDhaka": "19/12/2026 20:16:14"
     }
   }
