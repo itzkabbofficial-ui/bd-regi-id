@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 3,
+  "totalRegistered": 4,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -57,6 +57,24 @@
       "createdAt": 1797706556370,
       "updatedAt": 1797706556370,
       "registeredAtDhaka": "20/12/2026 00:55:56"
+    },
+    "ce1c486a0da916e4902551d3": {
+      "id": "ce1c486a0da916e4902551d3",
+      "n": "MOINUL Hasan kay",
+      "pn": 14049,
+      "u": "player14049",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797709562022,
+      "updatedAt": 1797709562022,
+      "registeredAtDhaka": "20/12/2026 01:46:02"
     }
   }
 }
