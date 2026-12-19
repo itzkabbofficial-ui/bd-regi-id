@@ -127,7 +127,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797654177922,
-      "updatedAt": 1797675327379,
+      "updatedAt": 1797675409509,
       "registeredAtDhaka": "19/12/2026 10:22:57"
     },
     "e0c3ee8c3d910ed0c23c1c29": {
@@ -837,17 +837,17 @@
       "n": "Folayye solayye",
       "pn": 13600,
       "u": "player13600",
-      "best": 0,
-      "coins": 0,
+      "best": 480,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797675332280,
-      "updatedAt": 1797675332280,
+      "updatedAt": 1797675424178,
       "registeredAtDhaka": "19/12/2026 16:15:32"
     }
   }
