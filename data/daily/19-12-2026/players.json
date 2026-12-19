@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 75,
+  "totalRegistered": 76,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797689922522,
+      "updatedAt": 1797689963182,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -955,7 +955,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797681867710,
-      "updatedAt": 1797689961338,
+      "updatedAt": 1797689970320,
       "registeredAtDhaka": "19/12/2026 18:04:27"
     },
     "0c8a84f08afb7611db8e9cc6": {
@@ -1351,8 +1351,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797689774716,
-      "updatedAt": 1797689962103,
+      "updatedAt": 1797689970675,
       "registeredAtDhaka": "19/12/2026 20:16:14"
+    },
+    "1880f423ce3fe1a964661769": {
+      "id": "1880f423ce3fe1a964661769",
+      "n": "Ajamien rahman",
+      "pn": 13990,
+      "u": "player13990",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797689971573,
+      "updatedAt": 1797689971573,
+      "registeredAtDhaka": "19/12/2026 20:19:31"
     }
   }
 }
