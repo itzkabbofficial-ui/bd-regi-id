@@ -154,7 +154,7 @@
       "pn": 12905,
       "u": "player12905",
       "best": 0,
-      "coins": 0,
+      "coins": 20,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -163,7 +163,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797652746461,
-      "updatedAt": 1797652747838,
+      "updatedAt": 1797652847706,
       "registeredAtDhaka": "19/12/2026 09:59:06"
     }
   }
