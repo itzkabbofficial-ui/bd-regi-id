@@ -100,7 +100,7 @@
       "pn": 14132,
       "u": "player14132",
       "best": 0,
-      "coins": 0,
+      "coins": 20,
       "spent": 0,
       "exp": 20,
       "games": 2,
@@ -109,7 +109,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797710386673,
-      "updatedAt": 1797710499089,
+      "updatedAt": 1797710580749,
       "registeredAtDhaka": "20/12/2026 01:59:46"
     }
   }
