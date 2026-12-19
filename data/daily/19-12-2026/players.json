@@ -1647,8 +1647,8 @@
       "n": "amir",
       "pn": 14029,
       "u": "player14029",
-      "best": 150,
-      "coins": 7,
+      "best": 515,
+      "coins": 21,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -1657,7 +1657,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797699371636,
-      "updatedAt": 1797699404558,
+      "updatedAt": 1797699446612,
       "registeredAtDhaka": "19/12/2026 22:56:11"
     }
   }
