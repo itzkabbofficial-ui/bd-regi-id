@@ -852,7 +852,7 @@
     },
     "2a472412c81c6788de687050": {
       "id": "2a472412c81c6788de687050",
-      "n": "ATRIK",
+      "n": "ATRIK pro",
       "pn": 13621,
       "u": "player13621",
       "best": 2916,
@@ -865,7 +865,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797677125104,
-      "updatedAt": 1797678085662,
+      "updatedAt": 1797678103315,
       "registeredAtDhaka": "19/12/2026 16:45:25"
     },
     "4be8d3230ca16956edc7e530": {
@@ -901,7 +901,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797677970928,
-      "updatedAt": 1797678082164,
+      "updatedAt": 1797678093093,
       "registeredAtDhaka": "19/12/2026 16:59:30"
     }
   }
