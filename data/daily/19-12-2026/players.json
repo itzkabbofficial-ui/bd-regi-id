@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 88,
+  "totalRegistered": 89,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797697051944,
+      "updatedAt": 1797698083839,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1585,8 +1585,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797697940937,
-      "updatedAt": 1797697940937,
+      "updatedAt": 1797697966683,
       "registeredAtDhaka": "19/12/2026 22:32:20"
+    },
+    "eed66cb2e4ebdcceb9bb3548": {
+      "id": "eed66cb2e4ebdcceb9bb3548",
+      "n": "Hasina Morse",
+      "pn": 14026,
+      "u": "player14026",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797698084754,
+      "updatedAt": 1797698084754,
+      "registeredAtDhaka": "19/12/2026 22:34:44"
     }
   }
 }
