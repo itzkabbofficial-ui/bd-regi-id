@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 80,
+  "totalRegistered": 81,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797691946822,
+      "updatedAt": 1797691987661,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1398,8 +1398,8 @@
       "best": 4100,
       "coins": 103,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
@@ -1431,6 +1431,24 @@
       "n": "hasann",
       "pn": 14017,
       "u": "player14017",
+      "best": 855,
+      "coins": 19,
+      "spent": 0,
+      "exp": 10,
+      "games": 1,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797691906805,
+      "updatedAt": 1797691992275,
+      "registeredAtDhaka": "19/12/2026 20:51:46"
+    },
+    "946d82fd79cdbdea86a64213": {
+      "id": "946d82fd79cdbdea86a64213",
+      "n": "Samit",
+      "pn": 14018,
+      "u": "player14018",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -1440,9 +1458,9 @@
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797691906805,
-      "updatedAt": 1797691953511,
-      "registeredAtDhaka": "19/12/2026 20:51:46"
+      "createdAt": 1797691996482,
+      "updatedAt": 1797691996482,
+      "registeredAtDhaka": "19/12/2026 20:53:16"
     }
   }
 }
