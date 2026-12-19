@@ -115,10 +115,10 @@
     "8f3d31449813945e745dec0f": {
       "id": "8f3d31449813945e745dec0f",
       "n": "রাব্বি",
-      "pn": 14388,
-      "u": "player14388",
-      "best": 0,
-      "coins": 0,
+      "pn": 14350,
+      "u": "player14350",
+      "best": 2810,
+      "coins": 39,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -127,7 +127,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797724124486,
-      "updatedAt": 1797724161731,
+      "updatedAt": 1797724255997,
       "registeredAtDhaka": "20/12/2026 05:48:44"
     }
   }
