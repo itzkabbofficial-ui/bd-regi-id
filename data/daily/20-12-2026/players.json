@@ -2,13 +2,13 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 5,
+  "totalRegistered": 6,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
       "n": "Arnob",
-      "pn": 14084,
-      "u": "player14084",
+      "pn": 14127,
+      "u": "player14127",
       "best": 11706,
       "coins": 83,
       "spent": 0,
@@ -25,8 +25,8 @@
     "e656c9c5a9a54dba6dc6a922": {
       "id": "e656c9c5a9a54dba6dc6a922",
       "n": "Hedayetulla",
-      "pn": 14085,
-      "u": "player14085",
+      "pn": 14128,
+      "u": "player14128",
       "best": 16956,
       "coins": 109,
       "spent": 0,
@@ -43,8 +43,8 @@
     "d05c879076909f00161fce75": {
       "id": "d05c879076909f00161fce75",
       "n": "নোবেল",
-      "pn": 14086,
-      "u": "player14086",
+      "pn": 14129,
+      "u": "player14129",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -61,8 +61,8 @@
     "ce1c486a0da916e4902551d3": {
       "id": "ce1c486a0da916e4902551d3",
       "n": "MOINUL Hasan kay",
-      "pn": 14087,
-      "u": "player14087",
+      "pn": 14130,
+      "u": "player14130",
       "best": 5470,
       "coins": 71,
       "spent": 0,
@@ -79,8 +79,8 @@
     "4344b9cc79b4a3e427ebb223": {
       "id": "4344b9cc79b4a3e427ebb223",
       "n": "RAFIUL",
-      "pn": 14088,
-      "u": "player14088",
+      "pn": 14131,
+      "u": "player14131",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -93,6 +93,24 @@
       "createdAt": 1797709985322,
       "updatedAt": 1797710254268,
       "registeredAtDhaka": "20/12/2026 01:53:05"
+    },
+    "8b2ecf8265375acd8ed05886": {
+      "id": "8b2ecf8265375acd8ed05886",
+      "n": "surjo",
+      "pn": 14132,
+      "u": "player14132",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797710386673,
+      "updatedAt": 1797710386673,
+      "registeredAtDhaka": "20/12/2026 01:59:46"
     }
   }
 }
