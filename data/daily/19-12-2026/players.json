@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797692623089,
+      "updatedAt": 1797692663971,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1441,7 +1441,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797691906805,
-      "updatedAt": 1797692615732,
+      "updatedAt": 1797692657520,
       "registeredAtDhaka": "19/12/2026 20:51:46"
     },
     "946d82fd79cdbdea86a64213": {
@@ -1467,17 +1467,17 @@
       "n": "MOHAMMED EMON",
       "pn": 14019,
       "u": "player14019",
-      "best": 0,
-      "coins": 0,
+      "best": 220,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797692634660,
-      "updatedAt": 1797692634660,
+      "updatedAt": 1797692675207,
       "registeredAtDhaka": "19/12/2026 21:03:54"
     }
   }
