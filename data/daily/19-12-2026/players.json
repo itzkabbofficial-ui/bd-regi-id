@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 90,
+  "totalRegistered": 91,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797698554954,
+      "updatedAt": 1797699130917,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1621,8 +1621,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797698346503,
-      "updatedAt": 1797698555722,
+      "updatedAt": 1797699124654,
       "registeredAtDhaka": "19/12/2026 22:39:06"
+    },
+    "ca502496df404ba861bcd2e2": {
+      "id": "ca502496df404ba861bcd2e2",
+      "n": "Barsha haldar",
+      "pn": 14028,
+      "u": "player14028",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797699140594,
+      "updatedAt": 1797699140594,
+      "registeredAtDhaka": "19/12/2026 22:52:20"
     }
   }
 }
