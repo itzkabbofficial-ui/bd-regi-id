@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 81,
+  "totalRegistered": 82,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797691987661,
+      "updatedAt": 1797692623089,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1441,7 +1441,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797691906805,
-      "updatedAt": 1797691992275,
+      "updatedAt": 1797692615732,
       "registeredAtDhaka": "19/12/2026 20:51:46"
     },
     "946d82fd79cdbdea86a64213": {
@@ -1461,6 +1461,24 @@
       "createdAt": 1797691996482,
       "updatedAt": 1797691996482,
       "registeredAtDhaka": "19/12/2026 20:53:16"
+    },
+    "5ffdf7cbc792437768e72c99": {
+      "id": "5ffdf7cbc792437768e72c99",
+      "n": "MOHAMMED EMON",
+      "pn": 14019,
+      "u": "player14019",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797692634660,
+      "updatedAt": 1797692634660,
+      "registeredAtDhaka": "19/12/2026 21:03:54"
     }
   }
 }
