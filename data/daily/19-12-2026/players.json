@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 68,
+  "totalRegistered": 69,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -631,7 +631,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797685174377,
-      "updatedAt": 1797687683213,
+      "updatedAt": 1797687792375,
       "registeredAtDhaka": "19/12/2026 18:59:34"
     },
     "b8c717d8bf5de790b7862af2": {
@@ -1027,7 +1027,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797687680626,
+      "updatedAt": 1797687790876,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1227,6 +1227,24 @@
       "createdAt": 1797678241437,
       "updatedAt": 1797678345630,
       "registeredAtDhaka": "19/12/2026 17:04:01"
+    },
+    "a1e3837a19704726b59490c5": {
+      "id": "a1e3837a19704726b59490c5",
+      "n": "মালেক",
+      "pn": 13720,
+      "u": "player13720",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797687794309,
+      "updatedAt": 1797687794309,
+      "registeredAtDhaka": "19/12/2026 19:43:14"
     }
   }
 }
