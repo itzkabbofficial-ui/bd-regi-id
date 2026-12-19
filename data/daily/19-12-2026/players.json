@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 37,
+  "totalRegistered": 38,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -669,6 +669,24 @@
       "createdAt": 1797669994193,
       "updatedAt": 1797670044768,
       "registeredAtDhaka": "19/12/2026 14:46:34"
+    },
+    "4a94642e0f9a37395c5d85f8": {
+      "id": "4a94642e0f9a37395c5d85f8",
+      "n": "ANTUEHANRAFI",
+      "pn": 13338,
+      "u": "player13338",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797670641625,
+      "updatedAt": 1797670641625,
+      "registeredAtDhaka": "19/12/2026 14:57:21"
     }
   }
 }
