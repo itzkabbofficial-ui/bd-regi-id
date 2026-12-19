@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 60,
+  "totalRegistered": 61,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -451,7 +451,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797672294363,
-      "updatedAt": 1797684224516,
+      "updatedAt": 1797684224816,
       "registeredAtDhaka": "19/12/2026 15:24:54"
     },
     "66213eab1232c079e0790b6f": {
@@ -523,7 +523,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797675332280,
-      "updatedAt": 1797675443595,
+      "updatedAt": 1797684337125,
       "registeredAtDhaka": "19/12/2026 16:15:32"
     },
     "eb3a46117f9fb41cd1a70440": {
@@ -966,14 +966,14 @@
       "best": 3840,
       "coins": 237,
       "spent": 0,
-      "exp": 170,
-      "games": 17,
+      "exp": 180,
+      "games": 18,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797680547912,
-      "updatedAt": 1797684271435,
+      "updatedAt": 1797684339154,
       "registeredAtDhaka": "19/12/2026 17:42:27"
     },
     "4051517d7b37e0690a7f0544": {
@@ -1083,6 +1083,24 @@
       "createdAt": 1797683883729,
       "updatedAt": 1797684169553,
       "registeredAtDhaka": "19/12/2026 18:38:03"
+    },
+    "0dcd935bf3ec6a737be1bd2f": {
+      "id": "0dcd935bf3ec6a737be1bd2f",
+      "n": "TANJIL SIKDER",
+      "pn": 13634,
+      "u": "player13634",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797684339697,
+      "updatedAt": 1797684339697,
+      "registeredAtDhaka": "19/12/2026 18:45:39"
     }
   }
 }
