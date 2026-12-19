@@ -585,17 +585,17 @@
       "n": "Noyon",
       "pn": 13257,
       "u": "player13257",
-      "best": 0,
-      "coins": 0,
+      "best": 395,
+      "coins": 10,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797667623013,
-      "updatedAt": 1797667623013,
+      "updatedAt": 1797667713530,
       "registeredAtDhaka": "19/12/2026 14:07:03"
     }
   }
