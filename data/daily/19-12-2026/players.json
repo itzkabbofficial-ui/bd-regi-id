@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 13,
+  "totalRegistered": 14,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -156,14 +156,14 @@
       "best": 5445,
       "coins": 62,
       "spent": 0,
-      "exp": 90,
-      "games": 9,
+      "exp": 100,
+      "games": 10,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797657360928,
-      "updatedAt": 1797658142778,
+      "updatedAt": 1797658143413,
       "registeredAtDhaka": "19/12/2026 11:16:00"
     },
     "af92cbc8b8b67ddc4406743d": {
@@ -237,6 +237,24 @@
       "createdAt": 1797657468722,
       "updatedAt": 1797657701083,
       "registeredAtDhaka": "19/12/2026 11:17:48"
+    },
+    "4c896528c91154529af32d29": {
+      "id": "4c896528c91154529af32d29",
+      "n": "Naruto 465",
+      "pn": 13121,
+      "u": "player13121",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797659001067,
+      "updatedAt": 1797659001067,
+      "registeredAtDhaka": "19/12/2026 11:43:21"
     }
   }
 }
