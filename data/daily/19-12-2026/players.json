@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 82,
+  "totalRegistered": 83,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797692663971,
+      "updatedAt": 1797692766566,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1441,7 +1441,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797691906805,
-      "updatedAt": 1797692657520,
+      "updatedAt": 1797692773526,
       "registeredAtDhaka": "19/12/2026 20:51:46"
     },
     "946d82fd79cdbdea86a64213": {
@@ -1477,8 +1477,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797692634660,
-      "updatedAt": 1797692675207,
+      "updatedAt": 1797692774812,
       "registeredAtDhaka": "19/12/2026 21:03:54"
+    },
+    "43fef6bf8d05f2b04885a90c": {
+      "id": "43fef6bf8d05f2b04885a90c",
+      "n": "Salina Shally",
+      "pn": 14020,
+      "u": "player14020",
+      "best": 3190,
+      "coins": 31,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797692777182,
+      "updatedAt": 1797692777182,
+      "registeredAtDhaka": "19/12/2026 21:06:17"
     }
   }
 }
