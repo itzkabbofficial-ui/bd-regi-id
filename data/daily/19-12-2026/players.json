@@ -1207,7 +1207,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797689697401,
-      "updatedAt": 1797690846156,
+      "updatedAt": 1797690867226,
       "registeredAtDhaka": "19/12/2026 20:14:57"
     },
     "fa37b3f755e1b27501a086b6": {
@@ -1377,17 +1377,17 @@
       "n": "Arafat",
       "pn": 14005,
       "u": "player14005",
-      "best": 0,
-      "coins": 0,
+      "best": 1020,
+      "coins": 13,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797690814163,
-      "updatedAt": 1797690841217,
+      "updatedAt": 1797690874743,
       "registeredAtDhaka": "19/12/2026 20:33:34"
     }
   }
