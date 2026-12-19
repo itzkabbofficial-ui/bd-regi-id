@@ -261,17 +261,17 @@
       "n": "Yamin",
       "pn": 13122,
       "u": "player13122",
-      "best": 0,
-      "coins": 0,
+      "best": 140,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797659704457,
-      "updatedAt": 1797659704457,
+      "updatedAt": 1797659745123,
       "registeredAtDhaka": "19/12/2026 11:55:04"
     }
   }
