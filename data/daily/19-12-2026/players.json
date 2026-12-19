@@ -1053,17 +1053,17 @@
       "n": "Hafijul boxser",
       "pn": 13650,
       "u": "player13650",
-      "best": 1140,
-      "coins": 62,
+      "best": 3540,
+      "coins": 98,
       "spent": 0,
-      "exp": 90,
-      "games": 9,
+      "exp": 100,
+      "games": 10,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797685174377,
-      "updatedAt": 1797687973401,
+      "updatedAt": 1797688009031,
       "registeredAtDhaka": "19/12/2026 18:59:34"
     },
     "b8c717d8bf5de790b7862af2": {
@@ -1261,7 +1261,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797687943843,
-      "updatedAt": 1797687980446,
+      "updatedAt": 1797688008144,
       "registeredAtDhaka": "19/12/2026 19:45:43"
     }
   }
