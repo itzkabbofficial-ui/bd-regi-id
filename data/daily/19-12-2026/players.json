@@ -1701,8 +1701,8 @@
       "n": "araf",
       "pn": 14032,
       "u": "player14032",
-      "best": 0,
-      "coins": 20,
+      "best": 6094,
+      "coins": 58,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -1711,7 +1711,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797702617435,
-      "updatedAt": 1797702695733,
+      "updatedAt": 1797702740196,
       "registeredAtDhaka": "19/12/2026 23:50:17"
     }
   }
