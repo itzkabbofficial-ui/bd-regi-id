@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 48,
+  "totalRegistered": 49,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -127,7 +127,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797654177922,
-      "updatedAt": 1797676370370,
+      "updatedAt": 1797677110038,
       "registeredAtDhaka": "19/12/2026 10:22:57"
     },
     "e0c3ee8c3d910ed0c23c1c29": {
@@ -364,6 +364,42 @@
       "updatedAt": 1797663125785,
       "registeredAtDhaka": "19/12/2026 12:50:09"
     },
+    "4a94642e0f9a37395c5d85f8": {
+      "id": "4a94642e0f9a37395c5d85f8",
+      "n": "ANTUEHANRAFI",
+      "pn": 13338,
+      "u": "player13338",
+      "best": 0,
+      "coins": 50,
+      "spent": 0,
+      "exp": 20,
+      "games": 2,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797670641625,
+      "updatedAt": 1797670956919,
+      "registeredAtDhaka": "19/12/2026 14:57:21"
+    },
+    "92a734ebce3d64b3b134e350": {
+      "id": "92a734ebce3d64b3b134e350",
+      "n": "Muzahid",
+      "pn": 13339,
+      "u": "player13339",
+      "best": 335,
+      "coins": 9,
+      "spent": 0,
+      "exp": 40,
+      "games": 4,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797670837989,
+      "updatedAt": 1797671162828,
+      "registeredAtDhaka": "19/12/2026 15:00:37"
+    },
     "4be8d3230ca16956edc7e530": {
       "id": "4be8d3230ca16956edc7e530",
       "n": "দঠ94664646646676",
@@ -523,7 +559,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797676260958,
-      "updatedAt": 1797676375671,
+      "updatedAt": 1797676383852,
       "registeredAtDhaka": "19/12/2026 16:31:00"
     },
     "7ffc3862078626031ba7d239": {
@@ -832,41 +868,23 @@
       "updatedAt": 1797671333275,
       "registeredAtDhaka": "19/12/2026 14:46:34"
     },
-    "4a94642e0f9a37395c5d85f8": {
-      "id": "4a94642e0f9a37395c5d85f8",
-      "n": "ANTUEHANRAFI",
-      "pn": 13619,
-      "u": "player13619",
-      "best": 0,
-      "coins": 50,
+    "2a472412c81c6788de687050": {
+      "id": "2a472412c81c6788de687050",
+      "n": "ATRIK",
+      "pn": 13621,
+      "u": "player13621",
+      "best": 2916,
+      "coins": 29,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 0,
+      "games": 0,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797670641625,
-      "updatedAt": 1797670956919,
-      "registeredAtDhaka": "19/12/2026 14:57:21"
-    },
-    "92a734ebce3d64b3b134e350": {
-      "id": "92a734ebce3d64b3b134e350",
-      "n": "Muzahid",
-      "pn": 13620,
-      "u": "player13620",
-      "best": 335,
-      "coins": 9,
-      "spent": 0,
-      "exp": 40,
-      "games": 4,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797670837989,
-      "updatedAt": 1797671162828,
-      "registeredAtDhaka": "19/12/2026 15:00:37"
+      "createdAt": 1797677125104,
+      "updatedAt": 1797677125103,
+      "registeredAtDhaka": "19/12/2026 16:45:25"
     }
   }
 }
