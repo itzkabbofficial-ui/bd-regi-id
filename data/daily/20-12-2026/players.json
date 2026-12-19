@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 1,
+  "totalRegistered": 2,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -12,8 +12,8 @@
       "best": 11706,
       "coins": 83,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
@@ -21,6 +21,24 @@
       "createdAt": 1797703201941,
       "updatedAt": 1797703483879,
       "registeredAtDhaka": "20/12/2026 00:00:01"
+    },
+    "e656c9c5a9a54dba6dc6a922": {
+      "id": "e656c9c5a9a54dba6dc6a922",
+      "n": "Hedayetulla",
+      "pn": 14035,
+      "u": "player14035",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797704072390,
+      "updatedAt": 1797704072390,
+      "registeredAtDhaka": "20/12/2026 00:14:32"
     }
   }
 }
