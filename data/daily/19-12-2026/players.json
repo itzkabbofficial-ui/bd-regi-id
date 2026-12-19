@@ -775,7 +775,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797667623013,
-      "updatedAt": 1797667718025,
+      "updatedAt": 1797682407271,
       "registeredAtDhaka": "19/12/2026 14:07:03"
     },
     "44a17b4aa465195009bb075a": {
@@ -1023,11 +1023,11 @@
       "exp": 0,
       "games": 0,
       "char": "rider",
-      "av": "",
+      "av": "https://i.ibb.co/9R4gYpm/image.jpg",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797682137537,
-      "updatedAt": 1797682331726,
+      "updatedAt": 1797682407764,
       "registeredAtDhaka": "19/12/2026 18:08:57"
     }
   }
