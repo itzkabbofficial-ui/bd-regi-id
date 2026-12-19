@@ -613,7 +613,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797667834186,
-      "updatedAt": 1797668177022,
+      "updatedAt": 1797668202924,
       "registeredAtDhaka": "19/12/2026 14:10:34"
     },
     "e65dec86c505e924e6449e24": {
@@ -621,17 +621,17 @@
       "n": "Porosh",
       "pn": 13259,
       "u": "player13259",
-      "best": 3750,
-      "coins": 34,
+      "best": 0,
+      "coins": 20,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797668442984,
-      "updatedAt": 1797668538390,
+      "updatedAt": 1797668537849,
       "registeredAtDhaka": "19/12/2026 14:20:42"
     }
   }
