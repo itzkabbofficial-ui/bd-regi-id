@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797688956106,
+      "updatedAt": 1797689017339,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1251,17 +1251,17 @@
       "n": "SHRESTHO",
       "pn": 13721,
       "u": "player13721",
-      "best": 1720,
-      "coins": 60,
+      "best": 6615,
+      "coins": 99,
       "spent": 0,
-      "exp": 150,
-      "games": 15,
+      "exp": 160,
+      "games": 16,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797687943843,
-      "updatedAt": 1797688983857,
+      "updatedAt": 1797689029093,
       "registeredAtDhaka": "19/12/2026 19:45:43"
     },
     "28dc60ada4db38582c30b910": {
@@ -1297,7 +1297,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797688956692,
-      "updatedAt": 1797688956692,
+      "updatedAt": 1797689019139,
       "registeredAtDhaka": "19/12/2026 20:02:36"
     }
   }
