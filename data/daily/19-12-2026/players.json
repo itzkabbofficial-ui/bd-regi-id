@@ -418,24 +418,6 @@
       "updatedAt": 1797674367117,
       "registeredAtDhaka": "19/12/2026 15:53:29"
     },
-    "ba020c4626f6d1792aade464": {
-      "id": "ba020c4626f6d1792aade464",
-      "n": "জান্নাত আক্তার হ",
-      "pn": 13581,
-      "u": "player13581",
-      "best": 5907,
-      "coins": 41,
-      "spent": 0,
-      "exp": 0,
-      "games": 0,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797674571890,
-      "updatedAt": 1797674572621,
-      "registeredAtDhaka": "19/12/2026 16:02:51"
-    },
     "6af8866f169ddb34127daeaf": {
       "id": "6af8866f169ddb34127daeaf",
       "n": "Aaaa",
@@ -919,7 +901,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797680547912,
-      "updatedAt": 1797686122651,
+      "updatedAt": 1797686093350,
       "registeredAtDhaka": "19/12/2026 17:42:27"
     },
     "4051517d7b37e0690a7f0544": {
@@ -1045,7 +1027,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797684339697,
-      "updatedAt": 1797686623481,
+      "updatedAt": 1797686089903,
       "registeredAtDhaka": "19/12/2026 18:45:39"
     },
     "0440627c76b7cad3af5ab626": {
@@ -1107,17 +1089,17 @@
       "n": "ইমাম হাসান",
       "pn": 13667,
       "u": "player13667",
-      "best": 5196,
-      "coins": 173,
-      "spent": 165,
-      "exp": 60,
-      "games": 6,
+      "best": 360,
+      "coins": 7,
+      "spent": 0,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797685792140,
-      "updatedAt": 1797686635417,
+      "updatedAt": 1797686094793,
       "registeredAtDhaka": "19/12/2026 19:09:52"
     },
     "798d5f1345218751186bdbc8": {
@@ -1138,29 +1120,11 @@
       "updatedAt": 1797685911122,
       "registeredAtDhaka": "19/12/2026 19:10:11"
     },
-    "cf021c5e36a701f4160cb092": {
-      "id": "cf021c5e36a701f4160cb092",
-      "n": "ইশাদ",
-      "pn": 13689,
-      "u": "player13689",
-      "best": 7833,
-      "coins": 87,
-      "spent": 0,
-      "exp": 90,
-      "games": 9,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797686016810,
-      "updatedAt": 1797686635419,
-      "registeredAtDhaka": "19/12/2026 19:13:36"
-    },
     "fe1dadc43f72e7307a0cd0c3": {
       "id": "fe1dadc43f72e7307a0cd0c3",
       "n": "Abir",
-      "pn": 13690,
-      "u": "player13690",
+      "pn": 13682,
+      "u": "player13682",
       "best": 1460,
       "coins": 61,
       "spent": 0,
@@ -1177,8 +1141,8 @@
     "891c9cb5ce85bed6e735295e": {
       "id": "891c9cb5ce85bed6e735295e",
       "n": "Tesla thappor dei",
-      "pn": 13691,
-      "u": "player13691",
+      "pn": 13683,
+      "u": "player13683",
       "best": 22785,
       "coins": 105,
       "spent": 0,
@@ -1195,8 +1159,8 @@
     "ae8c57e1f23826b2ea7f55da": {
       "id": "ae8c57e1f23826b2ea7f55da",
       "n": "Yafez Muhammad Daiya",
-      "pn": 13692,
-      "u": "player13692",
+      "pn": 13684,
+      "u": "player13684",
       "best": 68024,
       "coins": 216,
       "spent": 0,
@@ -1209,6 +1173,42 @@
       "createdAt": 1797672294363,
       "updatedAt": 1797684224816,
       "registeredAtDhaka": "19/12/2026 15:24:54"
+    },
+    "ba020c4626f6d1792aade464": {
+      "id": "ba020c4626f6d1792aade464",
+      "n": "জান্নাত আক্তার হ",
+      "pn": 13688,
+      "u": "player13688",
+      "best": 5907,
+      "coins": 41,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797674571890,
+      "updatedAt": 1797674572621,
+      "registeredAtDhaka": "19/12/2026 16:02:51"
+    },
+    "cf021c5e36a701f4160cb092": {
+      "id": "cf021c5e36a701f4160cb092",
+      "n": "ইশাদ",
+      "pn": 13689,
+      "u": "player13689",
+      "best": 2060,
+      "coins": 19,
+      "spent": 0,
+      "exp": 20,
+      "games": 2,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797686016810,
+      "updatedAt": 1797686630764,
+      "registeredAtDhaka": "19/12/2026 19:13:36"
     }
   }
 }
