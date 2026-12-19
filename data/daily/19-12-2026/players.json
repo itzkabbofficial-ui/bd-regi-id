@@ -603,17 +603,17 @@
       "n": "Shohag",
       "pn": 13258,
       "u": "player13258",
-      "best": 0,
-      "coins": 0,
+      "best": 660,
+      "coins": 16,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797667834186,
-      "updatedAt": 1797667834186,
+      "updatedAt": 1797667913085,
       "registeredAtDhaka": "19/12/2026 14:10:34"
     }
   }
