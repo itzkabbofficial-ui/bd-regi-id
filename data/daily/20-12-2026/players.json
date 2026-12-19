@@ -27,17 +27,17 @@
       "n": "Hedayetulla",
       "pn": 14035,
       "u": "player14035",
-      "best": 0,
-      "coins": 0,
+      "best": 380,
+      "coins": 13,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797704072390,
-      "updatedAt": 1797704072390,
+      "updatedAt": 1797704119582,
       "registeredAtDhaka": "20/12/2026 00:14:32"
     }
   }
