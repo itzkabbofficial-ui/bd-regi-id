@@ -241,8 +241,8 @@
     "4c896528c91154529af32d29": {
       "id": "4c896528c91154529af32d29",
       "n": "Naruto 465",
-      "pn": 13169,
-      "u": "player13169",
+      "pn": 13131,
+      "u": "player13131",
       "best": 635,
       "coins": 12,
       "spent": 0,
@@ -259,8 +259,8 @@
     "382c14679a323b3606e094d2": {
       "id": "382c14679a323b3606e094d2",
       "n": "Yamin",
-      "pn": 13170,
-      "u": "player13170",
+      "pn": 13132,
+      "u": "player13132",
       "best": 4410,
       "coins": 82,
       "spent": 0,
@@ -282,14 +282,14 @@
       "best": 235,
       "coins": 8,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797661155868,
-      "updatedAt": 1797661237899,
+      "updatedAt": 1797661266334,
       "registeredAtDhaka": "19/12/2026 12:19:15"
     }
   }
