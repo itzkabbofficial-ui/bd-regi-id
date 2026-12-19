@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 36,
+  "totalRegistered": 37,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -649,8 +649,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797669974725,
-      "updatedAt": 1797669974725,
+      "updatedAt": 1797669992685,
       "registeredAtDhaka": "19/12/2026 14:46:14"
+    },
+    "9e45c5da731864594d2358e5": {
+      "id": "9e45c5da731864594d2358e5",
+      "n": "Wilson",
+      "pn": 13299,
+      "u": "player13299",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797669994193,
+      "updatedAt": 1797669994193,
+      "registeredAtDhaka": "19/12/2026 14:46:34"
     }
   }
 }
