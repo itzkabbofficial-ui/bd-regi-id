@@ -1045,7 +1045,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797684339697,
-      "updatedAt": 1797686213130,
+      "updatedAt": 1797686233864,
       "registeredAtDhaka": "19/12/2026 18:45:39"
     },
     "0440627c76b7cad3af5ab626": {
@@ -1107,17 +1107,17 @@
       "n": "ইমাম হাসান",
       "pn": 13667,
       "u": "player13667",
-      "best": 1545,
-      "coins": 49,
+      "best": 5196,
+      "coins": 91,
       "spent": 0,
-      "exp": 30,
-      "games": 3,
+      "exp": 40,
+      "games": 4,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797685792140,
-      "updatedAt": 1797686215344,
+      "updatedAt": 1797686252254,
       "registeredAtDhaka": "19/12/2026 19:09:52"
     },
     "798d5f1345218751186bdbc8": {
@@ -1207,7 +1207,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797686016810,
-      "updatedAt": 1797686208579,
+      "updatedAt": 1797686251017,
       "registeredAtDhaka": "19/12/2026 19:13:36"
     }
   }
