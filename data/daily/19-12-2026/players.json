@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 49,
+  "totalRegistered": 50,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -865,7 +865,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797677125104,
-      "updatedAt": 1797677960287,
+      "updatedAt": 1797678043567,
       "registeredAtDhaka": "19/12/2026 16:45:25"
     },
     "4be8d3230ca16956edc7e530": {
@@ -885,6 +885,24 @@
       "createdAt": 1797671180053,
       "updatedAt": 1797671541606,
       "registeredAtDhaka": "19/12/2026 15:06:20"
+    },
+    "7cc44932295f5c9cfa9ebb61": {
+      "id": "7cc44932295f5c9cfa9ebb61",
+      "n": "Kaka.ke.koboe",
+      "pn": 13623,
+      "u": "player13623",
+      "best": 975,
+      "coins": 11,
+      "spent": 0,
+      "exp": 20,
+      "games": 2,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797677970928,
+      "updatedAt": 1797678060326,
+      "registeredAtDhaka": "19/12/2026 16:59:30"
     }
   }
 }
