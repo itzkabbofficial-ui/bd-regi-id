@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797689840695,
+      "updatedAt": 1797689860993,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -955,7 +955,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797681867710,
-      "updatedAt": 1797689852303,
+      "updatedAt": 1797689866013,
       "registeredAtDhaka": "19/12/2026 18:04:27"
     },
     "0c8a84f08afb7611db8e9cc6": {
@@ -1315,7 +1315,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797689559515,
-      "updatedAt": 1797689847736,
+      "updatedAt": 1797689868391,
       "registeredAtDhaka": "19/12/2026 20:12:39"
     },
     "34d3999556e7fd8e1147b69a": {
@@ -1333,7 +1333,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797689697401,
-      "updatedAt": 1797689844179,
+      "updatedAt": 1797689864967,
       "registeredAtDhaka": "19/12/2026 20:14:57"
     },
     "fa37b3f755e1b27501a086b6": {
@@ -1341,17 +1341,17 @@
       "n": "Maksuda Mitu",
       "pn": 13961,
       "u": "player13961",
-      "best": 40,
-      "coins": 7,
+      "best": 235,
+      "coins": 14,
       "spent": 0,
-      "exp": 30,
-      "games": 3,
+      "exp": 40,
+      "games": 4,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797689774716,
-      "updatedAt": 1797689855341,
+      "updatedAt": 1797689869163,
       "registeredAtDhaka": "19/12/2026 20:16:14"
     }
   }
