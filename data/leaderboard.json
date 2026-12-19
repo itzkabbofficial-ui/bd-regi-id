@@ -1433,6 +1433,15 @@
       "sp": 0
     },
     {
+      "n": "Abdullah",
+      "s": 6808,
+      "p": 47,
+      "a": "Police Plaza",
+      "id": "42e749cf4a",
+      "pn": 13804,
+      "sp": 0
+    },
+    {
       "n": "Ariyan",
       "s": 6735,
       "p": 49,
@@ -1790,15 +1799,6 @@
       "a": "Nilkhet",
       "id": "f6111fc65a",
       "pn": 1893,
-      "sp": 0
-    },
-    {
-      "n": "SALAUDDIN Sk",
-      "s": 5304,
-      "p": 32,
-      "a": "Padma Bridge",
-      "id": "f28fbb7c86",
-      "pn": 6200,
       "sp": 0
     }
   ],
