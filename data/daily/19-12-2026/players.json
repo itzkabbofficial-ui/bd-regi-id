@@ -964,16 +964,16 @@
       "pn": 13627,
       "u": "player13627",
       "best": 1025,
-      "coins": 46,
+      "coins": 39,
       "spent": 0,
-      "exp": 40,
-      "games": 4,
+      "exp": 50,
+      "games": 5,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797680547912,
-      "updatedAt": 1797680877167,
+      "updatedAt": 1797680876757,
       "registeredAtDhaka": "19/12/2026 17:42:27"
     }
   }
