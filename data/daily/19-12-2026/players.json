@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 28,
+  "totalRegistered": 27,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -441,17 +441,17 @@
       "n": "Miraz Khan",
       "pn": 13249,
       "u": "player13249",
-      "best": 6760,
-      "coins": 156,
+      "best": 4251,
+      "coins": 100,
       "spent": 0,
-      "exp": 70,
-      "games": 7,
+      "exp": 80,
+      "games": 8,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797665027288,
-      "updatedAt": 1797665835817,
+      "updatedAt": 1797665823450,
       "registeredAtDhaka": "19/12/2026 13:23:47"
     },
     "3a9d5f8ea39f0cb10837c0ae": {
@@ -487,26 +487,8 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797665721810,
-      "updatedAt": 1797665829211,
+      "updatedAt": 1797665818780,
       "registeredAtDhaka": "19/12/2026 13:35:21"
-    },
-    "07e47d161f5fce5b0ec05b82": {
-      "id": "07e47d161f5fce5b0ec05b82",
-      "n": "Playerbelal",
-      "pn": 13252,
-      "u": "player13252",
-      "best": 15852,
-      "coins": 33,
-      "spent": 0,
-      "exp": 0,
-      "games": 0,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797665836644,
-      "updatedAt": 1797665836643,
-      "registeredAtDhaka": "19/12/2026 13:37:16"
     }
   }
 }
