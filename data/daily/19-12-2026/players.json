@@ -649,7 +649,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797687435263,
+      "updatedAt": 1797687476108,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1063,7 +1063,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797685174377,
-      "updatedAt": 1797687442294,
+      "updatedAt": 1797687484853,
       "registeredAtDhaka": "19/12/2026 18:59:34"
     },
     "b8c717d8bf5de790b7862af2": {
@@ -1197,17 +1197,17 @@
       "n": "Adnan",
       "pn": 13693,
       "u": "player13693",
-      "best": 0,
-      "coins": 0,
+      "best": 7788,
+      "coins": 58,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797687331863,
-      "updatedAt": 1797687433410,
+      "updatedAt": 1797687494450,
       "registeredAtDhaka": "19/12/2026 19:35:31"
     },
     "ba020c4626f6d1792aade464": {
