@@ -861,11 +861,11 @@
       "exp": 30,
       "games": 3,
       "char": "rider",
-      "av": "",
+      "av": "https://i.ibb.co/PzmKHyQr/image.jpg",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797677125104,
-      "updatedAt": 1797678043567,
+      "updatedAt": 1797678079923,
       "registeredAtDhaka": "19/12/2026 16:45:25"
     },
     "4be8d3230ca16956edc7e530": {
@@ -901,7 +901,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797677970928,
-      "updatedAt": 1797678060326,
+      "updatedAt": 1797678071857,
       "registeredAtDhaka": "19/12/2026 16:59:30"
     }
   }
