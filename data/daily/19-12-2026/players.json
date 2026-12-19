@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 7,
+  "totalRegistered": 8,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -129,6 +129,24 @@
       "createdAt": 1797649587483,
       "updatedAt": 1797649749293,
       "registeredAtDhaka": "19/12/2026 09:06:27"
+    },
+    "33600e8e8a0aef4e93e70d02": {
+      "id": "33600e8e8a0aef4e93e70d02",
+      "n": "md shihab udin",
+      "pn": 12866,
+      "u": "player12866",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797652376965,
+      "updatedAt": 1797652376965,
+      "registeredAtDhaka": "19/12/2026 09:52:56"
     }
   }
 }
