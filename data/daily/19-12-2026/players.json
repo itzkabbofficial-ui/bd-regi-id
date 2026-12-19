@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797699130917,
+      "updatedAt": 1797699233294,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1621,7 +1621,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797698346503,
-      "updatedAt": 1797699124654,
+      "updatedAt": 1797699219846,
       "registeredAtDhaka": "19/12/2026 22:39:06"
     },
     "ca502496df404ba861bcd2e2": {
@@ -1629,17 +1629,17 @@
       "n": "Barsha haldar",
       "pn": 14028,
       "u": "player14028",
-      "best": 0,
-      "coins": 0,
+      "best": 2480,
+      "coins": 16,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797699140594,
-      "updatedAt": 1797699140594,
+      "updatedAt": 1797699243308,
       "registeredAtDhaka": "19/12/2026 22:52:20"
     }
   }
