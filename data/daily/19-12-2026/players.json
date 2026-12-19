@@ -451,7 +451,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797665027288,
-      "updatedAt": 1797665714732,
+      "updatedAt": 1797665766838,
       "registeredAtDhaka": "19/12/2026 13:23:47"
     },
     "3a9d5f8ea39f0cb10837c0ae": {
@@ -477,17 +477,17 @@
       "n": "BonMoinul",
       "pn": 13251,
       "u": "player13251",
-      "best": 0,
-      "coins": 0,
+      "best": 685,
+      "coins": 18,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797665721810,
-      "updatedAt": 1797665721810,
+      "updatedAt": 1797665774038,
       "registeredAtDhaka": "19/12/2026 13:35:21"
     }
   }
