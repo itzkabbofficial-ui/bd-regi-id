@@ -369,17 +369,17 @@
       "n": "abbakida",
       "pn": 13214,
       "u": "player13214",
-      "best": 0,
-      "coins": 0,
+      "best": 595,
+      "coins": 14,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797663352756,
-      "updatedAt": 1797663352756,
+      "updatedAt": 1797663409473,
       "registeredAtDhaka": "19/12/2026 12:55:52"
     }
   }
