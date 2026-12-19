@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 32,
+  "totalRegistered": 33,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -577,8 +577,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797667416455,
-      "updatedAt": 1797667485184,
+      "updatedAt": 1797667510606,
       "registeredAtDhaka": "19/12/2026 14:03:36"
+    },
+    "2adf9619d4a85e9f550a202f": {
+      "id": "2adf9619d4a85e9f550a202f",
+      "n": "Noyon",
+      "pn": 13257,
+      "u": "player13257",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797667623013,
+      "updatedAt": 1797667623013,
+      "registeredAtDhaka": "19/12/2026 14:07:03"
     }
   }
 }
