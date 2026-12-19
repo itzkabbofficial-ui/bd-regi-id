@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 70,
+  "totalRegistered": 71,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797688219971,
+      "updatedAt": 1797688260703,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1081,7 +1081,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797685174377,
-      "updatedAt": 1797688237658,
+      "updatedAt": 1797688271329,
       "registeredAtDhaka": "19/12/2026 18:59:34"
     },
     "b8c717d8bf5de790b7862af2": {
@@ -1261,8 +1261,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797687943843,
-      "updatedAt": 1797688237659,
+      "updatedAt": 1797688280422,
       "registeredAtDhaka": "19/12/2026 19:45:43"
+    },
+    "28dc60ada4db38582c30b910": {
+      "id": "28dc60ada4db38582c30b910",
+      "n": "Koron",
+      "pn": 13723,
+      "u": "player13723",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797688294762,
+      "updatedAt": 1797688294762,
+      "registeredAtDhaka": "19/12/2026 19:51:34"
     }
   }
 }
