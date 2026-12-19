@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 42,
+  "totalRegistered": 43,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -127,7 +127,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797654177922,
-      "updatedAt": 1797672201006,
+      "updatedAt": 1797672303533,
       "registeredAtDhaka": "19/12/2026 10:22:57"
     },
     "e0c3ee8c3d910ed0c23c1c29": {
@@ -423,8 +423,8 @@
       "n": "Abir",
       "pn": 13476,
       "u": "player13476",
-      "best": 0,
-      "coins": 0,
+      "best": 1460,
+      "coins": 34,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -433,25 +433,25 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797672089265,
-      "updatedAt": 1797672205212,
+      "updatedAt": 1797672305529,
       "registeredAtDhaka": "19/12/2026 15:21:29"
     },
     "891c9cb5ce85bed6e735295e": {
       "id": "891c9cb5ce85bed6e735295e",
-      "n": "Thaprai tesla",
+      "n": "Tesla thappor dei",
       "pn": 13477,
       "u": "player13477",
       "best": 0,
-      "coins": 30,
+      "coins": 50,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797672105743,
-      "updatedAt": 1797672200347,
+      "updatedAt": 1797672311128,
       "registeredAtDhaka": "19/12/2026 15:21:45"
     },
     "7ffc3862078626031ba7d239": {
@@ -759,6 +759,24 @@
       "createdAt": 1797669994193,
       "updatedAt": 1797671333275,
       "registeredAtDhaka": "19/12/2026 14:46:34"
+    },
+    "ae8c57e1f23826b2ea7f55da": {
+      "id": "ae8c57e1f23826b2ea7f55da",
+      "n": "Yafez Muhammad Daiya",
+      "pn": 13495,
+      "u": "player13495",
+      "best": 57194,
+      "coins": 71,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797672294363,
+      "updatedAt": 1797672306051,
+      "registeredAtDhaka": "19/12/2026 15:24:54"
     }
   }
 }
