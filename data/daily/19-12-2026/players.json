@@ -963,8 +963,8 @@
       "n": "zahid",
       "pn": 13627,
       "u": "player13627",
-      "best": 1260,
-      "coins": 112,
+      "best": 1980,
+      "coins": 132,
       "spent": 0,
       "exp": 110,
       "games": 11,
@@ -973,7 +973,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797680547912,
-      "updatedAt": 1797681580571,
+      "updatedAt": 1797681644630,
       "registeredAtDhaka": "19/12/2026 17:42:27"
     },
     "4051517d7b37e0690a7f0544": {
@@ -984,14 +984,14 @@
       "best": 0,
       "coins": 0,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797681583794,
-      "updatedAt": 1797681583794,
+      "updatedAt": 1797681647437,
       "registeredAtDhaka": "19/12/2026 17:59:43"
     }
   }
