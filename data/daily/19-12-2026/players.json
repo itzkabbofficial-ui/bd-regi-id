@@ -549,17 +549,17 @@
       "n": "Fahim",
       "pn": 13255,
       "u": "player13255",
-      "best": 0,
-      "coins": 0,
+      "best": 680,
+      "coins": 11,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797667344424,
-      "updatedAt": 1797667344424,
+      "updatedAt": 1797667406688,
       "registeredAtDhaka": "19/12/2026 14:02:24"
     }
   }
