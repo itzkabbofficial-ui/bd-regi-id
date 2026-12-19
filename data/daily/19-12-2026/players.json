@@ -857,7 +857,7 @@
       "u": "player13621",
       "best": 2916,
       "coins": 68,
-      "spent": 0,
+      "spent": 45,
       "exp": 50,
       "games": 5,
       "char": "rider",
@@ -865,7 +865,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797677125104,
-      "updatedAt": 1797678340668,
+      "updatedAt": 1797678360501,
       "registeredAtDhaka": "19/12/2026 16:45:25"
     },
     "4be8d3230ca16956edc7e530": {
@@ -919,7 +919,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797678241437,
-      "updatedAt": 1797678341156,
+      "updatedAt": 1797678345630,
       "registeredAtDhaka": "19/12/2026 17:04:01"
     }
   }
