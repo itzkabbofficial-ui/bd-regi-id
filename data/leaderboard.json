@@ -1469,6 +1469,15 @@
       "sp": 0
     },
     {
+      "n": "SADIN_",
+      "s": 6473,
+      "p": 49,
+      "a": "Mirpur 11",
+      "id": "400cda3b96",
+      "pn": 13960,
+      "sp": 0
+    },
+    {
       "n": "Abubokkar bapery",
       "s": 6460,
       "p": 36,
@@ -1790,15 +1799,6 @@
       "a": "New Market",
       "id": "5dae07ce70",
       "pn": 3651,
-      "sp": 0
-    },
-    {
-      "n": "Rezaul Karim",
-      "s": 5013,
-      "p": 39,
-      "a": "300 Feet Express",
-      "id": "df23a3017f",
-      "pn": 1056,
       "sp": 0
     }
   ],
