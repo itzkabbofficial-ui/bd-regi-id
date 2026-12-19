@@ -1118,6 +1118,15 @@
       "sp": 0
     },
     {
+      "n": "Sayan",
+      "s": 8102,
+      "p": 28,
+      "a": "Kuril Flyover",
+      "id": "5bf751ea2d",
+      "pn": 13633,
+      "sp": 0
+    },
+    {
       "n": "INJOTA",
       "s": 8080,
       "p": 31,
@@ -1790,15 +1799,6 @@
       "a": "Bangladesh Secretariat",
       "id": "0d29497a89",
       "pn": 11236,
-      "sp": 0
-    },
-    {
-      "n": "@dream_gamer-bd",
-      "s": 4828,
-      "p": 27,
-      "a": "Hatirjheel",
-      "id": "1aaed509c7",
-      "pn": 11435,
       "sp": 0
     }
   ],
