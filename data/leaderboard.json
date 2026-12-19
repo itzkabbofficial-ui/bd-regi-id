@@ -29,6 +29,15 @@
       "sp": 0
     },
     {
+      "n": "Yafez Muhammad Daiya",
+      "s": 57194,
+      "p": 71,
+      "a": "Jajira End",
+      "id": "59caa7a7ff",
+      "pn": 13495,
+      "sp": 0
+    },
+    {
       "n": "Tahtihal anhar t",
       "s": 51901,
       "p": 65,
@@ -1791,15 +1800,6 @@
       "id": "902f92e8c2",
       "pn": 4407,
       "sp": 0
-    },
-    {
-      "n": "Djjdhdjdghdgdjyr",
-      "s": 4445,
-      "p": 33,
-      "a": "Katabon",
-      "id": "99e1f6c218",
-      "pn": 11082,
-      "sp": 0
     }
   ],
   "all": [
@@ -1828,6 +1828,15 @@
       "a": "Jajira End",
       "id": "c68d9d3307",
       "pn": 9166,
+      "sp": 0
+    },
+    {
+      "n": "Yafez Muhammad Daiya",
+      "s": 57194,
+      "p": 71,
+      "a": "Jajira End",
+      "id": "59caa7a7ff",
+      "pn": 13495,
       "sp": 0
     },
     {
@@ -1882,15 +1891,6 @@
       "a": "Farmgate",
       "id": "4d77f44a3f",
       "pn": 11095,
-      "sp": 0
-    },
-    {
-      "n": "RAJ",
-      "s": 37881,
-      "p": 69,
-      "a": "Jajira End",
-      "id": "2026e55e4e",
-      "pn": 10972,
       "sp": 0
     }
   ]
