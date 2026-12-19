@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797692888890,
+      "updatedAt": 1797692950477,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1477,7 +1477,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797692634660,
-      "updatedAt": 1797692967487,
+      "updatedAt": 1797692956040,
       "registeredAtDhaka": "19/12/2026 21:03:54"
     },
     "43fef6bf8d05f2b04885a90c": {
@@ -1495,7 +1495,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797692777182,
-      "updatedAt": 1797692915964,
+      "updatedAt": 1797692957803,
       "registeredAtDhaka": "19/12/2026 21:06:17"
     },
     "41c443248a7a6116a860c275": {
@@ -1503,17 +1503,17 @@
       "n": "Swapnil",
       "pn": 14021,
       "u": "player14021",
-      "best": 1640,
-      "coins": 22,
+      "best": 0,
+      "coins": 0,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 40,
+      "games": 4,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797692787776,
-      "updatedAt": 1797692967211,
+      "updatedAt": 1797692962422,
       "registeredAtDhaka": "19/12/2026 21:06:27"
     }
   }
