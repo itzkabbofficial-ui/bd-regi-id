@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 34,
+  "totalRegistered": 35,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -613,8 +613,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797667834186,
-      "updatedAt": 1797668170769,
+      "updatedAt": 1797668177022,
       "registeredAtDhaka": "19/12/2026 14:10:34"
+    },
+    "e65dec86c505e924e6449e24": {
+      "id": "e65dec86c505e924e6449e24",
+      "n": "Porosh",
+      "pn": 13259,
+      "u": "player13259",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797668442984,
+      "updatedAt": 1797668442984,
+      "registeredAtDhaka": "19/12/2026 14:20:42"
     }
   }
 }
