@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797701081917,
+      "updatedAt": 1797701184557,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1675,7 +1675,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797700238400,
-      "updatedAt": 1797700389438,
+      "updatedAt": 1797700393765,
       "registeredAtDhaka": "19/12/2026 23:10:38"
     },
     "aec239886c84a662baf27bd2": {
@@ -1689,11 +1689,11 @@
       "exp": 20,
       "games": 2,
       "char": "rider",
-      "av": "",
+      "av": "https://i.ibb.co.com/s9h4wHsR/game-over-glitch-logo-png-seeklogo-544497.png",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797701639403,
-      "updatedAt": 1797701639403,
+      "updatedAt": 1797701785410,
       "registeredAtDhaka": "19/12/2026 23:33:59"
     }
   }
