@@ -423,8 +423,8 @@
       "n": "Jeshan",
       "pn": 13248,
       "u": "player13248",
-      "best": 2655,
-      "coins": 46,
+      "best": 3285,
+      "coins": 81,
       "spent": 0,
       "exp": 20,
       "games": 2,
@@ -433,7 +433,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797664860590,
-      "updatedAt": 1797665017556,
+      "updatedAt": 1797665080424,
       "registeredAtDhaka": "19/12/2026 13:21:00"
     },
     "7525bbc232103400bc0d102a": {
@@ -451,7 +451,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797665027288,
-      "updatedAt": 1797665027288,
+      "updatedAt": 1797665035654,
       "registeredAtDhaka": "19/12/2026 13:23:47"
     }
   }
