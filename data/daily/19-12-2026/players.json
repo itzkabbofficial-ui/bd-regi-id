@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 95,
+  "totalRegistered": 96,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -1711,8 +1711,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797702617435,
-      "updatedAt": 1797702740196,
+      "updatedAt": 1797702744650,
       "registeredAtDhaka": "19/12/2026 23:50:17"
+    },
+    "a113e6bbfc3c9580c1e393d1": {
+      "id": "a113e6bbfc3c9580c1e393d1",
+      "n": "Abrar Evan",
+      "pn": 14033,
+      "u": "player14033",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797702941544,
+      "updatedAt": 1797702941544,
+      "registeredAtDhaka": "19/12/2026 23:55:41"
     }
   }
 }
