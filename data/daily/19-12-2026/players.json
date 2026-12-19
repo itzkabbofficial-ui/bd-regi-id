@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 83,
+  "totalRegistered": 84,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797692766566,
+      "updatedAt": 1797692787577,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1477,7 +1477,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797692634660,
-      "updatedAt": 1797692774812,
+      "updatedAt": 1797692783912,
       "registeredAtDhaka": "19/12/2026 21:03:54"
     },
     "43fef6bf8d05f2b04885a90c": {
@@ -1495,8 +1495,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797692777182,
-      "updatedAt": 1797692777182,
+      "updatedAt": 1797692779341,
       "registeredAtDhaka": "19/12/2026 21:06:17"
+    },
+    "41c443248a7a6116a860c275": {
+      "id": "41c443248a7a6116a860c275",
+      "n": "Swapnil",
+      "pn": 14021,
+      "u": "player14021",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797692787776,
+      "updatedAt": 1797692787776,
+      "registeredAtDhaka": "19/12/2026 21:06:27"
     }
   }
 }
