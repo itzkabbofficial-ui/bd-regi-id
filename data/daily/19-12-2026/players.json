@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 17,
+  "totalRegistered": 18,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -307,8 +307,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797661333215,
-      "updatedAt": 1797661383691,
+      "updatedAt": 1797661388245,
       "registeredAtDhaka": "19/12/2026 12:22:13"
+    },
+    "2380e3de8a7566489e009cbe": {
+      "id": "2380e3de8a7566489e009cbe",
+      "n": "tesla babyyyy",
+      "pn": 13175,
+      "u": "player13175",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797661529287,
+      "updatedAt": 1797661529287,
+      "registeredAtDhaka": "19/12/2026 12:25:29"
     }
   }
 }
