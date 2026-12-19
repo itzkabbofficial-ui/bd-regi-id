@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 31,
+  "totalRegistered": 32,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -523,7 +523,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666703273,
-      "updatedAt": 1797666783720,
+      "updatedAt": 1797666803908,
       "registeredAtDhaka": "19/12/2026 13:51:43"
     },
     "00cc3e078a1713b86372407d": {
@@ -541,7 +541,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797666967179,
+      "updatedAt": 1797666994446,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -561,6 +561,24 @@
       "createdAt": 1797667344424,
       "updatedAt": 1797667406688,
       "registeredAtDhaka": "19/12/2026 14:02:24"
+    },
+    "04622c8dd872ff8dfeb359f9": {
+      "id": "04622c8dd872ff8dfeb359f9",
+      "n": "Saj Ahmed",
+      "pn": 13256,
+      "u": "player13256",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 10,
+      "games": 1,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797667416455,
+      "updatedAt": 1797667416455,
+      "registeredAtDhaka": "19/12/2026 14:03:36"
     }
   }
 }
