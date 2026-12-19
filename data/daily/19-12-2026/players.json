@@ -99,17 +99,17 @@
       "n": "Tasinm",
       "pn": 12791,
       "u": "player12791",
-      "best": 0,
-      "coins": 0,
+      "best": 1375,
+      "coins": 17,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797647955861,
-      "updatedAt": 1797647955861,
+      "updatedAt": 1797648053350,
       "registeredAtDhaka": "19/12/2026 08:39:15"
     }
   }
