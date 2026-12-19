@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 74,
+  "totalRegistered": 75,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797689677365,
+      "updatedAt": 1797689759057,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1315,7 +1315,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797689559515,
-      "updatedAt": 1797689688937,
+      "updatedAt": 1797689771393,
       "registeredAtDhaka": "19/12/2026 20:12:39"
     },
     "34d3999556e7fd8e1147b69a": {
@@ -1333,8 +1333,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797689697401,
-      "updatedAt": 1797689697401,
+      "updatedAt": 1797689773361,
       "registeredAtDhaka": "19/12/2026 20:14:57"
+    },
+    "fa37b3f755e1b27501a086b6": {
+      "id": "fa37b3f755e1b27501a086b6",
+      "n": "Maksuda Mitu",
+      "pn": 13961,
+      "u": "player13961",
+      "best": 40,
+      "coins": 7,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797689774716,
+      "updatedAt": 1797689774715,
+      "registeredAtDhaka": "19/12/2026 20:16:14"
     }
   }
 }
