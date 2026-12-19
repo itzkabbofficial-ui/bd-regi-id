@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797698370286,
+      "updatedAt": 1797698411276,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1612,7 +1612,7 @@
       "pn": 14027,
       "u": "player14027",
       "best": 5405,
-      "coins": 23,
+      "coins": 40,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -1621,7 +1621,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797698346503,
-      "updatedAt": 1797698381221,
+      "updatedAt": 1797698417271,
       "registeredAtDhaka": "19/12/2026 22:39:06"
     }
   }
