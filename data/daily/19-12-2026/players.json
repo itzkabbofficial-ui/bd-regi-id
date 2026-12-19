@@ -865,7 +865,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797677125104,
-      "updatedAt": 1797678289281,
+      "updatedAt": 1797678340668,
       "registeredAtDhaka": "19/12/2026 16:45:25"
     },
     "4be8d3230ca16956edc7e530": {
@@ -909,17 +909,17 @@
       "n": "মদনমোহন",
       "pn": 13624,
       "u": "player13624",
-      "best": 0,
-      "coins": 0,
+      "best": 650,
+      "coins": 15,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797678241437,
-      "updatedAt": 1797678287342,
+      "updatedAt": 1797678341156,
       "registeredAtDhaka": "19/12/2026 17:04:01"
     }
   }
