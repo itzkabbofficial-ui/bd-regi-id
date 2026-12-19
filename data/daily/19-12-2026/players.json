@@ -297,17 +297,17 @@
       "n": "ABDULLAH",
       "pn": 13174,
       "u": "player13174",
-      "best": 0,
-      "coins": 0,
+      "best": 290,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797661333215,
-      "updatedAt": 1797661333876,
+      "updatedAt": 1797661383691,
       "registeredAtDhaka": "19/12/2026 12:22:13"
     }
   }
