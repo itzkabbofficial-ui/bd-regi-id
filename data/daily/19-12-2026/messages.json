@@ -1,0 +1,28 @@
+{
+  "date": "19/12/2026",
+  "dateKey": "19-12-2026",
+  "timezone": "Asia/Dhaka (UTC+6)",
+  "totalMessages": 1,
+  "messages": [
+    {
+      "id": 65,
+      "uid": "9e45c5da731864594d2358e5",
+      "pn": 13299,
+      "u": "player13299",
+      "n": "Wilson",
+      "av": "",
+      "t": "Assalamualaikum",
+      "ts": 1797669999,
+      "sentAtDhaka": "19/12/2026 14:46:39",
+      "sp": 0,
+      "replyTo": null,
+      "mentionUids": [],
+      "mentionNames": [],
+      "rx": {},
+      "ed": 0,
+      "editedAt": 0,
+      "deleted": 0,
+      "ver": 1797669999898
+    }
+  ]
+}
