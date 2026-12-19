@@ -640,7 +640,7 @@
       "pn": 13611,
       "u": "player13611",
       "best": 0,
-      "coins": 0,
+      "coins": 20,
       "spent": 0,
       "exp": 20,
       "games": 2,
@@ -649,7 +649,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797686849346,
+      "updatedAt": 1797686919175,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1174,6 +1174,24 @@
       "updatedAt": 1797684224816,
       "registeredAtDhaka": "19/12/2026 15:24:54"
     },
+    "ba020c4626f6d1792aade464": {
+      "id": "ba020c4626f6d1792aade464",
+      "n": "জান্নাত আক্তার হ",
+      "pn": 13688,
+      "u": "player13688",
+      "best": 5907,
+      "coins": 41,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797674571890,
+      "updatedAt": 1797674572621,
+      "registeredAtDhaka": "19/12/2026 16:02:51"
+    },
     "cf021c5e36a701f4160cb092": {
       "id": "cf021c5e36a701f4160cb092",
       "n": "ইশাদ",
@@ -1191,24 +1209,6 @@
       "createdAt": 1797686016810,
       "updatedAt": 1797686635419,
       "registeredAtDhaka": "19/12/2026 19:13:36"
-    },
-    "ba020c4626f6d1792aade464": {
-      "id": "ba020c4626f6d1792aade464",
-      "n": "জান্নাত আক্তার হ",
-      "pn": 13693,
-      "u": "player13693",
-      "best": 5907,
-      "coins": 41,
-      "spent": 0,
-      "exp": 0,
-      "games": 0,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797674571890,
-      "updatedAt": 1797674572621,
-      "registeredAtDhaka": "19/12/2026 16:02:51"
     }
   }
 }
