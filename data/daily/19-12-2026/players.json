@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 24,
+  "totalRegistered": 25,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -433,8 +433,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797664860590,
-      "updatedAt": 1797665004620,
+      "updatedAt": 1797665017556,
       "registeredAtDhaka": "19/12/2026 13:21:00"
+    },
+    "7525bbc232103400bc0d102a": {
+      "id": "7525bbc232103400bc0d102a",
+      "n": "Miraz Khan",
+      "pn": 13249,
+      "u": "player13249",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797665027288,
+      "updatedAt": 1797665027288,
+      "registeredAtDhaka": "19/12/2026 13:23:47"
     }
   }
 }
