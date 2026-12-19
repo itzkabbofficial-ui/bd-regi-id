@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 86,
+  "totalRegistered": 87,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797696765203,
+      "updatedAt": 1797697051944,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1551,6 +1551,24 @@
       "createdAt": 1797694886484,
       "updatedAt": 1797695221683,
       "registeredAtDhaka": "19/12/2026 21:41:26"
+    },
+    "c6c79c35c9b2f9cb3f6b838c": {
+      "id": "c6c79c35c9b2f9cb3f6b838c",
+      "n": "Khadija Akter",
+      "pn": 14024,
+      "u": "player14024",
+      "best": 7445,
+      "coins": 20,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797697067922,
+      "updatedAt": 1797697067921,
+      "registeredAtDhaka": "19/12/2026 22:17:47"
     }
   }
 }
