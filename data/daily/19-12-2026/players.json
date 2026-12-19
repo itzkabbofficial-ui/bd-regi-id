@@ -441,17 +441,17 @@
       "n": "Miraz Khan",
       "pn": 13249,
       "u": "player13249",
-      "best": 1010,
-      "coins": 49,
+      "best": 4251,
+      "coins": 100,
       "spent": 0,
-      "exp": 60,
-      "games": 6,
+      "exp": 70,
+      "games": 7,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797665027288,
-      "updatedAt": 1797665578569,
+      "updatedAt": 1797665682195,
       "registeredAtDhaka": "19/12/2026 13:23:47"
     },
     "3a9d5f8ea39f0cb10837c0ae": {
@@ -469,7 +469,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797665422559,
-      "updatedAt": 1797665544018,
+      "updatedAt": 1797665549110,
       "registeredAtDhaka": "19/12/2026 13:30:22"
     }
   }
