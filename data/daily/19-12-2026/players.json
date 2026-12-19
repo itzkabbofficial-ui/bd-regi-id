@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 5,
+  "totalRegistered": 6,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -61,8 +61,8 @@
     "88b345b64b8cf4386413ec80": {
       "id": "88b345b64b8cf4386413ec80",
       "n": "Faiaz Mahabub",
-      "pn": 12789,
-      "u": "player12789",
+      "pn": 12751,
+      "u": "player12751",
       "best": 5008,
       "coins": 53,
       "spent": 0,
@@ -79,8 +79,8 @@
     "be05c2f53b5c37a432fbb4f9": {
       "id": "be05c2f53b5c37a432fbb4f9",
       "n": "mariyanhoque027@",
-      "pn": 12790,
-      "u": "player12790",
+      "pn": 12752,
+      "u": "player12752",
       "best": 770,
       "coins": 17,
       "spent": 0,
@@ -93,6 +93,24 @@
       "createdAt": 1797635321547,
       "updatedAt": 1797635321546,
       "registeredAtDhaka": "19/12/2026 05:08:41"
+    },
+    "fc778d76c1e1ab4c684d6e97": {
+      "id": "fc778d76c1e1ab4c684d6e97",
+      "n": "Tasinm",
+      "pn": 12791,
+      "u": "player12791",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797647955861,
+      "updatedAt": 1797647955861,
+      "registeredAtDhaka": "19/12/2026 08:39:15"
     }
   }
 }
