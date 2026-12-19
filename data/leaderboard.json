@@ -1442,6 +1442,15 @@
       "sp": 0
     },
     {
+      "n": "SHRESTHO",
+      "s": 6615,
+      "p": 39,
+      "a": "Nawabpur",
+      "id": "581abcfaeb",
+      "pn": 13721,
+      "sp": 0
+    },
+    {
       "n": "ahnaf",
       "s": 6578,
       "p": 35,
@@ -1790,15 +1799,6 @@
       "a": "300 Feet Express",
       "id": "df23a3017f",
       "pn": 1056,
-      "sp": 0
-    },
-    {
-      "n": "Faiaz Mahabub",
-      "s": 5008,
-      "p": 33,
-      "a": "Shewrapara",
-      "id": "5e036840d1",
-      "pn": 12371,
       "sp": 0
     }
   ],
