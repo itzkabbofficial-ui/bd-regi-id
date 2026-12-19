@@ -1045,7 +1045,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797683211028,
-      "updatedAt": 1797683486556,
+      "updatedAt": 1797683548284,
       "registeredAtDhaka": "19/12/2026 18:26:51"
     },
     "290d2f6b84a25111b11397ce": {
@@ -1053,17 +1053,17 @@
       "n": "Rishu",
       "pn": 13632,
       "u": "player13632",
-      "best": 0,
-      "coins": 25,
+      "best": 2235,
+      "coins": 55,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797683456770,
-      "updatedAt": 1797683487583,
+      "updatedAt": 1797683550983,
       "registeredAtDhaka": "19/12/2026 18:30:56"
     }
   }
