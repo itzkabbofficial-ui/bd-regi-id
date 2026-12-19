@@ -261,8 +261,8 @@
       "n": "Yamin",
       "pn": 13122,
       "u": "player13122",
-      "best": 140,
-      "coins": 7,
+      "best": 3350,
+      "coins": 46,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -271,7 +271,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797659704457,
-      "updatedAt": 1797659745123,
+      "updatedAt": 1797659836906,
       "registeredAtDhaka": "19/12/2026 11:55:04"
     }
   }
