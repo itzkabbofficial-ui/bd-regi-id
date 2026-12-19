@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 54,
+  "totalRegistered": 55,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -973,8 +973,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797680547912,
-      "updatedAt": 1797681567301,
+      "updatedAt": 1797681580571,
       "registeredAtDhaka": "19/12/2026 17:42:27"
+    },
+    "4051517d7b37e0690a7f0544": {
+      "id": "4051517d7b37e0690a7f0544",
+      "n": "Coolboy_ 2007",
+      "pn": 13628,
+      "u": "player13628",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797681583794,
+      "updatedAt": 1797681583794,
+      "registeredAtDhaka": "19/12/2026 17:59:43"
     }
   }
 }
