@@ -454,24 +454,6 @@
       "updatedAt": 1797684224816,
       "registeredAtDhaka": "19/12/2026 15:24:54"
     },
-    "66213eab1232c079e0790b6f": {
-      "id": "66213eab1232c079e0790b6f",
-      "n": "Salam",
-      "pn": 13547,
-      "u": "player13547",
-      "best": 9635,
-      "coins": 94,
-      "spent": 0,
-      "exp": 20,
-      "games": 2,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797674009178,
-      "updatedAt": 1797674367117,
-      "registeredAtDhaka": "19/12/2026 15:53:29"
-    },
     "ba020c4626f6d1792aade464": {
       "id": "ba020c4626f6d1792aade464",
       "n": "জান্নাত আক্তার হ",
@@ -559,7 +541,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797663352756,
-      "updatedAt": 1797685017487,
+      "updatedAt": 1797685057909,
       "registeredAtDhaka": "19/12/2026 12:55:52"
     },
     "6a8f0e5170794f9377769ec2": {
@@ -966,14 +948,14 @@
       "best": 3840,
       "coins": 269,
       "spent": 0,
-      "exp": 270,
-      "games": 27,
+      "exp": 280,
+      "games": 28,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797680547912,
-      "updatedAt": 1797685018384,
+      "updatedAt": 1797685066529,
       "registeredAtDhaka": "19/12/2026 17:42:27"
     },
     "4051517d7b37e0690a7f0544": {
@@ -1099,8 +1081,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797684339697,
-      "updatedAt": 1797685017219,
+      "updatedAt": 1797685057999,
       "registeredAtDhaka": "19/12/2026 18:45:39"
+    },
+    "66213eab1232c079e0790b6f": {
+      "id": "66213eab1232c079e0790b6f",
+      "n": "Salam",
+      "pn": 13646,
+      "u": "player13646",
+      "best": 9635,
+      "coins": 94,
+      "spent": 0,
+      "exp": 20,
+      "games": 2,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797674009178,
+      "updatedAt": 1797674367117,
+      "registeredAtDhaka": "19/12/2026 15:53:29"
     }
   }
 }
