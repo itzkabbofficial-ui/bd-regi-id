@@ -1513,7 +1513,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797607097945,
-      "updatedAt": 1797667270651,
+      "updatedAt": 1797667324054,
       "registeredAtDhaka": "18/12/2026 21:18:17"
     },
     "fd047217ad14aa8c92d09cea": {
@@ -1809,17 +1809,17 @@
       "n": "H M SALMAN",
       "pn": 11888,
       "u": "player11888",
-      "best": 310,
-      "coins": 7,
+      "best": 1200,
+      "coins": 20,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797611092382,
-      "updatedAt": 1797667279934,
+      "updatedAt": 1797667331975,
       "registeredAtDhaka": "18/12/2026 22:24:52"
     },
     "d8dd13feaeb4c374a1b18163": {
