@@ -115,19 +115,19 @@
     "8f3d31449813945e745dec0f": {
       "id": "8f3d31449813945e745dec0f",
       "n": "রাব্বি",
-      "pn": 14350,
-      "u": "player14350",
+      "pn": 14389,
+      "u": "player14389",
       "best": 2810,
-      "coins": 39,
+      "coins": 53,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797724124486,
-      "updatedAt": 1797724255997,
+      "updatedAt": 1797724355688,
       "registeredAtDhaka": "20/12/2026 05:48:44"
     }
   }
