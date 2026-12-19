@@ -856,16 +856,16 @@
       "pn": 13621,
       "u": "player13621",
       "best": 2916,
-      "coins": 56,
+      "coins": 68,
       "spent": 0,
-      "exp": 40,
-      "games": 4,
+      "exp": 50,
+      "games": 5,
       "char": "rider",
       "av": "https://i.ibb.co.com/s9h4wHsR/game-over-glitch-logo-png-seeklogo-544497.png",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797677125104,
-      "updatedAt": 1797678240406,
+      "updatedAt": 1797678289281,
       "registeredAtDhaka": "19/12/2026 16:45:25"
     },
     "4be8d3230ca16956edc7e530": {
@@ -919,7 +919,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797678241437,
-      "updatedAt": 1797678246283,
+      "updatedAt": 1797678287342,
       "registeredAtDhaka": "19/12/2026 17:04:01"
     }
   }
