@@ -2,7 +2,7 @@
   "date": "19/12/2026",
   "dateKey": "19-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 42,
+  "totalRegistered": 43,
   "players": {
     "2714992b46d7ff3fe9b0181b": {
       "id": "2714992b46d7ff3fe9b0181b",
@@ -127,7 +127,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797654177922,
-      "updatedAt": 1797672262240,
+      "updatedAt": 1797672282727,
       "registeredAtDhaka": "19/12/2026 10:22:57"
     },
     "e0c3ee8c3d910ed0c23c1c29": {
@@ -739,7 +739,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797672089265,
-      "updatedAt": 1797672279124,
+      "updatedAt": 1797672284895,
       "registeredAtDhaka": "19/12/2026 15:21:29"
     },
     "891c9cb5ce85bed6e735295e": {
@@ -757,8 +757,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797672105743,
-      "updatedAt": 1797672277227,
+      "updatedAt": 1797672287871,
       "registeredAtDhaka": "19/12/2026 15:21:45"
+    },
+    "ae8c57e1f23826b2ea7f55da": {
+      "id": "ae8c57e1f23826b2ea7f55da",
+      "n": "Yafez Muhammad Daiya",
+      "pn": 13495,
+      "u": "player13495",
+      "best": 57194,
+      "coins": 71,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797672294363,
+      "updatedAt": 1797672294361,
+      "registeredAtDhaka": "19/12/2026 15:24:54"
     }
   }
 }
