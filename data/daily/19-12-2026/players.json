@@ -163,7 +163,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797657360928,
-      "updatedAt": 1797664860059,
+      "updatedAt": 1797664921732,
       "registeredAtDhaka": "19/12/2026 11:16:00"
     },
     "af92cbc8b8b67ddc4406743d": {
@@ -423,17 +423,17 @@
       "n": "Jeshan",
       "pn": 13248,
       "u": "player13248",
-      "best": 0,
-      "coins": 0,
+      "best": 1875,
+      "coins": 20,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797664860590,
-      "updatedAt": 1797664860590,
+      "updatedAt": 1797664924570,
       "registeredAtDhaka": "19/12/2026 13:21:00"
     }
   }
