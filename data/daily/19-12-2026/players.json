@@ -127,7 +127,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797654177922,
-      "updatedAt": 1797672157779,
+      "updatedAt": 1797672262240,
       "registeredAtDhaka": "19/12/2026 10:22:57"
     },
     "e0c3ee8c3d910ed0c23c1c29": {
@@ -729,17 +729,17 @@
       "n": "Abir",
       "pn": 13476,
       "u": "player13476",
-      "best": 740,
-      "coins": 10,
+      "best": 1460,
+      "coins": 34,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797672089265,
-      "updatedAt": 1797672210383,
+      "updatedAt": 1797672279124,
       "registeredAtDhaka": "19/12/2026 15:21:29"
     },
     "891c9cb5ce85bed6e735295e": {
@@ -757,7 +757,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797672105743,
-      "updatedAt": 1797672214276,
+      "updatedAt": 1797672277227,
       "registeredAtDhaka": "19/12/2026 15:21:45"
     }
   }
