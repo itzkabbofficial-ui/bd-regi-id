@@ -739,7 +739,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797761911189,
-      "updatedAt": 1797769336401,
+      "updatedAt": 1797769397763,
       "registeredAtDhaka": "20/12/2026 16:18:31"
     },
     "0e2c87e47149ea35b72cb76b": {
@@ -963,17 +963,17 @@
       "n": "মিতাব ভাই",
       "pn": 15459,
       "u": "player15459",
-      "best": 0,
-      "coins": 0,
+      "best": 3210,
+      "coins": 15,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797769265822,
-      "updatedAt": 1797769337674,
+      "updatedAt": 1797769410624,
       "registeredAtDhaka": "20/12/2026 18:21:05"
     }
   }
