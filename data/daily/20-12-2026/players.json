@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 77,
+  "totalRegistered": 78,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -1333,7 +1333,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797779900958,
-      "updatedAt": 1797780779303,
+      "updatedAt": 1797780902305,
       "registeredAtDhaka": "20/12/2026 21:18:20"
     },
     "e5513c8bc4ff6cfc246c1cd6": {
@@ -1389,6 +1389,24 @@
       "createdAt": 1797771808788,
       "updatedAt": 1797771870092,
       "registeredAtDhaka": "20/12/2026 19:03:28"
+    },
+    "6b8549021e9a6f87a419a60d": {
+      "id": "6b8549021e9a6f87a419a60d",
+      "n": "TABASSUM",
+      "pn": 15746,
+      "u": "player15746",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797780908426,
+      "updatedAt": 1797780908426,
+      "registeredAtDhaka": "20/12/2026 21:35:08"
     }
   }
 }
