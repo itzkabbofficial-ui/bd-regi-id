@@ -649,7 +649,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797759022088,
-      "updatedAt": 1797759127406,
+      "updatedAt": 1797759129807,
       "registeredAtDhaka": "20/12/2026 15:30:22"
     },
     "ca2ddf5018bc9274382b36dc": {
@@ -657,17 +657,17 @@
       "n": "DK RAJ",
       "pn": 15318,
       "u": "player15318",
-      "best": 0,
-      "coins": 0,
+      "best": 445,
+      "coins": 12,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797759077177,
-      "updatedAt": 1797759128030,
+      "updatedAt": 1797759133581,
       "registeredAtDhaka": "20/12/2026 15:31:17"
     }
   }
