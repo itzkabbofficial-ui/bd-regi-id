@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 74,
+  "totalRegistered": 75,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -1261,7 +1261,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797777656229,
-      "updatedAt": 1797779080190,
+      "updatedAt": 1797779120152,
       "registeredAtDhaka": "20/12/2026 20:40:56"
     },
     "b8dddf7c80adb8ea256c24ef": {
@@ -1315,7 +1315,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797778605319,
-      "updatedAt": 1797779072457,
+      "updatedAt": 1797779117067,
       "registeredAtDhaka": "20/12/2026 20:56:45"
     },
     "7760cf02e6ba1fa9cc94fe61": {
@@ -1335,6 +1335,24 @@
       "createdAt": 1797771936368,
       "updatedAt": 1797772394209,
       "registeredAtDhaka": "20/12/2026 19:05:36"
+    },
+    "726a3dea6cf8bfbf5bafbecb": {
+      "id": "726a3dea6cf8bfbf5bafbecb",
+      "n": "Maunsikdar",
+      "pn": 15693,
+      "u": "player15693",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797779124356,
+      "updatedAt": 1797779124356,
+      "registeredAtDhaka": "20/12/2026 21:05:24"
     }
   }
 }
