@@ -766,7 +766,7 @@
       "pn": 6433,
       "u": "player6433",
       "best": 0,
-      "coins": 0,
+      "coins": 30,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -775,7 +775,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797416903932,
-      "updatedAt": 1797600621920,
+      "updatedAt": 1797778675427,
       "registeredAtDhaka": "16/12/2026 16:28:23"
     },
     "47b292eaf4e7f18993d3fbd1": {
