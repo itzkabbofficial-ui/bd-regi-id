@@ -640,7 +640,7 @@
       "pn": 15317,
       "u": "player15317",
       "best": 2620,
-      "coins": 20,
+      "coins": 40,
       "spent": 0,
       "exp": 30,
       "games": 3,
@@ -649,7 +649,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797759022088,
-      "updatedAt": 1797759194092,
+      "updatedAt": 1797759271257,
       "registeredAtDhaka": "20/12/2026 15:30:22"
     },
     "ca2ddf5018bc9274382b36dc": {
@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797759077177,
-      "updatedAt": 1797759189956,
+      "updatedAt": 1797759262794,
       "registeredAtDhaka": "20/12/2026 15:31:17"
     }
   }
