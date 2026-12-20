@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 21,
+  "totalRegistered": 22,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -381,6 +381,24 @@
       "createdAt": 1797752499786,
       "updatedAt": 1797752664107,
       "registeredAtDhaka": "20/12/2026 13:41:39"
+    },
+    "96084ddbb67b79ab023e22f8": {
+      "id": "96084ddbb67b79ab023e22f8",
+      "n": "Artho",
+      "pn": 15152,
+      "u": "player15152",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797752955566,
+      "updatedAt": 1797752955566,
+      "registeredAtDhaka": "20/12/2026 13:49:15"
     }
   }
 }
