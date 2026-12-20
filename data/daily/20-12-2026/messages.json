@@ -198,11 +198,18 @@
       "replyTo": null,
       "mentionUids": [],
       "mentionNames": [],
-      "rx": {},
+      "rx": {
+        "😂": [
+          {
+            "uid": "9e45c5da731864594d2358e5",
+            "n": "Wilson"
+          }
+        ]
+      },
       "ed": 0,
       "editedAt": 0,
       "deleted": 0,
-      "ver": 1797753402937
+      "ver": 1797768187755
     },
     {
       "id": 87,
