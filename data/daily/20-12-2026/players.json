@@ -253,7 +253,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797736524842,
-      "updatedAt": 1797762242767,
+      "updatedAt": 1797762281299,
       "registeredAtDhaka": "20/12/2026 09:15:24"
     },
     "fc6f9a90cbf826acb3cd0059": {
@@ -685,7 +685,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797761911189,
-      "updatedAt": 1797762228573,
+      "updatedAt": 1797762289383,
       "registeredAtDhaka": "20/12/2026 16:18:31"
     },
     "0e2c87e47149ea35b72cb76b": {
@@ -703,7 +703,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797762143301,
-      "updatedAt": 1797762243486,
+      "updatedAt": 1797762285612,
       "registeredAtDhaka": "20/12/2026 16:22:23"
     },
     "7da6605f0ee95c82e6435228": {
@@ -711,17 +711,17 @@
       "n": "Rafi",
       "pn": 15327,
       "u": "player15327",
-      "best": 475,
-      "coins": 8,
+      "best": 855,
+      "coins": 18,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797762160824,
-      "updatedAt": 1797762243858,
+      "updatedAt": 1797762288201,
       "registeredAtDhaka": "20/12/2026 16:22:40"
     },
     "f1cfb2122f5a76e7c5ed5b99": {
