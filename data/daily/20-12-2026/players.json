@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 27,
+  "totalRegistered": 28,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -487,8 +487,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797755474663,
-      "updatedAt": 1797755474663,
+      "updatedAt": 1797755536583,
       "registeredAtDhaka": "20/12/2026 14:31:14"
+    },
+    "0452188588b513fc41442044": {
+      "id": "0452188588b513fc41442044",
+      "n": "Ajmain Islam Bij",
+      "pn": 15207,
+      "u": "player15207",
+      "best": 190,
+      "coins": 7,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797755701793,
+      "updatedAt": 1797755701792,
+      "registeredAtDhaka": "20/12/2026 14:35:01"
     }
   }
 }
