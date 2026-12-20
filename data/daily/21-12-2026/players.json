@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 6,
+  "totalRegistered": 7,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -111,6 +111,24 @@
       "createdAt": 1797794937061,
       "updatedAt": 1797795421490,
       "registeredAtDhaka": "21/12/2026 01:28:57"
+    },
+    "bd2eebc196341dd1da75cb1a": {
+      "id": "bd2eebc196341dd1da75cb1a",
+      "n": "hvnnj",
+      "pn": 16130,
+      "u": "player16130",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797796714652,
+      "updatedAt": 1797796714652,
+      "registeredAtDhaka": "21/12/2026 01:58:34"
     }
   }
 }
