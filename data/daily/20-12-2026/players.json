@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 8,
+  "totalRegistered": 9,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -147,6 +147,24 @@
       "createdAt": 1797732468189,
       "updatedAt": 1797732797144,
       "registeredAtDhaka": "20/12/2026 08:07:48"
+    },
+    "aa723c27355cc031446a99fc": {
+      "id": "aa723c27355cc031446a99fc",
+      "n": "wasif",
+      "pn": 14765,
+      "u": "player14765",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797736524842,
+      "updatedAt": 1797736524842,
+      "registeredAtDhaka": "20/12/2026 09:15:24"
     }
   }
 }
