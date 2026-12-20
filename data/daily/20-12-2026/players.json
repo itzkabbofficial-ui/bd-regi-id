@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 70,
+  "totalRegistered": 71,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -1225,7 +1225,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797777322500,
-      "updatedAt": 1797777628050,
+      "updatedAt": 1797777655186,
       "registeredAtDhaka": "20/12/2026 20:35:22"
     },
     "42b55545405bc502d2ff1152": {
@@ -1243,7 +1243,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797777373451,
-      "updatedAt": 1797777631187,
+      "updatedAt": 1797777632721,
       "registeredAtDhaka": "20/12/2026 20:36:13"
     },
     "2d30afb733f198950e36760b": {
@@ -1261,8 +1261,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797777522452,
-      "updatedAt": 1797777631686,
+      "updatedAt": 1797777656021,
       "registeredAtDhaka": "20/12/2026 20:38:42"
+    },
+    "34e36e552389b207e4e4a0d6": {
+      "id": "34e36e552389b207e4e4a0d6",
+      "n": "Siam",
+      "pn": 15664,
+      "u": "player15664",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797777656229,
+      "updatedAt": 1797777656229,
+      "registeredAtDhaka": "20/12/2026 20:40:56"
     }
   }
 }
