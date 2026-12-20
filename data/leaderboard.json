@@ -1730,6 +1730,15 @@
       "sp": 0
     },
     {
+      "n": "amir",
+      "s": 6060,
+      "p": 26,
+      "a": "Uttara North",
+      "id": "73a4eb53ce",
+      "pn": 14029,
+      "sp": 0
+    },
+    {
       "n": "abul",
       "s": 6025,
       "p": 20,
@@ -1790,15 +1799,6 @@
       "a": "Kuril Flyover",
       "id": "8cfec0b120",
       "pn": 13581,
-      "sp": 0
-    },
-    {
-      "n": "Maheraan",
-      "s": 5887,
-      "p": 53,
-      "a": "Dhaka University",
-      "id": "31ccfa44e8",
-      "pn": 11309,
       "sp": 0
     }
   ],
