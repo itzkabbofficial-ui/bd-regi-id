@@ -2,13 +2,13 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 4,
+  "totalRegistered": 5,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
       "n": "Md golam Mostofa",
-      "pn": 16086,
-      "u": "player16086",
+      "pn": 16057,
+      "u": "player16057",
       "best": 1175,
       "coins": 34,
       "spent": 0,
@@ -25,8 +25,8 @@
     "af111b5f416f799bb015d660": {
       "id": "af111b5f416f799bb015d660",
       "n": "আমি",
-      "pn": 16087,
-      "u": "player16087",
+      "pn": 16058,
+      "u": "player16058",
       "best": 16327,
       "coins": 108,
       "spent": 0,
@@ -43,8 +43,8 @@
     "947236cca73ff8c9934bb9d5": {
       "id": "947236cca73ff8c9934bb9d5",
       "n": "Tahsn",
-      "pn": 16088,
-      "u": "player16088",
+      "pn": 16059,
+      "u": "player16059",
       "best": 15260,
       "coins": 97,
       "spent": 0,
@@ -61,8 +61,8 @@
     "78a4fdcd4fda1aa0bc3ee2e1": {
       "id": "78a4fdcd4fda1aa0bc3ee2e1",
       "n": "Siam",
-      "pn": 16089,
-      "u": "player16089",
+      "pn": 16060,
+      "u": "player16060",
       "best": 210,
       "coins": 7,
       "spent": 0,
@@ -75,6 +75,24 @@
       "createdAt": 1797792706307,
       "updatedAt": 1797792742244,
       "registeredAtDhaka": "21/12/2026 00:51:46"
+    },
+    "62de0811728d82ca86e9f9d4": {
+      "id": "62de0811728d82ca86e9f9d4",
+      "n": "Jihad",
+      "pn": 16090,
+      "u": "player16090",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797794145478,
+      "updatedAt": 1797794145478,
+      "registeredAtDhaka": "21/12/2026 01:15:45"
     }
   }
 }
