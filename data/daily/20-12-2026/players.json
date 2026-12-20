@@ -585,17 +585,17 @@
       "n": "Hridoy",
       "pn": 15264,
       "u": "player15264",
-      "best": 1920,
-      "coins": 41,
+      "best": 3245,
+      "coins": 76,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797757478554,
-      "updatedAt": 1797757659343,
+      "updatedAt": 1797757669747,
       "registeredAtDhaka": "20/12/2026 15:04:38"
     },
     "0f57c28aace13578be11566c": {
@@ -613,7 +613,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797757595196,
-      "updatedAt": 1797757660735,
+      "updatedAt": 1797757666930,
       "registeredAtDhaka": "20/12/2026 15:06:35"
     }
   }
