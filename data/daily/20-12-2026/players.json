@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 58,
+  "totalRegistered": 59,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -1045,8 +1045,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797771241843,
-      "updatedAt": 1797771413731,
+      "updatedAt": 1797771432896,
       "registeredAtDhaka": "20/12/2026 18:54:01"
+    },
+    "b729f7812e78f8a8d2178d1b": {
+      "id": "b729f7812e78f8a8d2178d1b",
+      "n": "SRM Sami",
+      "pn": 15536,
+      "u": "player15536",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797771436618,
+      "updatedAt": 1797771436618,
+      "registeredAtDhaka": "20/12/2026 18:57:16"
     }
   }
 }
