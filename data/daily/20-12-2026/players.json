@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 15,
+  "totalRegistered": 16,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -163,7 +163,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797745423471,
-      "updatedAt": 1797745738881,
+      "updatedAt": 1797745749297,
       "registeredAtDhaka": "20/12/2026 11:43:43"
     },
     "61e82255cda2a061bf1e8695": {
@@ -271,8 +271,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797736524842,
-      "updatedAt": 1797745745600,
+      "updatedAt": 1797745757669,
       "registeredAtDhaka": "20/12/2026 09:15:24"
+    },
+    "7e4b1b279367101b5f08007f": {
+      "id": "7e4b1b279367101b5f08007f",
+      "n": "Sony",
+      "pn": 15016,
+      "u": "player15016",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797745759824,
+      "updatedAt": 1797745759824,
+      "registeredAtDhaka": "20/12/2026 11:49:19"
     }
   }
 }
