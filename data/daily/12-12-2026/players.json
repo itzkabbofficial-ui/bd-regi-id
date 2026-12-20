@@ -28,16 +28,16 @@
       "pn": 2,
       "u": "player2",
       "best": 7269,
-      "coins": 258,
+      "coins": 270,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797090913941,
-      "updatedAt": 1797484770432,
+      "updatedAt": 1797775205997,
       "registeredAtDhaka": "12/12/2026 21:55:13"
     },
     "6c80bbd8dedfd89bf67dd71e": {
@@ -73,7 +73,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797091000879,
-      "updatedAt": 1797656302509,
+      "updatedAt": 1797774219911,
       "registeredAtDhaka": "12/12/2026 21:56:40"
     },
     "982388f1916ffc7c632c08b9": {
@@ -403,8 +403,8 @@
     "11223344556677889900aabb": {
       "id": "11223344556677889900aabb",
       "n": "TestDailyUser",
-      "pn": 8904,
-      "u": "player8904",
+      "pn": 8903,
+      "u": "player8903",
       "best": 0,
       "coins": 0,
       "spent": 0,
