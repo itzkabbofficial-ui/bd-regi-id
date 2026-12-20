@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 49,
+  "totalRegistered": 50,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -739,7 +739,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797761911189,
-      "updatedAt": 1797767003439,
+      "updatedAt": 1797767084544,
       "registeredAtDhaka": "20/12/2026 16:18:31"
     },
     "0e2c87e47149ea35b72cb76b": {
@@ -793,7 +793,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797766158470,
-      "updatedAt": 1797767034494,
+      "updatedAt": 1797767081824,
       "registeredAtDhaka": "20/12/2026 17:29:18"
     },
     "212575c9e466c6fa9392d92a": {
@@ -811,7 +811,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797766934885,
-      "updatedAt": 1797767026077,
+      "updatedAt": 1797767079084,
       "registeredAtDhaka": "20/12/2026 17:42:14"
     },
     "f0f888a69534591d2378fb01": {
@@ -829,7 +829,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797766940766,
-      "updatedAt": 1797767018805,
+      "updatedAt": 1797767068119,
       "registeredAtDhaka": "20/12/2026 17:42:20"
     },
     "e4379e100d1d9d36192b4b42": {
@@ -885,6 +885,24 @@
       "createdAt": 1797762846628,
       "updatedAt": 1797762998306,
       "registeredAtDhaka": "20/12/2026 16:34:06"
+    },
+    "c841337226503edd07e2c5fb": {
+      "id": "c841337226503edd07e2c5fb",
+      "n": "মারোয়ান",
+      "pn": 15432,
+      "u": "player15432",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797767085015,
+      "updatedAt": 1797767085015,
+      "registeredAtDhaka": "20/12/2026 17:44:45"
     }
   }
 }
