@@ -850,31 +850,13 @@
       "updatedAt": 1797767246201,
       "registeredAtDhaka": "20/12/2026 17:29:18"
     },
-    "b729f7812e78f8a8d2178d1b": {
-      "id": "b729f7812e78f8a8d2178d1b",
-      "n": "SRM Sami",
-      "pn": 15536,
-      "u": "player15536",
-      "best": 10807,
-      "coins": 139,
-      "spent": 90,
-      "exp": 120,
-      "games": 12,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797771436618,
-      "updatedAt": 1797780780864,
-      "registeredAtDhaka": "20/12/2026 18:57:16"
-    },
-    "a6168c7850b392eb3073b14f": {
-      "id": "a6168c7850b392eb3073b14f",
-      "n": "BOKA SELE",
-      "pn": 15560,
-      "u": "player15560",
-      "best": 805,
-      "coins": 14,
+    "7760cf02e6ba1fa9cc94fe61": {
+      "id": "7760cf02e6ba1fa9cc94fe61",
+      "n": "Rafi Ahamed sadi",
+      "pn": 15589,
+      "u": "player15589",
+      "best": 2425,
+      "coins": 43,
       "spent": 0,
       "exp": 30,
       "games": 3,
@@ -882,9 +864,9 @@
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797771808788,
-      "updatedAt": 1797771870092,
-      "registeredAtDhaka": "20/12/2026 19:03:28"
+      "createdAt": 1797771936368,
+      "updatedAt": 1797772394209,
+      "registeredAtDhaka": "20/12/2026 19:05:36"
     },
     "005639fb67bfebe503fac084": {
       "id": "005639fb67bfebe503fac084",
@@ -1351,7 +1333,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797779900958,
-      "updatedAt": 1797781290661,
+      "updatedAt": 1797781332712,
       "registeredAtDhaka": "20/12/2026 21:18:20"
     },
     "e5513c8bc4ff6cfc246c1cd6": {
@@ -1396,7 +1378,7 @@
       "pn": 15750,
       "u": "player15750",
       "best": 1140,
-      "coins": 28,
+      "coins": 35,
       "spent": 0,
       "exp": 20,
       "games": 2,
@@ -1405,16 +1387,34 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797781215123,
-      "updatedAt": 1797781342955,
+      "updatedAt": 1797781337467,
       "registeredAtDhaka": "20/12/2026 21:40:15"
     },
-    "7760cf02e6ba1fa9cc94fe61": {
-      "id": "7760cf02e6ba1fa9cc94fe61",
-      "n": "Rafi Ahamed sadi",
-      "pn": 15751,
-      "u": "player15751",
-      "best": 2425,
-      "coins": 43,
+    "b729f7812e78f8a8d2178d1b": {
+      "id": "b729f7812e78f8a8d2178d1b",
+      "n": "SRM Sami",
+      "pn": 15752,
+      "u": "player15752",
+      "best": 10807,
+      "coins": 139,
+      "spent": 90,
+      "exp": 120,
+      "games": 12,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797771436618,
+      "updatedAt": 1797780780864,
+      "registeredAtDhaka": "20/12/2026 18:57:16"
+    },
+    "a6168c7850b392eb3073b14f": {
+      "id": "a6168c7850b392eb3073b14f",
+      "n": "BOKA SELE",
+      "pn": 15753,
+      "u": "player15753",
+      "best": 805,
+      "coins": 14,
       "spent": 0,
       "exp": 30,
       "games": 3,
@@ -1422,9 +1422,9 @@
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797771936368,
-      "updatedAt": 1797772394209,
-      "registeredAtDhaka": "20/12/2026 19:05:36"
+      "createdAt": 1797771808788,
+      "updatedAt": 1797771870092,
+      "registeredAtDhaka": "20/12/2026 19:03:28"
     }
   }
 }
