@@ -739,7 +739,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797761911189,
-      "updatedAt": 1797771804134,
+      "updatedAt": 1797771824767,
       "registeredAtDhaka": "20/12/2026 16:18:31"
     },
     "0e2c87e47149ea35b72cb76b": {
@@ -1045,7 +1045,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797770026431,
-      "updatedAt": 1797771710640,
+      "updatedAt": 1797771856347,
       "registeredAtDhaka": "20/12/2026 18:33:46"
     },
     "6f63ba1bf609d1ad0188193d": {
@@ -1071,17 +1071,17 @@
       "n": "BOKA SELE",
       "pn": 15560,
       "u": "player15560",
-      "best": 0,
-      "coins": 0,
+      "best": 805,
+      "coins": 14,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797771808788,
-      "updatedAt": 1797771808788,
+      "updatedAt": 1797771861308,
       "registeredAtDhaka": "20/12/2026 19:03:28"
     }
   }
