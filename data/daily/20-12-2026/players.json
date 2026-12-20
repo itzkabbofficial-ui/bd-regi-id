@@ -1431,17 +1431,17 @@
       "n": "MrAnanSakura",
       "pn": 15756,
       "u": "player15756",
-      "best": 0,
-      "coins": 0,
+      "best": 5235,
+      "coins": 50,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797781770704,
-      "updatedAt": 1797781770704,
+      "updatedAt": 1797781908086,
       "registeredAtDhaka": "20/12/2026 21:49:30"
     }
   }
