@@ -739,7 +739,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797761911189,
-      "updatedAt": 1797767697096,
+      "updatedAt": 1797767758386,
       "registeredAtDhaka": "20/12/2026 16:18:31"
     },
     "0e2c87e47149ea35b72cb76b": {
@@ -909,17 +909,17 @@
       "n": "নিলয়",
       "pn": 15436,
       "u": "player15436",
-      "best": 485,
-      "coins": 16,
+      "best": 1425,
+      "coins": 37,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797767656973,
-      "updatedAt": 1797767713884,
+      "updatedAt": 1797767776470,
       "registeredAtDhaka": "20/12/2026 17:54:16"
     }
   }
