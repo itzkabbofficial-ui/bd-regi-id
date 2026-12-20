@@ -685,7 +685,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797761911189,
-      "updatedAt": 1797763675112,
+      "updatedAt": 1797763756313,
       "registeredAtDhaka": "20/12/2026 16:18:31"
     },
     "0e2c87e47149ea35b72cb76b": {
@@ -801,17 +801,17 @@
       "n": "আমান",
       "pn": 15408,
       "u": "player15408",
-      "best": 0,
-      "coins": 0,
+      "best": 455,
+      "coins": 15,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797763687067,
-      "updatedAt": 1797763687067,
+      "updatedAt": 1797763757639,
       "registeredAtDhaka": "20/12/2026 16:48:07"
     }
   }
