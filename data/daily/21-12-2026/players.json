@@ -81,17 +81,17 @@
       "n": "Jihad",
       "pn": 16090,
       "u": "player16090",
-      "best": 0,
-      "coins": 0,
+      "best": 20,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797794145478,
-      "updatedAt": 1797794145478,
+      "updatedAt": 1797794173035,
       "registeredAtDhaka": "21/12/2026 01:15:45"
     }
   }
