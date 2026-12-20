@@ -533,11 +533,18 @@
       "replyTo": null,
       "mentionUids": [],
       "mentionNames": [],
-      "rx": {},
+      "rx": {
+        "😂": [
+          {
+            "uid": "7b6b7916a97fd8391d0b1c85",
+            "n": "Akash Biswas"
+          }
+        ]
+      },
       "ed": 0,
       "editedAt": 0,
       "deleted": 0,
-      "ver": 1797774216291
+      "ver": 1797786027819
     },
     {
       "id": 102,
