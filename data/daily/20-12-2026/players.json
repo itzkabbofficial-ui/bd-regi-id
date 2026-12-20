@@ -1234,16 +1234,16 @@
       "pn": 15664,
       "u": "player15664",
       "best": 3915,
-      "coins": 62,
+      "coins": 70,
       "spent": 0,
-      "exp": 70,
-      "games": 7,
+      "exp": 80,
+      "games": 8,
       "char": "sergeant",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797777656229,
-      "updatedAt": 1797778601667,
+      "updatedAt": 1797778631642,
       "registeredAtDhaka": "20/12/2026 20:40:56"
     },
     "b8dddf7c80adb8ea256c24ef": {
@@ -1333,7 +1333,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797778605319,
-      "updatedAt": 1797778605319,
+      "updatedAt": 1797778629502,
       "registeredAtDhaka": "20/12/2026 20:56:45"
     }
   }
