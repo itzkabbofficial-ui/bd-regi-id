@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 71,
+  "totalRegistered": 72,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -1225,7 +1225,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797777322500,
-      "updatedAt": 1797777655186,
+      "updatedAt": 1797777664121,
       "registeredAtDhaka": "20/12/2026 20:35:22"
     },
     "42b55545405bc502d2ff1152": {
@@ -1243,7 +1243,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797777373451,
-      "updatedAt": 1797777632721,
+      "updatedAt": 1797777659348,
       "registeredAtDhaka": "20/12/2026 20:36:13"
     },
     "2d30afb733f198950e36760b": {
@@ -1279,8 +1279,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797777656229,
-      "updatedAt": 1797777656229,
+      "updatedAt": 1797777662028,
       "registeredAtDhaka": "20/12/2026 20:40:56"
+    },
+    "b8dddf7c80adb8ea256c24ef": {
+      "id": "b8dddf7c80adb8ea256c24ef",
+      "n": "সিভা",
+      "pn": 15665,
+      "u": "player15665",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797777664600,
+      "updatedAt": 1797777664600,
+      "registeredAtDhaka": "20/12/2026 20:41:04"
     }
   }
 }
