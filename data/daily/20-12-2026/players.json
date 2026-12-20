@@ -1505,7 +1505,7 @@
       "u": "player16056",
       "best": 3778,
       "coins": 161,
-      "spent": 90,
+      "spent": 155,
       "exp": 50,
       "games": 5,
       "char": "rider",
@@ -1513,7 +1513,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797785365555,
-      "updatedAt": 1797786492346,
+      "updatedAt": 1797786518249,
       "registeredAtDhaka": "20/12/2026 22:49:25"
     }
   }
