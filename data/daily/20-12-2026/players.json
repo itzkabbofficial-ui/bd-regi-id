@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 32,
+  "totalRegistered": 33,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -567,8 +567,8 @@
       "n": "Jareed",
       "pn": 15263,
       "u": "player15263",
-      "best": 0,
-      "coins": 0,
+      "best": 1545,
+      "coins": 12,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -577,8 +577,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797757270849,
-      "updatedAt": 1797757323526,
+      "updatedAt": 1797757376404,
       "registeredAtDhaka": "20/12/2026 15:01:10"
+    },
+    "646d6e688f7a41f2f5daa16d": {
+      "id": "646d6e688f7a41f2f5daa16d",
+      "n": "Hridoy",
+      "pn": 15264,
+      "u": "player15264",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797757478554,
+      "updatedAt": 1797757478554,
+      "registeredAtDhaka": "20/12/2026 15:04:38"
     }
   }
 }
