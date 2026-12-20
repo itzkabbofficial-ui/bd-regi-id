@@ -1251,17 +1251,17 @@
       "n": "Siam",
       "pn": 15664,
       "u": "player15664",
-      "best": 3915,
-      "coins": 110,
+      "best": 5443,
+      "coins": 139,
       "spent": 0,
-      "exp": 90,
-      "games": 9,
+      "exp": 100,
+      "games": 10,
       "char": "sergeant",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797777656229,
-      "updatedAt": 1797778832486,
+      "updatedAt": 1797778913028,
       "registeredAtDhaka": "20/12/2026 20:40:56"
     },
     "b8dddf7c80adb8ea256c24ef": {
@@ -1315,7 +1315,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797778605319,
-      "updatedAt": 1797778772192,
+      "updatedAt": 1797778908189,
       "registeredAtDhaka": "20/12/2026 20:56:45"
     },
     "7760cf02e6ba1fa9cc94fe61": {
