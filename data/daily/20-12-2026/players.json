@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 35,
+  "totalRegistered": 36,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -633,6 +633,24 @@
       "createdAt": 1797756547513,
       "updatedAt": 1797756951900,
       "registeredAtDhaka": "20/12/2026 14:49:07"
+    },
+    "e523fb431e40a96c9392b2db": {
+      "id": "e523fb431e40a96c9392b2db",
+      "n": "kashim mia",
+      "pn": 15317,
+      "u": "player15317",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797759022088,
+      "updatedAt": 1797759022088,
+      "registeredAtDhaka": "20/12/2026 15:30:22"
     }
   }
 }
