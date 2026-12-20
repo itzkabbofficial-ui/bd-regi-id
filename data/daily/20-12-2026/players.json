@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 47,
+  "totalRegistered": 48,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -739,7 +739,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797761911189,
-      "updatedAt": 1797766657313,
+      "updatedAt": 1797766901832,
       "registeredAtDhaka": "20/12/2026 16:18:31"
     },
     "0e2c87e47149ea35b72cb76b": {
@@ -837,8 +837,8 @@
       "n": "Aminul",
       "pn": 15414,
       "u": "player15414",
-      "best": 2905,
-      "coins": 116,
+      "best": 11098,
+      "coins": 209,
       "spent": 0,
       "exp": 70,
       "games": 7,
@@ -847,8 +847,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797766158470,
-      "updatedAt": 1797766661195,
+      "updatedAt": 1797766920615,
       "registeredAtDhaka": "20/12/2026 17:29:18"
+    },
+    "212575c9e466c6fa9392d92a": {
+      "id": "212575c9e466c6fa9392d92a",
+      "n": "Saif",
+      "pn": 15427,
+      "u": "player15427",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797766934885,
+      "updatedAt": 1797766934885,
+      "registeredAtDhaka": "20/12/2026 17:42:14"
     }
   }
 }
