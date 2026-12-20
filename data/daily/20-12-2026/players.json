@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 30,
+  "totalRegistered": 31,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -541,8 +541,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797756535723,
-      "updatedAt": 1797756535723,
+      "updatedAt": 1797756539804,
       "registeredAtDhaka": "20/12/2026 14:48:55"
+    },
+    "32ab8d5db3891673e9698f8f": {
+      "id": "32ab8d5db3891673e9698f8f",
+      "n": "Ashik",
+      "pn": 15229,
+      "u": "player15229",
+      "best": 3480,
+      "coins": 35,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797756547513,
+      "updatedAt": 1797756547513,
+      "registeredAtDhaka": "20/12/2026 14:49:07"
     }
   }
 }
