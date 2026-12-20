@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 41,
+  "totalRegistered": 42,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -246,14 +246,14 @@
       "best": 14575,
       "coins": 596,
       "spent": 120,
-      "exp": 190,
-      "games": 19,
+      "exp": 200,
+      "games": 20,
       "char": "phantom",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797736524842,
-      "updatedAt": 1797761980891,
+      "updatedAt": 1797762141139,
       "registeredAtDhaka": "20/12/2026 09:15:24"
     },
     "fc6f9a90cbf826acb3cd0059": {
@@ -739,8 +739,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797761911189,
-      "updatedAt": 1797761973850,
+      "updatedAt": 1797762127104,
       "registeredAtDhaka": "20/12/2026 16:18:31"
+    },
+    "0e2c87e47149ea35b72cb76b": {
+      "id": "0e2c87e47149ea35b72cb76b",
+      "n": "Sarthok",
+      "pn": 15326,
+      "u": "player15326",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797762143301,
+      "updatedAt": 1797762143301,
+      "registeredAtDhaka": "20/12/2026 16:22:23"
     }
   }
 }
