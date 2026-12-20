@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 52,
+  "totalRegistered": 53,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -739,7 +739,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797761911189,
-      "updatedAt": 1797768173707,
+      "updatedAt": 1797768927624,
       "registeredAtDhaka": "20/12/2026 16:18:31"
     },
     "0e2c87e47149ea35b72cb76b": {
@@ -781,8 +781,8 @@
     "6f63ba1bf609d1ad0188193d": {
       "id": "6f63ba1bf609d1ad0188193d",
       "n": "Aminul",
-      "pn": 15449,
-      "u": "player15449",
+      "pn": 15414,
+      "u": "player15414",
       "best": 12705,
       "coins": 323,
       "spent": 0,
@@ -799,8 +799,8 @@
     "212575c9e466c6fa9392d92a": {
       "id": "212575c9e466c6fa9392d92a",
       "n": "Saif",
-      "pn": 15450,
-      "u": "player15450",
+      "pn": 15427,
+      "u": "player15427",
       "best": 1235,
       "coins": 23,
       "spent": 0,
@@ -817,8 +817,8 @@
     "f0f888a69534591d2378fb01": {
       "id": "f0f888a69534591d2378fb01",
       "n": "লাবিন",
-      "pn": 15451,
-      "u": "player15451",
+      "pn": 15428,
+      "u": "player15428",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -835,8 +835,8 @@
     "c841337226503edd07e2c5fb": {
       "id": "c841337226503edd07e2c5fb",
       "n": "মারোয়ান",
-      "pn": 15452,
-      "u": "player15452",
+      "pn": 15432,
+      "u": "player15432",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -853,8 +853,8 @@
     "901948217ee14f1e46541a63": {
       "id": "901948217ee14f1e46541a63",
       "n": "নিলয়",
-      "pn": 15453,
-      "u": "player15453",
+      "pn": 15436,
+      "u": "player15436",
       "best": 1425,
       "coins": 37,
       "spent": 0,
@@ -865,14 +865,14 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797767656973,
-      "updatedAt": 1797768168839,
+      "updatedAt": 1797768179225,
       "registeredAtDhaka": "20/12/2026 17:54:16"
     },
     "e4379e100d1d9d36192b4b42": {
       "id": "e4379e100d1d9d36192b4b42",
       "n": "আমান",
-      "pn": 15454,
-      "u": "player15454",
+      "pn": 15437,
+      "u": "player15437",
       "best": 455,
       "coins": 15,
       "spent": 0,
@@ -889,8 +889,8 @@
     "2bd04e763ba3c01fcade7f90": {
       "id": "2bd04e763ba3c01fcade7f90",
       "n": "Rubayet",
-      "pn": 15455,
-      "u": "player15455",
+      "pn": 15438,
+      "u": "player15438",
       "best": 0,
       "coins": 20,
       "spent": 0,
@@ -907,8 +907,8 @@
     "467b2071a5452cea8fff1b6f": {
       "id": "467b2071a5452cea8fff1b6f",
       "n": "saful",
-      "pn": 15456,
-      "u": "player15456",
+      "pn": 15439,
+      "u": "player15439",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -925,8 +925,8 @@
     "c3d5b4e5bfdd337ccf0f58f4": {
       "id": "c3d5b4e5bfdd337ccf0f58f4",
       "n": "Rahib",
-      "pn": 15457,
-      "u": "player15457",
+      "pn": 15440,
+      "u": "player15440",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -937,8 +937,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797768153410,
-      "updatedAt": 1797768153410,
+      "updatedAt": 1797768156689,
       "registeredAtDhaka": "20/12/2026 18:02:33"
+    },
+    "a5dcde20a30929b145ac2682": {
+      "id": "a5dcde20a30929b145ac2682",
+      "n": "Mahabub 444",
+      "pn": 15458,
+      "u": "player15458",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797768935866,
+      "updatedAt": 1797768935866,
+      "registeredAtDhaka": "20/12/2026 18:15:35"
     }
   }
 }
