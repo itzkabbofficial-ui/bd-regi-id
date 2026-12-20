@@ -685,7 +685,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797760027063,
-      "updatedAt": 1797778287518,
+      "updatedAt": 1797778261263,
       "registeredAtDhaka": "20/12/2026 15:47:07"
     },
     "5d99141b582a50f9049fa6dd": {
@@ -885,24 +885,6 @@
       "createdAt": 1797771808788,
       "updatedAt": 1797771870092,
       "registeredAtDhaka": "20/12/2026 19:03:28"
-    },
-    "7760cf02e6ba1fa9cc94fe61": {
-      "id": "7760cf02e6ba1fa9cc94fe61",
-      "n": "Rafi Ahamed sadi",
-      "pn": 15589,
-      "u": "player15589",
-      "best": 2425,
-      "coins": 43,
-      "spent": 0,
-      "exp": 30,
-      "games": 3,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797771936368,
-      "updatedAt": 1797772394209,
-      "registeredAtDhaka": "20/12/2026 19:05:36"
     },
     "005639fb67bfebe503fac084": {
       "id": "005639fb67bfebe503fac084",
@@ -1274,12 +1256,12 @@
       "spent": 0,
       "exp": 50,
       "games": 5,
-      "char": "viper",
+      "char": "sergeant",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797777656229,
-      "updatedAt": 1797778292928,
+      "updatedAt": 1797778294510,
       "registeredAtDhaka": "20/12/2026 20:40:56"
     },
     "b8dddf7c80adb8ea256c24ef": {
@@ -1299,6 +1281,24 @@
       "createdAt": 1797777664600,
       "updatedAt": 1797777917359,
       "registeredAtDhaka": "20/12/2026 20:41:04"
+    },
+    "7760cf02e6ba1fa9cc94fe61": {
+      "id": "7760cf02e6ba1fa9cc94fe61",
+      "n": "Rafi Ahamed sadi",
+      "pn": 15667,
+      "u": "player15667",
+      "best": 2425,
+      "coins": 43,
+      "spent": 0,
+      "exp": 30,
+      "games": 3,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797771936368,
+      "updatedAt": 1797772394209,
+      "registeredAtDhaka": "20/12/2026 19:05:36"
     }
   }
 }
