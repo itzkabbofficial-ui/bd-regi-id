@@ -639,17 +639,17 @@
       "n": "kashim mia",
       "pn": 15317,
       "u": "player15317",
-      "best": 2620,
-      "coins": 40,
+      "best": 5326,
+      "coins": 60,
       "spent": 0,
-      "exp": 30,
-      "games": 3,
+      "exp": 40,
+      "games": 4,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797759022088,
-      "updatedAt": 1797759271257,
+      "updatedAt": 1797759296749,
       "registeredAtDhaka": "20/12/2026 15:30:22"
     },
     "ca2ddf5018bc9274382b36dc": {
@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797759077177,
-      "updatedAt": 1797759262794,
+      "updatedAt": 1797759296262,
       "registeredAtDhaka": "20/12/2026 15:31:17"
     }
   }
