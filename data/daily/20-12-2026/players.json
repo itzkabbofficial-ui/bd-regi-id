@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 40,
+  "totalRegistered": 41,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -253,7 +253,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797736524842,
-      "updatedAt": 1797759539246,
+      "updatedAt": 1797761890188,
       "registeredAtDhaka": "20/12/2026 09:15:24"
     },
     "fc6f9a90cbf826acb3cd0059": {
@@ -723,6 +723,24 @@
       "createdAt": 1797757595196,
       "updatedAt": 1797757744789,
       "registeredAtDhaka": "20/12/2026 15:06:35"
+    },
+    "ddf313d42e5df0dde1aec382": {
+      "id": "ddf313d42e5df0dde1aec382",
+      "n": "Golam Rabby",
+      "pn": 15325,
+      "u": "player15325",
+      "best": 1370,
+      "coins": 19,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797761911189,
+      "updatedAt": 1797761911188,
+      "registeredAtDhaka": "20/12/2026 16:18:31"
     }
   }
 }
