@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 7,
+  "totalRegistered": 8,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -129,6 +129,24 @@
       "createdAt": 1797796714652,
       "updatedAt": 1797796778488,
       "registeredAtDhaka": "21/12/2026 01:58:34"
+    },
+    "c83b7c493fdda5a4ba7e01b5": {
+      "id": "c83b7c493fdda5a4ba7e01b5",
+      "n": "NaimNawab",
+      "pn": 16247,
+      "u": "player16247",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797799159693,
+      "updatedAt": 1797799159695,
+      "registeredAtDhaka": "21/12/2026 02:39:19"
     }
   }
 }
