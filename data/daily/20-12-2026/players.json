@@ -1261,7 +1261,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797777656229,
-      "updatedAt": 1797779124572,
+      "updatedAt": 1797779172992,
       "registeredAtDhaka": "20/12/2026 20:40:56"
     },
     "b8dddf7c80adb8ea256c24ef": {
@@ -1315,7 +1315,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797778605319,
-      "updatedAt": 1797779117067,
+      "updatedAt": 1797779159051,
       "registeredAtDhaka": "20/12/2026 20:56:45"
     },
     "7760cf02e6ba1fa9cc94fe61": {
@@ -1341,17 +1341,17 @@
       "n": "Maunsikdar",
       "pn": 15693,
       "u": "player15693",
-      "best": 0,
-      "coins": 0,
+      "best": 1130,
+      "coins": 11,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797779124356,
-      "updatedAt": 1797779125147,
+      "updatedAt": 1797779172724,
       "registeredAtDhaka": "20/12/2026 21:05:24"
     }
   }
