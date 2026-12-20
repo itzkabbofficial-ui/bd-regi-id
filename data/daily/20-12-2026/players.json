@@ -567,8 +567,8 @@
       "n": "Jareed",
       "pn": 15263,
       "u": "player15263",
-      "best": 0,
-      "coins": 0,
+      "best": 1545,
+      "coins": 12,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -577,7 +577,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797757270849,
-      "updatedAt": 1797757270849,
+      "updatedAt": 1797757324124,
       "registeredAtDhaka": "20/12/2026 15:01:10"
     }
   }
