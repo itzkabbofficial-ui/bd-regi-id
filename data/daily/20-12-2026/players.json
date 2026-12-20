@@ -739,7 +739,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797761911189,
-      "updatedAt": 1797773937300,
+      "updatedAt": 1797773927047,
       "registeredAtDhaka": "20/12/2026 16:18:31"
     },
     "0e2c87e47149ea35b72cb76b": {
@@ -1143,17 +1143,17 @@
       "n": "yeamin",
       "pn": 15648,
       "u": "player15648",
-      "best": 6175,
-      "coins": 52,
+      "best": 1825,
+      "coins": 29,
       "spent": 0,
-      "exp": 80,
-      "games": 8,
+      "exp": 100,
+      "games": 10,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797773292651,
-      "updatedAt": 1797773941671,
+      "updatedAt": 1797773941379,
       "registeredAtDhaka": "20/12/2026 19:28:12"
     }
   }
