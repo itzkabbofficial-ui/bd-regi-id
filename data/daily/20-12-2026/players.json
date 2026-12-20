@@ -829,7 +829,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797770026431,
-      "updatedAt": 1797773197196,
+      "updatedAt": 1797773210960,
       "registeredAtDhaka": "20/12/2026 18:33:46"
     },
     "6f63ba1bf609d1ad0188193d": {
@@ -1148,12 +1148,12 @@
       "spent": 0,
       "exp": 0,
       "games": 0,
-      "char": "rider",
+      "char": "viper",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797773292651,
-      "updatedAt": 1797773292651,
+      "updatedAt": 1797773338122,
       "registeredAtDhaka": "20/12/2026 19:28:12"
     }
   }
