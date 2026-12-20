@@ -739,7 +739,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797761911189,
-      "updatedAt": 1797766901832,
+      "updatedAt": 1797766657313,
       "registeredAtDhaka": "20/12/2026 16:18:31"
     },
     "0e2c87e47149ea35b72cb76b": {
@@ -778,29 +778,11 @@
       "updatedAt": 1797762424091,
       "registeredAtDhaka": "20/12/2026 16:22:40"
     },
-    "6f63ba1bf609d1ad0188193d": {
-      "id": "6f63ba1bf609d1ad0188193d",
-      "n": "Aminul",
-      "pn": 15414,
-      "u": "player15414",
-      "best": 11098,
-      "coins": 209,
-      "spent": 0,
-      "exp": 70,
-      "games": 7,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797766158470,
-      "updatedAt": 1797766920615,
-      "registeredAtDhaka": "20/12/2026 17:29:18"
-    },
     "e4379e100d1d9d36192b4b42": {
       "id": "e4379e100d1d9d36192b4b42",
       "n": "আমান",
-      "pn": 15424,
-      "u": "player15424",
+      "pn": 15408,
+      "u": "player15408",
       "best": 455,
       "coins": 15,
       "spent": 0,
@@ -817,8 +799,8 @@
     "2bd04e763ba3c01fcade7f90": {
       "id": "2bd04e763ba3c01fcade7f90",
       "n": "Rubayet",
-      "pn": 15425,
-      "u": "player15425",
+      "pn": 15409,
+      "u": "player15409",
       "best": 0,
       "coins": 20,
       "spent": 0,
@@ -835,8 +817,8 @@
     "467b2071a5452cea8fff1b6f": {
       "id": "467b2071a5452cea8fff1b6f",
       "n": "saful",
-      "pn": 15426,
-      "u": "player15426",
+      "pn": 15410,
+      "u": "player15410",
       "best": 0,
       "coins": 0,
       "spent": 0,
@@ -849,6 +831,24 @@
       "createdAt": 1797762846628,
       "updatedAt": 1797762998306,
       "registeredAtDhaka": "20/12/2026 16:34:06"
+    },
+    "6f63ba1bf609d1ad0188193d": {
+      "id": "6f63ba1bf609d1ad0188193d",
+      "n": "Aminul",
+      "pn": 15414,
+      "u": "player15414",
+      "best": 2905,
+      "coins": 116,
+      "spent": 0,
+      "exp": 70,
+      "games": 7,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797766158470,
+      "updatedAt": 1797766661195,
+      "registeredAtDhaka": "20/12/2026 17:29:18"
     }
   }
 }
