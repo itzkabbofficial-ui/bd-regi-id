@@ -163,7 +163,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797736524842,
-      "updatedAt": 1797737845130,
+      "updatedAt": 1797737866156,
       "registeredAtDhaka": "20/12/2026 09:15:24"
     },
     "0068b7fba7bd78a5ff8d3dc0": {
@@ -181,7 +181,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797737677964,
-      "updatedAt": 1797737844454,
+      "updatedAt": 1797737859791,
       "registeredAtDhaka": "20/12/2026 09:34:37"
     },
     "a9e9542394ef9c0d5c913438": {
@@ -189,17 +189,17 @@
       "n": "Robin",
       "pn": 14843,
       "u": "player14843",
-      "best": 0,
-      "coins": 20,
+      "best": 6356,
+      "coins": 56,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797737718348,
-      "updatedAt": 1797737843749,
+      "updatedAt": 1797737868296,
       "registeredAtDhaka": "20/12/2026 09:35:18"
     }
   }
