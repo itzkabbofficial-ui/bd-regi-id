@@ -244,16 +244,16 @@
       "pn": 14930,
       "u": "player14930",
       "best": 14575,
-      "coins": 560,
+      "coins": 596,
       "spent": 120,
-      "exp": 180,
-      "games": 18,
+      "exp": 190,
+      "games": 19,
       "char": "phantom",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797736524842,
-      "updatedAt": 1797761952234,
+      "updatedAt": 1797761980891,
       "registeredAtDhaka": "20/12/2026 09:15:24"
     },
     "fc6f9a90cbf826acb3cd0059": {
@@ -739,7 +739,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797761911189,
-      "updatedAt": 1797761958877,
+      "updatedAt": 1797761973850,
       "registeredAtDhaka": "20/12/2026 16:18:31"
     }
   }
