@@ -1501,10 +1501,10 @@
     "7b6b7916a97fd8391d0b1c85": {
       "id": "7b6b7916a97fd8391d0b1c85",
       "n": "Akash Biswas",
-      "pn": 15857,
-      "u": "player15857",
+      "pn": 15915,
+      "u": "player15915",
       "best": 3778,
-      "coins": 81,
+      "coins": 101,
       "spent": 0,
       "exp": 20,
       "games": 2,
@@ -1513,7 +1513,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797785365555,
-      "updatedAt": 1797785619894,
+      "updatedAt": 1797785701995,
       "registeredAtDhaka": "20/12/2026 22:49:25"
     }
   }
