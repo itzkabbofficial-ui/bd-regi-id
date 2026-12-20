@@ -667,7 +667,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797666807855,
-      "updatedAt": 1797728369620,
+      "updatedAt": 1797728452263,
       "registeredAtDhaka": "19/12/2026 13:53:27"
     },
     "7ab2f2e9d2b265f91cf5aca7": {
@@ -1089,17 +1089,17 @@
       "n": "Rfh",
       "pn": 13660,
       "u": "player13660",
-      "best": 5035,
-      "coins": 70,
+      "best": 8635,
+      "coins": 115,
       "spent": 0,
-      "exp": 30,
-      "games": 3,
+      "exp": 40,
+      "games": 4,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797685239100,
-      "updatedAt": 1797728377780,
+      "updatedAt": 1797728457711,
       "registeredAtDhaka": "19/12/2026 19:00:39"
     },
     "a1e3837a19704726b59490c5": {
