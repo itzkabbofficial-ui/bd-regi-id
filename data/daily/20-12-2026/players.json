@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 9,
+  "totalRegistered": 10,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -151,20 +151,38 @@
     "aa723c27355cc031446a99fc": {
       "id": "aa723c27355cc031446a99fc",
       "n": "wasif",
-      "pn": 14841,
-      "u": "player14841",
+      "pn": 14803,
+      "u": "player14803",
       "best": 10760,
       "coins": 155,
       "spent": 0,
-      "exp": 50,
-      "games": 5,
+      "exp": 60,
+      "games": 6,
       "char": "phantom",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797736524842,
-      "updatedAt": 1797737436111,
+      "updatedAt": 1797737676527,
       "registeredAtDhaka": "20/12/2026 09:15:24"
+    },
+    "0068b7fba7bd78a5ff8d3dc0": {
+      "id": "0068b7fba7bd78a5ff8d3dc0",
+      "n": "Taj",
+      "pn": 14842,
+      "u": "player14842",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797737676862,
+      "updatedAt": 1797737676862,
+      "registeredAtDhaka": "20/12/2026 09:34:36"
     }
   }
 }
