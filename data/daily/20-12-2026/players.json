@@ -1215,17 +1215,17 @@
       "n": "Sayera",
       "pn": 15658,
       "u": "player15658",
-      "best": 0,
-      "coins": 20,
+      "best": 6619,
+      "coins": 45,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797777322500,
-      "updatedAt": 1797777441667,
+      "updatedAt": 1797777498932,
       "registeredAtDhaka": "20/12/2026 20:35:22"
     },
     "42b55545405bc502d2ff1152": {
@@ -1243,7 +1243,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797777373451,
-      "updatedAt": 1797777441031,
+      "updatedAt": 1797777498962,
       "registeredAtDhaka": "20/12/2026 20:36:13"
     }
   }
