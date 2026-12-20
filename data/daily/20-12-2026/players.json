@@ -181,7 +181,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797745759824,
-      "updatedAt": 1797746177837,
+      "updatedAt": 1797746187350,
       "registeredAtDhaka": "20/12/2026 11:49:19"
     },
     "61e82255cda2a061bf1e8695": {
@@ -282,14 +282,14 @@
       "best": 14575,
       "coins": 560,
       "spent": 120,
-      "exp": 170,
-      "games": 17,
+      "exp": 180,
+      "games": 18,
       "char": "phantom",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797736524842,
-      "updatedAt": 1797746175339,
+      "updatedAt": 1797746234711,
       "registeredAtDhaka": "20/12/2026 09:15:24"
     }
   }
