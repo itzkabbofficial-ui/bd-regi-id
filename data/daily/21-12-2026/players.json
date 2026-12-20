@@ -27,17 +27,17 @@
       "n": "আমি",
       "pn": 16058,
       "u": "player16058",
-      "best": 805,
-      "coins": 47,
+      "best": 16327,
+      "coins": 97,
       "spent": 0,
-      "exp": 50,
-      "games": 5,
+      "exp": 60,
+      "games": 6,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797791267630,
-      "updatedAt": 1797791781671,
+      "updatedAt": 1797791798630,
       "registeredAtDhaka": "21/12/2026 00:27:47"
     },
     "947236cca73ff8c9934bb9d5": {
@@ -55,7 +55,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797791782882,
-      "updatedAt": 1797791782882,
+      "updatedAt": 1797791794097,
       "registeredAtDhaka": "21/12/2026 00:36:22"
     }
   }
