@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 20,
+  "totalRegistered": 21,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -363,6 +363,24 @@
       "createdAt": 1797752053199,
       "updatedAt": 1797752433373,
       "registeredAtDhaka": "20/12/2026 13:34:13"
+    },
+    "6bc118a9e0e8aaae5c2b187d": {
+      "id": "6bc118a9e0e8aaae5c2b187d",
+      "n": "Dira",
+      "pn": 15075,
+      "u": "player15075",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797752499786,
+      "updatedAt": 1797752499786,
+      "registeredAtDhaka": "20/12/2026 13:41:39"
     }
   }
 }
