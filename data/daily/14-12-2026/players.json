@@ -514,16 +514,16 @@
       "pn": 1700,
       "u": "player1700",
       "best": 6340,
-      "coins": 114,
+      "coins": 121,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797236252176,
-      "updatedAt": 1797236857759,
+      "updatedAt": 1797774928289,
       "registeredAtDhaka": "14/12/2026 14:17:32"
     },
     "d922d1857384e8f6a3161650": {
@@ -1189,7 +1189,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797258412335,
-      "updatedAt": 1797773894853,
+      "updatedAt": 1797773903474,
       "registeredAtDhaka": "14/12/2026 20:26:52"
     },
     "0e7c39339da24baaa80251eb": {
