@@ -151,8 +151,8 @@
     "61e82255cda2a061bf1e8695": {
       "id": "61e82255cda2a061bf1e8695",
       "n": "Deb",
-      "pn": 14991,
-      "u": "player14991",
+      "pn": 14921,
+      "u": "player14921",
       "best": 9731,
       "coins": 53,
       "spent": 0,
@@ -169,8 +169,8 @@
     "299c176dbe2ebe9117985a41": {
       "id": "299c176dbe2ebe9117985a41",
       "n": "M.Tahmidul Hasan",
-      "pn": 14992,
-      "u": "player14992",
+      "pn": 14926,
+      "u": "player14926",
       "best": 1265,
       "coins": 29,
       "spent": 0,
@@ -187,8 +187,8 @@
     "0068b7fba7bd78a5ff8d3dc0": {
       "id": "0068b7fba7bd78a5ff8d3dc0",
       "n": "Taj",
-      "pn": 14993,
-      "u": "player14993",
+      "pn": 14927,
+      "u": "player14927",
       "best": 4190,
       "coins": 266,
       "spent": 0,
@@ -205,8 +205,8 @@
     "a9e9542394ef9c0d5c913438": {
       "id": "a9e9542394ef9c0d5c913438",
       "n": "Robin",
-      "pn": 14994,
-      "u": "player14994",
+      "pn": 14928,
+      "u": "player14928",
       "best": 6356,
       "coins": 56,
       "spent": 0,
@@ -223,8 +223,8 @@
     "6319826e5e5f8d7ef5cf8d22": {
       "id": "6319826e5e5f8d7ef5cf8d22",
       "n": "Tahsin",
-      "pn": 14995,
-      "u": "player14995",
+      "pn": 14929,
+      "u": "player14929",
       "best": 1855,
       "coins": 44,
       "spent": 0,
@@ -241,19 +241,19 @@
     "aa723c27355cc031446a99fc": {
       "id": "aa723c27355cc031446a99fc",
       "n": "wasif",
-      "pn": 14996,
-      "u": "player14996",
-      "best": 14380,
-      "coins": 428,
+      "pn": 14930,
+      "u": "player14930",
+      "best": 14575,
+      "coins": 501,
       "spent": 0,
-      "exp": 140,
-      "games": 14,
+      "exp": 150,
+      "games": 15,
       "char": "phantom",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797736524842,
-      "updatedAt": 1797745524090,
+      "updatedAt": 1797745623085,
       "registeredAtDhaka": "20/12/2026 09:15:24"
     },
     "fc6f9a90cbf826acb3cd0059": {
@@ -271,7 +271,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797745423471,
-      "updatedAt": 1797745529022,
+      "updatedAt": 1797745620654,
       "registeredAtDhaka": "20/12/2026 11:43:43"
     }
   }
