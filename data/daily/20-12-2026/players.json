@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 36,
+  "totalRegistered": 37,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -649,8 +649,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797759022088,
-      "updatedAt": 1797759022088,
+      "updatedAt": 1797759070018,
       "registeredAtDhaka": "20/12/2026 15:30:22"
+    },
+    "ca2ddf5018bc9274382b36dc": {
+      "id": "ca2ddf5018bc9274382b36dc",
+      "n": "DK RAJ",
+      "pn": 15318,
+      "u": "player15318",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797759077177,
+      "updatedAt": 1797759077177,
+      "registeredAtDhaka": "20/12/2026 15:31:17"
     }
   }
 }
