@@ -405,17 +405,17 @@
       "n": "শিয়ালবাড়ি মোড",
       "pn": 15160,
       "u": "player15160",
-      "best": 0,
-      "coins": 20,
+      "best": 620,
+      "coins": 32,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797753128422,
-      "updatedAt": 1797753570064,
+      "updatedAt": 1797753618496,
       "registeredAtDhaka": "20/12/2026 13:52:08"
     }
   }
