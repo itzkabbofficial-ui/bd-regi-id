@@ -739,7 +739,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797761911189,
-      "updatedAt": 1797771580361,
+      "updatedAt": 1797771621189,
       "registeredAtDhaka": "20/12/2026 16:18:31"
     },
     "0e2c87e47149ea35b72cb76b": {
@@ -829,7 +829,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797770026431,
-      "updatedAt": 1797770609052,
+      "updatedAt": 1797771603216,
       "registeredAtDhaka": "20/12/2026 18:33:46"
     },
     "6f63ba1bf609d1ad0188193d": {
@@ -1045,7 +1045,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797771241843,
-      "updatedAt": 1797771597816,
+      "updatedAt": 1797771621733,
       "registeredAtDhaka": "20/12/2026 18:54:01"
     },
     "b729f7812e78f8a8d2178d1b": {
@@ -1053,8 +1053,8 @@
       "n": "SRM Sami",
       "pn": 15536,
       "u": "player15536",
-      "best": 3930,
-      "coins": 35,
+      "best": 5330,
+      "coins": 71,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -1063,7 +1063,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797771436618,
-      "updatedAt": 1797771597021,
+      "updatedAt": 1797771621192,
       "registeredAtDhaka": "20/12/2026 18:57:16"
     }
   }
