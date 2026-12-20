@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 11,
+  "totalRegistered": 12,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -148,23 +148,41 @@
       "updatedAt": 1797732797144,
       "registeredAtDhaka": "20/12/2026 08:07:48"
     },
+    "aa723c27355cc031446a99fc": {
+      "id": "aa723c27355cc031446a99fc",
+      "n": "wasif",
+      "pn": 14803,
+      "u": "player14803",
+      "best": 10760,
+      "coins": 180,
+      "spent": 0,
+      "exp": 80,
+      "games": 8,
+      "char": "phantom",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797736524842,
+      "updatedAt": 1797738127723,
+      "registeredAtDhaka": "20/12/2026 09:15:24"
+    },
     "0068b7fba7bd78a5ff8d3dc0": {
       "id": "0068b7fba7bd78a5ff8d3dc0",
       "n": "Taj",
       "pn": 14842,
       "u": "player14842",
-      "best": 3360,
-      "coins": 176,
+      "best": 4190,
+      "coins": 194,
       "spent": 0,
-      "exp": 110,
-      "games": 11,
+      "exp": 130,
+      "games": 13,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797737677964,
-      "updatedAt": 1797738390092,
-      "registeredAtDhaka": "20/12/2026 09:34:37"
+      "createdAt": 1797737676862,
+      "updatedAt": 1797738455929,
+      "registeredAtDhaka": "20/12/2026 09:34:36"
     },
     "a9e9542394ef9c0d5c913438": {
       "id": "a9e9542394ef9c0d5c913438",
@@ -184,23 +202,23 @@
       "updatedAt": 1797737931693,
       "registeredAtDhaka": "20/12/2026 09:35:18"
     },
-    "aa723c27355cc031446a99fc": {
-      "id": "aa723c27355cc031446a99fc",
-      "n": "wasif",
-      "pn": 14848,
-      "u": "player14848",
-      "best": 10760,
-      "coins": 180,
+    "6319826e5e5f8d7ef5cf8d22": {
+      "id": "6319826e5e5f8d7ef5cf8d22",
+      "n": "Tahsin",
+      "pn": 14849,
+      "u": "player14849",
+      "best": 0,
+      "coins": 0,
       "spent": 0,
-      "exp": 80,
-      "games": 8,
-      "char": "phantom",
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797736524842,
-      "updatedAt": 1797738127723,
-      "registeredAtDhaka": "20/12/2026 09:15:24"
+      "createdAt": 1797738411648,
+      "updatedAt": 1797738450513,
+      "registeredAtDhaka": "20/12/2026 09:46:51"
     }
   }
 }
