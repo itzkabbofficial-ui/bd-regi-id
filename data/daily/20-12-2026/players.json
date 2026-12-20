@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 8,
+  "totalRegistered": 7,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -129,24 +129,6 @@
       "createdAt": 1797724124486,
       "updatedAt": 1797724804590,
       "registeredAtDhaka": "20/12/2026 05:48:44"
-    },
-    "3264c94ec1db10a50006703f": {
-      "id": "3264c94ec1db10a50006703f",
-      "n": "RAFI GEMARZ",
-      "pn": 14651,
-      "u": "player14651",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "exp": 0,
-      "games": 0,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797732246135,
-      "updatedAt": 1797732246135,
-      "registeredAtDhaka": "20/12/2026 08:04:06"
     }
   }
 }
