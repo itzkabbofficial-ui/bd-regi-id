@@ -693,17 +693,17 @@
       "n": "Shafah",
       "pn": 15320,
       "u": "player15320",
-      "best": 0,
-      "coins": 0,
+      "best": 1080,
+      "coins": 17,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797760478840,
-      "updatedAt": 1797760478840,
+      "updatedAt": 1797760722656,
       "registeredAtDhaka": "20/12/2026 15:54:38"
     }
   }
