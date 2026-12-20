@@ -739,7 +739,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797761911189,
-      "updatedAt": 1797771682024,
+      "updatedAt": 1797771722566,
       "registeredAtDhaka": "20/12/2026 16:18:31"
     },
     "0e2c87e47149ea35b72cb76b": {
@@ -819,8 +819,8 @@
       "n": "sahriar masud",
       "pn": 15460,
       "u": "player15460",
-      "best": 0,
-      "coins": 20,
+      "best": 3303,
+      "coins": 32,
       "spent": 0,
       "exp": 30,
       "games": 3,
@@ -829,7 +829,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797770026431,
-      "updatedAt": 1797771701606,
+      "updatedAt": 1797771702005,
       "registeredAtDhaka": "20/12/2026 18:33:46"
     },
     "6f63ba1bf609d1ad0188193d": {
@@ -1054,16 +1054,16 @@
       "pn": 15551,
       "u": "player15551",
       "best": 19122,
-      "coins": 85,
+      "coins": 113,
       "spent": 0,
-      "exp": 50,
-      "games": 5,
+      "exp": 60,
+      "games": 6,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797771241843,
-      "updatedAt": 1797771684838,
+      "updatedAt": 1797771723960,
       "registeredAtDhaka": "20/12/2026 18:54:01"
     }
   }
