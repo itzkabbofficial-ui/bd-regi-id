@@ -1521,17 +1521,17 @@
       "n": "ROMAN",
       "pn": 16056,
       "u": "player16056",
-      "best": 0,
-      "coins": 0,
+      "best": 465,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797789545358,
-      "updatedAt": 1797789546380,
+      "updatedAt": 1797789595833,
       "registeredAtDhaka": "20/12/2026 23:59:05"
     }
   }
