@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 38,
+  "totalRegistered": 39,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -685,8 +685,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797760027063,
-      "updatedAt": 1797760282573,
+      "updatedAt": 1797760373899,
       "registeredAtDhaka": "20/12/2026 15:47:07"
+    },
+    "5d99141b582a50f9049fa6dd": {
+      "id": "5d99141b582a50f9049fa6dd",
+      "n": "Shafah",
+      "pn": 15320,
+      "u": "player15320",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797760478840,
+      "updatedAt": 1797760478840,
+      "registeredAtDhaka": "20/12/2026 15:54:38"
     }
   }
 }
