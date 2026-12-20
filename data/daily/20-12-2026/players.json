@@ -649,7 +649,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797760478840,
-      "updatedAt": 1797761007495,
+      "updatedAt": 1797761019394,
       "registeredAtDhaka": "20/12/2026 15:54:38"
     },
     "de4b160865b7d4ff3a220804": {
@@ -657,17 +657,17 @@
       "n": "Emon",
       "pn": 15321,
       "u": "player15321",
-      "best": 0,
-      "coins": 0,
+      "best": 370,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797761001144,
-      "updatedAt": 1797761007166,
+      "updatedAt": 1797761067986,
       "registeredAtDhaka": "20/12/2026 16:03:21"
     },
     "b66e7880013d03a78bceba35": {
