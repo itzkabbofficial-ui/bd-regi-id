@@ -163,7 +163,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797745423471,
-      "updatedAt": 1797745778051,
+      "updatedAt": 1797745786795,
       "registeredAtDhaka": "20/12/2026 11:43:43"
     },
     "61e82255cda2a061bf1e8695": {
@@ -271,7 +271,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797736524842,
-      "updatedAt": 1797745775867,
+      "updatedAt": 1797745931538,
       "registeredAtDhaka": "20/12/2026 09:15:24"
     },
     "7e4b1b279367101b5f08007f": {
@@ -279,17 +279,17 @@
       "n": "Sony",
       "pn": 15016,
       "u": "player15016",
-      "best": 0,
-      "coins": 0,
+      "best": 3088,
+      "coins": 25,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797745759824,
-      "updatedAt": 1797745778594,
+      "updatedAt": 1797745931300,
       "registeredAtDhaka": "20/12/2026 11:49:19"
     }
   }
