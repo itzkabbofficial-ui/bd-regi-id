@@ -729,8 +729,8 @@
       "n": "Golam Rabby",
       "pn": 15325,
       "u": "player15325",
-      "best": 2995,
-      "coins": 33,
+      "best": 13137,
+      "coins": 69,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -739,7 +739,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797761911189,
-      "updatedAt": 1797772962676,
+      "updatedAt": 1797773070051,
       "registeredAtDhaka": "20/12/2026 16:18:31"
     },
     "0e2c87e47149ea35b72cb76b": {
@@ -829,7 +829,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797770026431,
-      "updatedAt": 1797772946420,
+      "updatedAt": 1797773017835,
       "registeredAtDhaka": "20/12/2026 18:33:46"
     },
     "6f63ba1bf609d1ad0188193d": {
@@ -912,14 +912,14 @@
       "best": 6722,
       "coins": 82,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797772604440,
-      "updatedAt": 1797773020063,
+      "updatedAt": 1797773020145,
       "registeredAtDhaka": "20/12/2026 19:16:44"
     },
     "1727fc175365dfd3cb49c92e": {
