@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 14,
+  "totalRegistered": 15,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -253,8 +253,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797736524842,
-      "updatedAt": 1797744649068,
+      "updatedAt": 1797745420591,
       "registeredAtDhaka": "20/12/2026 09:15:24"
+    },
+    "fc6f9a90cbf826acb3cd0059": {
+      "id": "fc6f9a90cbf826acb3cd0059",
+      "n": "নাফিস আহমেদ",
+      "pn": 15003,
+      "u": "player15003",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797745423471,
+      "updatedAt": 1797745423471,
+      "registeredAtDhaka": "20/12/2026 11:43:43"
     }
   }
 }
