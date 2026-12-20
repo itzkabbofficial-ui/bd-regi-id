@@ -151,19 +151,19 @@
     "aa723c27355cc031446a99fc": {
       "id": "aa723c27355cc031446a99fc",
       "n": "wasif",
-      "pn": 14803,
-      "u": "player14803",
+      "pn": 14841,
+      "u": "player14841",
       "best": 10760,
       "coins": 155,
       "spent": 0,
-      "exp": 60,
-      "games": 6,
+      "exp": 50,
+      "games": 5,
       "char": "phantom",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797736524842,
-      "updatedAt": 1797737676527,
+      "updatedAt": 1797737657710,
       "registeredAtDhaka": "20/12/2026 09:15:24"
     },
     "0068b7fba7bd78a5ff8d3dc0": {
@@ -180,9 +180,9 @@
       "av": "",
       "sp": 0,
       "referredBy": "",
-      "createdAt": 1797737676862,
-      "updatedAt": 1797737676862,
-      "registeredAtDhaka": "20/12/2026 09:34:36"
+      "createdAt": 1797737677964,
+      "updatedAt": 1797737677964,
+      "registeredAtDhaka": "20/12/2026 09:34:37"
     }
   }
 }
