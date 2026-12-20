@@ -2,7 +2,7 @@
   "date": "20/12/2026",
   "dateKey": "20-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 17,
+  "totalRegistered": 18,
   "players": {
     "ef76fc4f1322cb3f3309ecee": {
       "id": "ef76fc4f1322cb3f3309ecee",
@@ -309,6 +309,24 @@
       "createdAt": 1797747578770,
       "updatedAt": 1797748227832,
       "registeredAtDhaka": "20/12/2026 12:19:38"
+    },
+    "530d42bc436d90e613470102": {
+      "id": "530d42bc436d90e613470102",
+      "n": "Athar Ali",
+      "pn": 15072,
+      "u": "player15072",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797749245700,
+      "updatedAt": 1797749245700,
+      "registeredAtDhaka": "20/12/2026 12:47:25"
     }
   }
 }
