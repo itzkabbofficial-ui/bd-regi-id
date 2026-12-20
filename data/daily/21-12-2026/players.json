@@ -135,17 +135,17 @@
       "n": "NaimNawab",
       "pn": 16247,
       "u": "player16247",
-      "best": 0,
-      "coins": 0,
+      "best": 3060,
+      "coins": 22,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "https://i.ibb.co/gbKGqXDy/image.jpg",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797799159693,
-      "updatedAt": 1797799179393,
+      "updatedAt": 1797799298061,
       "registeredAtDhaka": "21/12/2026 02:39:19"
     }
   }
