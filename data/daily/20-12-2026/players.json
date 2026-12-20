@@ -621,17 +621,17 @@
       "n": "James",
       "pn": 15306,
       "u": "player15306",
-      "best": 0,
-      "coins": 0,
+      "best": 650,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797758134633,
-      "updatedAt": 1797758134633,
+      "updatedAt": 1797758179964,
       "registeredAtDhaka": "20/12/2026 15:15:34"
     }
   }
