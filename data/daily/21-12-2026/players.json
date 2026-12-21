@@ -351,17 +351,17 @@
       "n": "Atoyar",
       "pn": 16952,
       "u": "player16952",
-      "best": 3480,
-      "coins": 40,
+      "best": 3530,
+      "coins": 47,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797830722296,
-      "updatedAt": 1797832246534,
+      "updatedAt": 1797832284806,
       "registeredAtDhaka": "21/12/2026 11:25:22"
     },
     "afa742771c4bfbbfd0da5902": {
@@ -487,7 +487,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797832207228,
-      "updatedAt": 1797832251278,
+      "updatedAt": 1797832283785,
       "registeredAtDhaka": "21/12/2026 11:50:07"
     }
   }
