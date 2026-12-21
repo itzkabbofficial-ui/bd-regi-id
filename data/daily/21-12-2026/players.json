@@ -199,7 +199,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797821017381,
-      "updatedAt": 1797821519667,
+      "updatedAt": 1797821520953,
       "registeredAtDhaka": "21/12/2026 08:43:37"
     },
     "afa742771c4bfbbfd0da5902": {
@@ -207,17 +207,17 @@
       "n": "Sahadat",
       "pn": 16779,
       "u": "player16779",
-      "best": 140,
-      "coins": 47,
+      "best": 7598,
+      "coins": 91,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797821266309,
-      "updatedAt": 1797821513996,
+      "updatedAt": 1797821526165,
       "registeredAtDhaka": "21/12/2026 08:47:46"
     }
   }
