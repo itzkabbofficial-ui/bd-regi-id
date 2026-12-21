@@ -343,7 +343,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797828059252,
-      "updatedAt": 1797830136690,
+      "updatedAt": 1797830167983,
       "registeredAtDhaka": "21/12/2026 10:40:59"
     },
     "996ff686a75f9e421a78a36e": {
@@ -405,17 +405,17 @@
       "n": "Shima",
       "pn": 16907,
       "u": "player16907",
-      "best": 0,
-      "coins": 0,
+      "best": 6691,
+      "coins": 29,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797829922002,
-      "updatedAt": 1797830112575,
+      "updatedAt": 1797830171786,
       "registeredAtDhaka": "21/12/2026 11:12:02"
     },
     "fb79a90872f127c6c4794372": {
@@ -433,7 +433,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797829963419,
-      "updatedAt": 1797830143204,
+      "updatedAt": 1797830171034,
       "registeredAtDhaka": "21/12/2026 11:12:43"
     },
     "2df57daae7572427053ee29c": {
