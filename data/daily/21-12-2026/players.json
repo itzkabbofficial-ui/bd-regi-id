@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 50,
+  "totalRegistered": 51,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -271,7 +271,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797846702757,
+      "updatedAt": 1797846744777,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -685,7 +685,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797846710666,
-      "updatedAt": 1797846739913,
+      "updatedAt": 1797846752214,
       "registeredAtDhaka": "21/12/2026 15:51:50"
     },
     "c0961b7117c2a542b8052f34": {
@@ -903,6 +903,24 @@
       "createdAt": 1797829787759,
       "updatedAt": 1797829875703,
       "registeredAtDhaka": "21/12/2026 11:09:47"
+    },
+    "253aba0159d8388d49291ad6": {
+      "id": "253aba0159d8388d49291ad6",
+      "n": "Sky king",
+      "pn": 17121,
+      "u": "player17121",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797846760802,
+      "updatedAt": 1797846760802,
+      "registeredAtDhaka": "21/12/2026 15:52:40"
     }
   }
 }
