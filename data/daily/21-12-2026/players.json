@@ -271,7 +271,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797846744777,
+      "updatedAt": 1797846786613,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -685,7 +685,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797846710666,
-      "updatedAt": 1797846752214,
+      "updatedAt": 1797846794336,
       "registeredAtDhaka": "21/12/2026 15:51:50"
     },
     "c0961b7117c2a542b8052f34": {
@@ -909,17 +909,17 @@
       "n": "Sky king",
       "pn": 17121,
       "u": "player17121",
-      "best": 0,
-      "coins": 0,
+      "best": 200,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797846760802,
-      "updatedAt": 1797846760802,
+      "updatedAt": 1797846798570,
       "registeredAtDhaka": "21/12/2026 15:52:40"
     }
   }
