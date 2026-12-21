@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 14,
+  "totalRegistered": 15,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -246,15 +246,33 @@
       "best": 210,
       "coins": 14,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797823488620,
-      "updatedAt": 1797823572152,
+      "updatedAt": 1797823574399,
       "registeredAtDhaka": "21/12/2026 09:24:48"
+    },
+    "7f4c8c24a92789e1577510a5": {
+      "id": "7f4c8c24a92789e1577510a5",
+      "n": "Shanto",
+      "pn": 16782,
+      "u": "player16782",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797823910526,
+      "updatedAt": 1797823910526,
+      "registeredAtDhaka": "21/12/2026 09:31:50"
     }
   }
 }
