@@ -189,17 +189,17 @@
       "n": "Rahim",
       "pn": 16666,
       "u": "player16666",
-      "best": 0,
-      "coins": 0,
+      "best": 825,
+      "coins": 16,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797821017381,
-      "updatedAt": 1797821017381,
+      "updatedAt": 1797821095280,
       "registeredAtDhaka": "21/12/2026 08:43:37"
     }
   }
