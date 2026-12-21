@@ -271,7 +271,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797857788699,
+      "updatedAt": 1797858577130,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -1305,17 +1305,17 @@
       "n": "Kutta",
       "pn": 17678,
       "u": "player17678",
-      "best": 0,
-      "coins": 0,
+      "best": 970,
+      "coins": 17,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797858371612,
-      "updatedAt": 1797858417615,
+      "updatedAt": 1797858585572,
       "registeredAtDhaka": "21/12/2026 19:06:11"
     },
     "0da45f4140e811b649fba875": {
@@ -1333,7 +1333,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797858438120,
-      "updatedAt": 1797858509711,
+      "updatedAt": 1797858542426,
       "registeredAtDhaka": "21/12/2026 19:07:18"
     },
     "c1d65fa712028515cf2d84f0": {
