@@ -37,7 +37,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797791267630,
-      "updatedAt": 1797830502741,
+      "updatedAt": 1797830518383,
       "registeredAtDhaka": "21/12/2026 00:27:47"
     },
     "947236cca73ff8c9934bb9d5": {
@@ -343,7 +343,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797828059252,
-      "updatedAt": 1797830499470,
+      "updatedAt": 1797830510149,
       "registeredAtDhaka": "21/12/2026 10:40:59"
     },
     "996ff686a75f9e421a78a36e": {
@@ -415,7 +415,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797829922002,
-      "updatedAt": 1797830499958,
+      "updatedAt": 1797830510300,
       "registeredAtDhaka": "21/12/2026 11:12:02"
     },
     "fb79a90872f127c6c4794372": {
@@ -423,17 +423,17 @@
       "n": "mdsadikmia46",
       "pn": 16908,
       "u": "player16908",
-      "best": 0,
-      "coins": 50,
+      "best": 4400,
+      "coins": 78,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797829963419,
-      "updatedAt": 1797830497207,
+      "updatedAt": 1797830518623,
       "registeredAtDhaka": "21/12/2026 11:12:43"
     },
     "2df57daae7572427053ee29c": {
