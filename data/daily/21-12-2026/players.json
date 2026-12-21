@@ -559,7 +559,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797835880581,
+      "updatedAt": 1797836069694,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -585,17 +585,17 @@
       "n": "Jonaed I",
       "pn": 17060,
       "u": "player17060",
-      "best": 0,
-      "coins": 0,
+      "best": 1330,
+      "coins": 14,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797835898977,
-      "updatedAt": 1797835898977,
+      "updatedAt": 1797836074592,
       "registeredAtDhaka": "21/12/2026 12:51:38"
     }
   }
