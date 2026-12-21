@@ -225,17 +225,17 @@
       "n": "Rimi",
       "pn": 16780,
       "u": "player16780",
-      "best": 1465,
-      "coins": 25,
+      "best": 0,
+      "coins": 0,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797822710183,
-      "updatedAt": 1797822955656,
+      "updatedAt": 1797822800526,
       "registeredAtDhaka": "21/12/2026 09:11:50"
     }
   }
