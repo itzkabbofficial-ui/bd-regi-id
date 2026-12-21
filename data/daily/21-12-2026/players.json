@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 39,
+  "totalRegistered": 40,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -37,7 +37,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797791267630,
-      "updatedAt": 1797839897738,
+      "updatedAt": 1797840038757,
       "registeredAtDhaka": "21/12/2026 00:27:47"
     },
     "947236cca73ff8c9934bb9d5": {
@@ -379,7 +379,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797828059252,
-      "updatedAt": 1797839297139,
+      "updatedAt": 1797839336963,
       "registeredAtDhaka": "21/12/2026 10:40:59"
     },
     "996ff686a75f9e421a78a36e": {
@@ -505,7 +505,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797839880585,
+      "updatedAt": 1797840321693,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -705,6 +705,24 @@
       "createdAt": 1797830054262,
       "updatedAt": 1797830124731,
       "registeredAtDhaka": "21/12/2026 11:14:14"
+    },
+    "631b151bbd0d36de97e0db4b": {
+      "id": "631b151bbd0d36de97e0db4b",
+      "n": "নাম নাই",
+      "pn": 17085,
+      "u": "player17085",
+      "best": 11187,
+      "coins": 65,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797840322485,
+      "updatedAt": 1797840322484,
+      "registeredAtDhaka": "21/12/2026 14:05:22"
     }
   }
 }
