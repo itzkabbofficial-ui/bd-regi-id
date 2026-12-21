@@ -451,7 +451,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797851264617,
+      "updatedAt": 1797851327888,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -1030,11 +1030,29 @@
       "updatedAt": 1797851164504,
       "registeredAtDhaka": "21/12/2026 17:03:43"
     },
+    "d29cb27c71298314a080d0fd": {
+      "id": "d29cb27c71298314a080d0fd",
+      "n": "Tanjim",
+      "pn": 17330,
+      "u": "player17330",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 20,
+      "games": 2,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797851235703,
+      "updatedAt": 1797851398582,
+      "registeredAtDhaka": "21/12/2026 17:07:15"
+    },
     "dc493dc9be4035f141b78a63": {
       "id": "dc493dc9be4035f141b78a63",
       "n": "TAJMUL",
-      "pn": 17328,
-      "u": "player17328",
+      "pn": 17343,
+      "u": "player17343",
       "best": 720,
       "coins": 14,
       "spent": 0,
@@ -1051,8 +1069,8 @@
     "43d2410a4a10e75ac710bd17": {
       "id": "43d2410a4a10e75ac710bd17",
       "n": "Ahsan",
-      "pn": 17329,
-      "u": "player17329",
+      "pn": 17344,
+      "u": "player17344",
       "best": 1630,
       "coins": 27,
       "spent": 0,
@@ -1065,24 +1083,6 @@
       "createdAt": 1797833781554,
       "updatedAt": 1797833885566,
       "registeredAtDhaka": "21/12/2026 12:16:21"
-    },
-    "d29cb27c71298314a080d0fd": {
-      "id": "d29cb27c71298314a080d0fd",
-      "n": "Tanjim",
-      "pn": 17330,
-      "u": "player17330",
-      "best": 0,
-      "coins": 0,
-      "spent": 0,
-      "exp": 10,
-      "games": 1,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797851235703,
-      "updatedAt": 1797851268313,
-      "registeredAtDhaka": "21/12/2026 17:07:15"
     }
   }
 }
