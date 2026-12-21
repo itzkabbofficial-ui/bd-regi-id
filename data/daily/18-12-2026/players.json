@@ -585,17 +585,17 @@
       "n": "ইব্রাহিম",
       "pn": 11346,
       "u": "player11346",
-      "best": 2500,
-      "coins": 75,
+      "best": 6030,
+      "coins": 121,
       "spent": 0,
-      "exp": 50,
-      "games": 5,
+      "exp": 60,
+      "games": 6,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797574747094,
-      "updatedAt": 1797575905164,
+      "updatedAt": 1797826246607,
       "registeredAtDhaka": "18/12/2026 12:19:07"
     },
     "ad84e596a313d127a8982167": {
@@ -901,7 +901,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797587987380,
-      "updatedAt": 1797782854554,
+      "updatedAt": 1797825246833,
       "registeredAtDhaka": "18/12/2026 15:59:47"
     },
     "e91fc39d042519359cde86f1": {
