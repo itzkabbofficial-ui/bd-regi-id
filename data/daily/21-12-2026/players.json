@@ -271,7 +271,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797846786613,
+      "updatedAt": 1797846828641,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -675,8 +675,8 @@
       "n": "Ashraful",
       "pn": 17108,
       "u": "player17108",
-      "best": 0,
-      "coins": 0,
+      "best": 4430,
+      "coins": 45,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -685,7 +685,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797846710666,
-      "updatedAt": 1797846794336,
+      "updatedAt": 1797846842651,
       "registeredAtDhaka": "21/12/2026 15:51:50"
     },
     "c0961b7117c2a542b8052f34": {
@@ -919,7 +919,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797846760802,
-      "updatedAt": 1797846798570,
+      "updatedAt": 1797846835879,
       "registeredAtDhaka": "21/12/2026 15:52:40"
     }
   }
