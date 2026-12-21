@@ -1413,17 +1413,17 @@
       "n": "fahad",
       "pn": 11750,
       "u": "player11750",
-      "best": 16025,
-      "coins": 324,
+      "best": 3300,
+      "coins": 167,
       "spent": 0,
-      "exp": 100,
-      "games": 10,
+      "exp": 130,
+      "games": 13,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797604363302,
-      "updatedAt": 1797854386559,
+      "updatedAt": 1797854385941,
       "registeredAtDhaka": "18/12/2026 20:32:43"
     },
     "8b5fbdbfeb0d551fb126e2c9": {
@@ -1693,7 +1693,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797599587011,
-      "updatedAt": 1797852655888,
+      "updatedAt": 1797788371956,
       "registeredAtDhaka": "18/12/2026 19:13:07"
     },
     "9033e69528824a560985cad4": {
