@@ -271,7 +271,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797856257962,
+      "updatedAt": 1797856298577,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -991,7 +991,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797856157782,
-      "updatedAt": 1797856249829,
+      "updatedAt": 1797856291462,
       "registeredAtDhaka": "21/12/2026 18:29:17"
     },
     "fb79a90872f127c6c4794372": {
@@ -1251,17 +1251,17 @@
       "n": "Mahin",
       "pn": 17564,
       "u": "player17564",
-      "best": 0,
-      "coins": 0,
+      "best": 170,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797856259171,
-      "updatedAt": 1797856259171,
+      "updatedAt": 1797856298485,
       "registeredAtDhaka": "21/12/2026 18:30:59"
     }
   }
