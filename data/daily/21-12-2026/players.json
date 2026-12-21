@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 79,
+  "totalRegistered": 80,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -1369,7 +1369,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797860056188,
-      "updatedAt": 1797860842899,
+      "updatedAt": 1797860856412,
       "registeredAtDhaka": "21/12/2026 19:34:16"
     },
     "b666e7beec7addfdfe9653f2": {
@@ -1387,7 +1387,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797860179460,
-      "updatedAt": 1797860832010,
+      "updatedAt": 1797861015669,
       "registeredAtDhaka": "21/12/2026 19:36:19"
     },
     "c1d65fa712028515cf2d84f0": {
@@ -1425,6 +1425,24 @@
       "createdAt": 1797848840456,
       "updatedAt": 1797849368404,
       "registeredAtDhaka": "21/12/2026 16:27:20"
+    },
+    "3981015c712cde6bb591b2b5": {
+      "id": "3981015c712cde6bb591b2b5",
+      "n": "Sheikh Mujib",
+      "pn": 17691,
+      "u": "player17691",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797861020676,
+      "updatedAt": 1797861020676,
+      "registeredAtDhaka": "21/12/2026 19:50:20"
     }
   }
 }
