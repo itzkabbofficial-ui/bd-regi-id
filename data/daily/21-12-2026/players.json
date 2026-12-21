@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 73,
+  "totalRegistered": 75,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -271,7 +271,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797857544200,
+      "updatedAt": 1797857788699,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -739,7 +739,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797848812760,
-      "updatedAt": 1797857620645,
+      "updatedAt": 1797857634788,
       "registeredAtDhaka": "21/12/2026 16:26:52"
     },
     "518ddd621ec35ed49b124a88": {
@@ -1317,6 +1317,42 @@
       "createdAt": 1797848046020,
       "updatedAt": 1797849633870,
       "registeredAtDhaka": "21/12/2026 16:14:06"
+    },
+    "06d0c2ea942a88da5bd1c134": {
+      "id": "06d0c2ea942a88da5bd1c134",
+      "n": "খাইরুল মাথা খারা",
+      "pn": 17675,
+      "u": "player17675",
+      "best": 5715,
+      "coins": 31,
+      "spent": 0,
+      "exp": 10,
+      "games": 1,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797857632918,
+      "updatedAt": 1797857790429,
+      "registeredAtDhaka": "21/12/2026 18:53:52"
+    },
+    "f7dbd0dc3ff1130cf5d24d3d": {
+      "id": "f7dbd0dc3ff1130cf5d24d3d",
+      "n": "Kutta",
+      "pn": 17678,
+      "u": "player17678",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797858371612,
+      "updatedAt": 1797858371612,
+      "registeredAtDhaka": "21/12/2026 19:06:11"
     }
   }
 }
