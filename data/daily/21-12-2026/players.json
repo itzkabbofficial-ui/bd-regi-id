@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 17,
+  "totalRegistered": 18,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -309,6 +309,24 @@
       "createdAt": 1797824625419,
       "updatedAt": 1797824630560,
       "registeredAtDhaka": "21/12/2026 09:43:45"
+    },
+    "99d2660b4c9588ec9562c96c": {
+      "id": "99d2660b4c9588ec9562c96c",
+      "n": "ilon",
+      "pn": 16861,
+      "u": "player16861",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797827618540,
+      "updatedAt": 1797827618540,
+      "registeredAtDhaka": "21/12/2026 10:33:38"
     }
   }
 }
