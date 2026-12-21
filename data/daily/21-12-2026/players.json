@@ -361,7 +361,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797830722296,
-      "updatedAt": 1797832209174,
+      "updatedAt": 1797832246534,
       "registeredAtDhaka": "21/12/2026 11:25:22"
     },
     "afa742771c4bfbbfd0da5902": {
@@ -477,17 +477,17 @@
       "n": "Chgufguv",
       "pn": 16970,
       "u": "player16970",
-      "best": 0,
-      "coins": 0,
+      "best": 150,
+      "coins": 7,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797832207228,
-      "updatedAt": 1797832209147,
+      "updatedAt": 1797832251278,
       "registeredAtDhaka": "21/12/2026 11:50:07"
     }
   }
