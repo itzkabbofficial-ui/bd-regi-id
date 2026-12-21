@@ -271,7 +271,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797848151332,
+      "updatedAt": 1797848235740,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -747,17 +747,17 @@
       "n": "Apu",
       "pn": 17160,
       "u": "player17160",
-      "best": 0,
-      "coins": 0,
+      "best": 2040,
+      "coins": 26,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797848046020,
-      "updatedAt": 1797848162506,
+      "updatedAt": 1797848252010,
       "registeredAtDhaka": "21/12/2026 16:14:06"
     },
     "c0961b7117c2a542b8052f34": {
