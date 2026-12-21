@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 41,
+  "totalRegistered": 42,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -379,7 +379,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797828059252,
-      "updatedAt": 1797839336963,
+      "updatedAt": 1797841498783,
       "registeredAtDhaka": "21/12/2026 10:40:59"
     },
     "996ff686a75f9e421a78a36e": {
@@ -505,7 +505,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797841290611,
+      "updatedAt": 1797841689849,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -739,8 +739,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797841162101,
-      "updatedAt": 1797841312651,
+      "updatedAt": 1797841316591,
       "registeredAtDhaka": "21/12/2026 14:19:22"
+    },
+    "af5b064a57e8922df9a84376": {
+      "id": "af5b064a57e8922df9a84376",
+      "n": "Akkas",
+      "pn": 17087,
+      "u": "player17087",
+      "best": 3716,
+      "coins": 40,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797841691912,
+      "updatedAt": 1797841691911,
+      "registeredAtDhaka": "21/12/2026 14:28:11"
     }
   }
 }
