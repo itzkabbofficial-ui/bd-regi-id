@@ -1557,8 +1557,8 @@
       "n": "Saaaaaaaaaaaaaaa",
       "pn": 17716,
       "u": "player17716",
-      "best": 0,
-      "coins": 0,
+      "best": 270,
+      "coins": 7,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -1567,7 +1567,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797863450055,
-      "updatedAt": 1797863450055,
+      "updatedAt": 1797863485338,
       "registeredAtDhaka": "21/12/2026 20:30:50"
     }
   }
