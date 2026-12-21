@@ -37,7 +37,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797791267630,
-      "updatedAt": 1797829275172,
+      "updatedAt": 1797829327923,
       "registeredAtDhaka": "21/12/2026 00:27:47"
     },
     "947236cca73ff8c9934bb9d5": {
@@ -369,17 +369,17 @@
       "n": "@Amme Tech:http:",
       "pn": 16882,
       "u": "player16882",
-      "best": 535,
-      "coins": 7,
+      "best": 770,
+      "coins": 26,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797829242961,
-      "updatedAt": 1797829283682,
+      "updatedAt": 1797829332084,
       "registeredAtDhaka": "21/12/2026 11:00:42"
     }
   }
