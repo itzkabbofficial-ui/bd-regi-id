@@ -1377,17 +1377,17 @@
       "n": "Altaf",
       "pn": 17682,
       "u": "player17682",
-      "best": 0,
-      "coins": 0,
+      "best": 150,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797859131672,
-      "updatedAt": 1797859132919,
+      "updatedAt": 1797859185719,
       "registeredAtDhaka": "21/12/2026 19:18:51"
     }
   }
