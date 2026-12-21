@@ -42,11 +42,18 @@
       "mentionNames": [
         "Milon"
       ],
-      "rx": {},
+      "rx": {
+        "😮": [
+          {
+            "uid": "7369c4f1f10a0e7b63bc786c",
+            "n": "rakhan"
+          }
+        ]
+      },
       "ed": 0,
       "editedAt": 0,
       "deleted": 0,
-      "ver": 1797841959507
+      "ver": 1797841965289
     }
   ]
 }
