@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 18,
+  "totalRegistered": 19,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -325,8 +325,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797827618540,
-      "updatedAt": 1797827728651,
+      "updatedAt": 1797827879336,
       "registeredAtDhaka": "21/12/2026 10:33:38"
+    },
+    "ad66b84980ae2301e1a805f4": {
+      "id": "ad66b84980ae2301e1a805f4",
+      "n": "Moktadir",
+      "pn": 16862,
+      "u": "player16862",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797828059252,
+      "updatedAt": 1797828059252,
+      "registeredAtDhaka": "21/12/2026 10:40:59"
     }
   }
 }
