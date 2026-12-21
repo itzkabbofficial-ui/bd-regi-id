@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 72,
+  "totalRegistered": 73,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -271,7 +271,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797856624202,
+      "updatedAt": 1797856644523,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -1207,7 +1207,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797856157782,
-      "updatedAt": 1797856640067,
+      "updatedAt": 1797856650765,
       "registeredAtDhaka": "21/12/2026 18:29:17"
     },
     "a960b0028334635011c274c3": {
@@ -1261,7 +1261,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797856396589,
-      "updatedAt": 1797856640097,
+      "updatedAt": 1797856656952,
       "registeredAtDhaka": "21/12/2026 18:33:16"
     },
     "c3a9f1e291d332b52531ff0e": {
@@ -1299,6 +1299,24 @@
       "createdAt": 1797848046020,
       "updatedAt": 1797849633870,
       "registeredAtDhaka": "21/12/2026 16:14:06"
+    },
+    "8529dd0723930602309f72ef": {
+      "id": "8529dd0723930602309f72ef",
+      "n": "mohammod nafsin",
+      "pn": 17603,
+      "u": "player17603",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797856664822,
+      "updatedAt": 1797856664822,
+      "registeredAtDhaka": "21/12/2026 18:37:44"
     }
   }
 }
