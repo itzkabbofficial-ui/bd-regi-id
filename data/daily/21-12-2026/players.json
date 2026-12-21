@@ -505,7 +505,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797843857786,
+      "updatedAt": 1797843920733,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -793,7 +793,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797843156153,
-      "updatedAt": 1797843651529,
+      "updatedAt": 1797843658363,
       "registeredAtDhaka": "21/12/2026 14:52:36"
     },
     "74adec4941b86ff0bff96e76": {
@@ -811,7 +811,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797843720332,
-      "updatedAt": 1797843817130,
+      "updatedAt": 1797843823364,
       "registeredAtDhaka": "21/12/2026 15:02:00"
     },
     "0b4d1898b5c47edbe1b68e2f": {
@@ -819,17 +819,17 @@
       "n": "Aminul",
       "pn": 17091,
       "u": "player17091",
-      "best": 0,
-      "coins": 0,
+      "best": 585,
+      "coins": 12,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797843882766,
-      "updatedAt": 1797843882766,
+      "updatedAt": 1797843936259,
       "registeredAtDhaka": "21/12/2026 15:04:42"
     }
   }
