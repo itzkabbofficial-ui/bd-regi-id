@@ -271,7 +271,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797857625736,
+      "updatedAt": 1797857788699,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -523,7 +523,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797848812760,
-      "updatedAt": 1797857630093,
+      "updatedAt": 1797857634788,
       "registeredAtDhaka": "21/12/2026 16:26:52"
     },
     "518ddd621ec35ed49b124a88": {
@@ -1323,17 +1323,17 @@
       "n": "খাইরুল মাথা খারা",
       "pn": 17675,
       "u": "player17675",
-      "best": 0,
-      "coins": 0,
+      "best": 5715,
+      "coins": 31,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797857632918,
-      "updatedAt": 1797857632918,
+      "updatedAt": 1797857790429,
       "registeredAtDhaka": "21/12/2026 18:53:52"
     }
   }
