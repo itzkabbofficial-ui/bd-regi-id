@@ -279,17 +279,17 @@
       "n": "Ayman",
       "pn": 16783,
       "u": "player16783",
-      "best": 4480,
-      "coins": 54,
+      "best": 7089,
+      "coins": 106,
       "spent": 0,
-      "exp": 10,
-      "games": 1,
+      "exp": 20,
+      "games": 2,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797824427101,
-      "updatedAt": 1797824615814,
+      "updatedAt": 1797824758745,
       "registeredAtDhaka": "21/12/2026 09:40:27"
     },
     "7b6674e43b2dac897443fe5e": {
@@ -307,7 +307,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797824625419,
-      "updatedAt": 1797824625418,
+      "updatedAt": 1797824630560,
       "registeredAtDhaka": "21/12/2026 09:43:45"
     }
   }
