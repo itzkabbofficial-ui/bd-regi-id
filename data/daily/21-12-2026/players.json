@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 47,
+  "totalRegistered": 48,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -505,7 +505,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797844655585,
+      "updatedAt": 1797844676884,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -829,7 +829,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797843882766,
-      "updatedAt": 1797844656400,
+      "updatedAt": 1797844682822,
       "registeredAtDhaka": "21/12/2026 15:04:42"
     },
     "5fb87e123f9fa9d25b16c6c9": {
@@ -849,6 +849,24 @@
       "createdAt": 1797844269410,
       "updatedAt": 1797844543134,
       "registeredAtDhaka": "21/12/2026 15:11:09"
+    },
+    "487ec998be317d31f5b83fbe": {
+      "id": "487ec998be317d31f5b83fbe",
+      "n": "Nayon",
+      "pn": 17093,
+      "u": "player17093",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797844687416,
+      "updatedAt": 1797844687416,
+      "registeredAtDhaka": "21/12/2026 15:18:07"
     }
   }
 }
