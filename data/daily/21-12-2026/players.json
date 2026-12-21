@@ -559,7 +559,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797836825602,
+      "updatedAt": 1797836909577,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -621,8 +621,8 @@
       "n": "Ronokhasan",
       "pn": 17062,
       "u": "player17062",
-      "best": 0,
-      "coins": 0,
+      "best": 1165,
+      "coins": 14,
       "spent": 0,
       "exp": 0,
       "games": 0,
@@ -631,7 +631,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797836826535,
-      "updatedAt": 1797836826535,
+      "updatedAt": 1797836911555,
       "registeredAtDhaka": "21/12/2026 13:07:06"
     }
   }
