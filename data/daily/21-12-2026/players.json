@@ -171,17 +171,17 @@
       "n": "Hamim",
       "pn": 16665,
       "u": "player16665",
-      "best": 0,
-      "coins": 0,
+      "best": 170,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797820066679,
-      "updatedAt": 1797820066679,
+      "updatedAt": 1797820095229,
       "registeredAtDhaka": "21/12/2026 08:27:46"
     }
   }
