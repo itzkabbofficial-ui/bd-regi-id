@@ -343,7 +343,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797836826535,
-      "updatedAt": 1797836911555,
+      "updatedAt": 1797860579418,
       "registeredAtDhaka": "21/12/2026 13:07:06"
     },
     "f3741b4196dc0de88a909347": {
@@ -1395,17 +1395,17 @@
       "n": "Chodnaraja",
       "pn": 17685,
       "u": "player17685",
-      "best": 1040,
-      "coins": 24,
+      "best": 1250,
+      "coins": 41,
       "spent": 0,
-      "exp": 30,
-      "games": 3,
+      "exp": 40,
+      "games": 4,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797860056188,
-      "updatedAt": 1797860547080,
+      "updatedAt": 1797860597193,
       "registeredAtDhaka": "21/12/2026 19:34:16"
     },
     "b666e7beec7addfdfe9653f2": {
@@ -1423,7 +1423,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797860179460,
-      "updatedAt": 1797860547321,
+      "updatedAt": 1797860588068,
       "registeredAtDhaka": "21/12/2026 19:36:19"
     }
   }
