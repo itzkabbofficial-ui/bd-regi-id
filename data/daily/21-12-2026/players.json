@@ -369,17 +369,17 @@
       "n": "Moktadir",
       "pn": 16978,
       "u": "player16978",
-      "best": 8846,
-      "coins": 112,
+      "best": 11998,
+      "coins": 136,
       "spent": 0,
-      "exp": 90,
-      "games": 9,
+      "exp": 100,
+      "games": 10,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797828059252,
-      "updatedAt": 1797842012510,
+      "updatedAt": 1797842030201,
       "registeredAtDhaka": "21/12/2026 10:40:59"
     },
     "996ff686a75f9e421a78a36e": {
@@ -505,7 +505,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797842004635,
+      "updatedAt": 1797842025607,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -775,7 +775,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797841927555,
-      "updatedAt": 1797842013513,
+      "updatedAt": 1797842026223,
       "registeredAtDhaka": "21/12/2026 14:32:07"
     }
   }
