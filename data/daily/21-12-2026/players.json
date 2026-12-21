@@ -226,7 +226,7 @@
       "pn": 16862,
       "u": "player16862",
       "best": 0,
-      "coins": 0,
+      "coins": 20,
       "spent": 0,
       "exp": 30,
       "games": 3,
@@ -235,7 +235,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797828059252,
-      "updatedAt": 1797828366891,
+      "updatedAt": 1797828459813,
       "registeredAtDhaka": "21/12/2026 10:40:59"
     },
     "afa742771c4bfbbfd0da5902": {
