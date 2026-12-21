@@ -146,12 +146,21 @@
       "sp": 0
     },
     {
+      "n": "Ayman Jarif",
+      "s": 7446,
+      "p": 45,
+      "a": "Police Plaza",
+      "id": "24e47c1a71",
+      "pn": 17089,
+      "sp": 0
+    },
+    {
       "n": "Tanjila Tanna",
       "s": 7315,
       "p": 39,
       "a": "Kuril Flyover",
       "id": "65c6fa78e4",
-      "pn": 16876,
+      "pn": 16914,
       "sp": 0
     },
     {
@@ -332,15 +341,6 @@
       "a": "Shahbag",
       "id": "6dcd574b98",
       "pn": 17060,
-      "sp": 0
-    },
-    {
-      "n": "Ayman Jarif",
-      "s": 1285,
-      "p": 24,
-      "a": "FDC Mor",
-      "id": "24e47c1a71",
-      "pn": 17089,
       "sp": 0
     },
     {
