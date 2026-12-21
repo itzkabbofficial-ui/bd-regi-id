@@ -505,7 +505,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797844718784,
+      "updatedAt": 1797844802791,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -819,8 +819,8 @@
       "n": "Aminul",
       "pn": 17091,
       "u": "player17091",
-      "best": 3095,
-      "coins": 47,
+      "best": 790,
+      "coins": 23,
       "spent": 0,
       "exp": 40,
       "games": 4,
@@ -829,7 +829,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797843882766,
-      "updatedAt": 1797844735031,
+      "updatedAt": 1797844807301,
       "registeredAtDhaka": "21/12/2026 15:04:42"
     },
     "5fb87e123f9fa9d25b16c6c9": {
@@ -855,8 +855,8 @@
       "n": "Nayon",
       "pn": 17093,
       "u": "player17093",
-      "best": 190,
-      "coins": 7,
+      "best": 510,
+      "coins": 23,
       "spent": 0,
       "exp": 10,
       "games": 1,
@@ -865,7 +865,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797844687416,
-      "updatedAt": 1797844812417,
+      "updatedAt": 1797844808106,
       "registeredAtDhaka": "21/12/2026 15:18:07"
     }
   }
