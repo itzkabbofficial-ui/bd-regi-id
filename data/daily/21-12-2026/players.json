@@ -387,17 +387,17 @@
       "n": "MD MAHAFUZ",
       "pn": 16889,
       "u": "player16889",
-      "best": 0,
-      "coins": 0,
+      "best": 1220,
+      "coins": 29,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797829787759,
-      "updatedAt": 1797829787759,
+      "updatedAt": 1797829866462,
       "registeredAtDhaka": "21/12/2026 11:09:47"
     }
   }
