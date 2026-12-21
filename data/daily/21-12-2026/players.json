@@ -271,7 +271,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797847353638,
+      "updatedAt": 1797847479742,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -945,17 +945,17 @@
       "n": "TRISHAN",
       "pn": 17159,
       "u": "player17159",
-      "best": 0,
-      "coins": 0,
+      "best": 1580,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797847372570,
-      "updatedAt": 1797847372570,
+      "updatedAt": 1797847481873,
       "registeredAtDhaka": "21/12/2026 16:02:52"
     }
   }
