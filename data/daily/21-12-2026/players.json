@@ -531,17 +531,17 @@
       "n": "কাব্য রিকসা চালক",
       "pn": 17045,
       "u": "player17045",
-      "best": 0,
-      "coins": 0,
+      "best": 1460,
+      "coins": 25,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834037850,
-      "updatedAt": 1797834037850,
+      "updatedAt": 1797834125595,
       "registeredAtDhaka": "21/12/2026 12:20:37"
     }
   }
