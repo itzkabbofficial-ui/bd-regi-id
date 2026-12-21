@@ -505,7 +505,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797844592602,
+      "updatedAt": 1797844655585,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -819,17 +819,17 @@
       "n": "Aminul",
       "pn": 17091,
       "u": "player17091",
-      "best": 585,
-      "coins": 12,
+      "best": 790,
+      "coins": 23,
       "spent": 0,
-      "exp": 20,
-      "games": 2,
+      "exp": 30,
+      "games": 3,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797843882766,
-      "updatedAt": 1797844609645,
+      "updatedAt": 1797844656400,
       "registeredAtDhaka": "21/12/2026 15:04:42"
     },
     "5fb87e123f9fa9d25b16c6c9": {
