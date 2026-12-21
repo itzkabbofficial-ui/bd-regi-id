@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 10,
+  "totalRegistered": 11,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -181,8 +181,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797820066679,
-      "updatedAt": 1797820131157,
+      "updatedAt": 1797820135575,
       "registeredAtDhaka": "21/12/2026 08:27:46"
+    },
+    "b0f7017fd2b0c4430ccd8568": {
+      "id": "b0f7017fd2b0c4430ccd8568",
+      "n": "Rahim",
+      "pn": 16666,
+      "u": "player16666",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797821017381,
+      "updatedAt": 1797821017381,
+      "registeredAtDhaka": "21/12/2026 08:43:37"
     }
   }
 }
