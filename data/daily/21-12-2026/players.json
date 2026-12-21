@@ -271,7 +271,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797862815429,
+      "updatedAt": 1797862953821,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -1539,17 +1539,17 @@
       "n": "Tamzid",
       "pn": 17715,
       "u": "player17715",
-      "best": 0,
-      "coins": 20,
+      "best": 3665,
+      "coins": 48,
       "spent": 0,
-      "exp": 110,
-      "games": 11,
+      "exp": 120,
+      "games": 12,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797862747691,
-      "updatedAt": 1797862908112,
+      "updatedAt": 1797862981107,
       "registeredAtDhaka": "21/12/2026 20:19:07"
     }
   }
