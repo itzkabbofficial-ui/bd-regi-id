@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 40,
+  "totalRegistered": 41,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -37,7 +37,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797791267630,
-      "updatedAt": 1797841023408,
+      "updatedAt": 1797841136886,
       "registeredAtDhaka": "21/12/2026 00:27:47"
     },
     "947236cca73ff8c9934bb9d5": {
@@ -505,7 +505,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797834973263,
-      "updatedAt": 1797840975579,
+      "updatedAt": 1797841143590,
       "registeredAtDhaka": "21/12/2026 12:36:13"
     },
     "4d28d24a78a8d33dfdd08191": {
@@ -723,6 +723,24 @@
       "createdAt": 1797840322485,
       "updatedAt": 1797840397466,
       "registeredAtDhaka": "21/12/2026 14:05:22"
+    },
+    "405b2fbfb23d09fc526d69cc": {
+      "id": "405b2fbfb23d09fc526d69cc",
+      "n": "নিহাল",
+      "pn": 17086,
+      "u": "player17086",
+      "best": 315,
+      "coins": 7,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797841162101,
+      "updatedAt": 1797841162101,
+      "registeredAtDhaka": "21/12/2026 14:19:22"
     }
   }
 }
