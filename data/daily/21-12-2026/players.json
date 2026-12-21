@@ -829,7 +829,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797843882766,
-      "updatedAt": 1797844730497,
+      "updatedAt": 1797844735031,
       "registeredAtDhaka": "21/12/2026 15:04:42"
     },
     "5fb87e123f9fa9d25b16c6c9": {
@@ -855,17 +855,17 @@
       "n": "Nayon",
       "pn": 17093,
       "u": "player17093",
-      "best": 0,
-      "coins": 0,
+      "best": 190,
+      "coins": 7,
       "spent": 0,
-      "exp": 0,
-      "games": 0,
+      "exp": 10,
+      "games": 1,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797844687416,
-      "updatedAt": 1797844715287,
+      "updatedAt": 1797844733936,
       "registeredAtDhaka": "21/12/2026 15:18:07"
     }
   }
