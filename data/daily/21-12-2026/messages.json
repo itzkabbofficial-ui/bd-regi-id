@@ -1,0 +1,28 @@
+{
+  "date": "21/12/2026",
+  "dateKey": "21-12-2026",
+  "timezone": "Asia/Dhaka (UTC+6)",
+  "totalMessages": 1,
+  "messages": [
+    {
+      "id": 103,
+      "uid": "9e45c5da731864594d2358e5",
+      "pn": 13618,
+      "u": "player13618",
+      "n": "Wilson",
+      "av": "https://i.ibb.co/gbKGqXDy/image.jpg",
+      "t": "😎",
+      "ts": 1797835956,
+      "sentAtDhaka": "21/12/2026 12:52:36",
+      "sp": 0,
+      "replyTo": null,
+      "mentionUids": [],
+      "mentionNames": [],
+      "rx": {},
+      "ed": 0,
+      "editedAt": 0,
+      "deleted": 0,
+      "ver": 1797835956539
+    }
+  ]
+}
