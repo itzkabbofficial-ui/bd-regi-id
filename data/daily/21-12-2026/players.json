@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 24,
+  "totalRegistered": 25,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -343,7 +343,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797828059252,
-      "updatedAt": 1797830024952,
+      "updatedAt": 1797830045679,
       "registeredAtDhaka": "21/12/2026 10:40:59"
     },
     "996ff686a75f9e421a78a36e": {
@@ -415,7 +415,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797829922002,
-      "updatedAt": 1797830026301,
+      "updatedAt": 1797830049354,
       "registeredAtDhaka": "21/12/2026 11:12:02"
     },
     "fb79a90872f127c6c4794372": {
@@ -433,8 +433,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797829963419,
-      "updatedAt": 1797830020776,
+      "updatedAt": 1797830041569,
       "registeredAtDhaka": "21/12/2026 11:12:43"
+    },
+    "2df57daae7572427053ee29c": {
+      "id": "2df57daae7572427053ee29c",
+      "n": "Rafiul",
+      "pn": 16909,
+      "u": "player16909",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797830054262,
+      "updatedAt": 1797830054262,
+      "registeredAtDhaka": "21/12/2026 11:14:14"
     }
   }
 }
