@@ -724,42 +724,6 @@
       "updatedAt": 1797847019477,
       "registeredAtDhaka": "21/12/2026 15:54:20"
     },
-    "c1d65fa712028515cf2d84f0": {
-      "id": "c1d65fa712028515cf2d84f0",
-      "n": "ariyan",
-      "pn": 17222,
-      "u": "player17222",
-      "best": 0,
-      "coins": 60,
-      "spent": 0,
-      "exp": 60,
-      "games": 6,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797848812760,
-      "updatedAt": 1797857634788,
-      "registeredAtDhaka": "21/12/2026 16:26:52"
-    },
-    "518ddd621ec35ed49b124a88": {
-      "id": "518ddd621ec35ed49b124a88",
-      "n": "Mahib",
-      "pn": 17223,
-      "u": "player17223",
-      "best": 60780,
-      "coins": 121,
-      "spent": 0,
-      "exp": 40,
-      "games": 4,
-      "char": "rider",
-      "av": "",
-      "sp": 0,
-      "referredBy": "",
-      "createdAt": 1797848840456,
-      "updatedAt": 1797849368404,
-      "registeredAtDhaka": "21/12/2026 16:27:20"
-    },
     "7549ab3382e48f054bba0438": {
       "id": "7549ab3382e48f054bba0438",
       "n": "op",
@@ -1202,12 +1166,12 @@
       "spent": 0,
       "exp": 30,
       "games": 3,
-      "char": "rider",
+      "char": "viper",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797856157782,
-      "updatedAt": 1797856797551,
+      "updatedAt": 1797860217501,
       "registeredAtDhaka": "21/12/2026 18:29:17"
     },
     "a960b0028334635011c274c3": {
@@ -1387,7 +1351,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797859131672,
-      "updatedAt": 1797859274639,
+      "updatedAt": 1797859332903,
       "registeredAtDhaka": "21/12/2026 19:18:51"
     },
     "9545ea9c5bfb99dad52248fb": {
@@ -1405,7 +1369,7 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797860056188,
-      "updatedAt": 1797860178028,
+      "updatedAt": 1797860209297,
       "registeredAtDhaka": "21/12/2026 19:34:16"
     },
     "b666e7beec7addfdfe9653f2": {
@@ -1423,8 +1387,44 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797860179460,
-      "updatedAt": 1797860179460,
+      "updatedAt": 1797860210560,
       "registeredAtDhaka": "21/12/2026 19:36:19"
+    },
+    "c1d65fa712028515cf2d84f0": {
+      "id": "c1d65fa712028515cf2d84f0",
+      "n": "ariyan",
+      "pn": 17687,
+      "u": "player17687",
+      "best": 0,
+      "coins": 60,
+      "spent": 0,
+      "exp": 60,
+      "games": 6,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797848812760,
+      "updatedAt": 1797857634788,
+      "registeredAtDhaka": "21/12/2026 16:26:52"
+    },
+    "518ddd621ec35ed49b124a88": {
+      "id": "518ddd621ec35ed49b124a88",
+      "n": "Mahib",
+      "pn": 17688,
+      "u": "player17688",
+      "best": 60780,
+      "coins": 121,
+      "spent": 0,
+      "exp": 40,
+      "games": 4,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797848840456,
+      "updatedAt": 1797849368404,
+      "registeredAtDhaka": "21/12/2026 16:27:20"
     }
   }
 }
