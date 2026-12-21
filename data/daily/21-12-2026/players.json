@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 62,
+  "totalRegistered": 63,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -1117,8 +1117,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797852458371,
-      "updatedAt": 1797852458371,
+      "updatedAt": 1797852459570,
       "registeredAtDhaka": "21/12/2026 17:27:38"
+    },
+    "201ec800fe4da1b6d501a3b3": {
+      "id": "201ec800fe4da1b6d501a3b3",
+      "n": "kudus kosai",
+      "pn": 17370,
+      "u": "player17370",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797852459963,
+      "updatedAt": 1797852459963,
+      "registeredAtDhaka": "21/12/2026 17:27:39"
     }
   }
 }
