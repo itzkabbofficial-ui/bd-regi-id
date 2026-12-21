@@ -2,7 +2,7 @@
   "date": "21/12/2026",
   "dateKey": "21-12-2026",
   "timezone": "Asia/Dhaka (UTC+6)",
-  "totalRegistered": 78,
+  "totalRegistered": 79,
   "players": {
     "8e007154567cb3c3a8592d7f": {
       "id": "8e007154567cb3c3a8592d7f",
@@ -1405,8 +1405,26 @@
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797860056188,
-      "updatedAt": 1797860150506,
+      "updatedAt": 1797860178028,
       "registeredAtDhaka": "21/12/2026 19:34:16"
+    },
+    "b666e7beec7addfdfe9653f2": {
+      "id": "b666e7beec7addfdfe9653f2",
+      "n": "MUSHFIQ",
+      "pn": 17686,
+      "u": "player17686",
+      "best": 0,
+      "coins": 0,
+      "spent": 0,
+      "exp": 0,
+      "games": 0,
+      "char": "rider",
+      "av": "",
+      "sp": 0,
+      "referredBy": "",
+      "createdAt": 1797860179460,
+      "updatedAt": 1797860179460,
+      "registeredAtDhaka": "21/12/2026 19:36:19"
     }
   }
 }
