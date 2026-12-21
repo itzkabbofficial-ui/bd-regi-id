@@ -1359,17 +1359,17 @@
       "n": "Tahsin",
       "pn": 17679,
       "u": "player17679",
-      "best": 0,
-      "coins": 0,
+      "best": 50,
+      "coins": 7,
       "spent": 0,
-      "exp": 30,
-      "games": 3,
+      "exp": 40,
+      "games": 4,
       "char": "rider",
       "av": "",
       "sp": 0,
       "referredBy": "",
       "createdAt": 1797858438120,
-      "updatedAt": 1797858438120,
+      "updatedAt": 1797858509711,
       "registeredAtDhaka": "21/12/2026 19:07:18"
     }
   }
